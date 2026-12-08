@@ -12,7 +12,7 @@ app.innerHTML=`<div class="top"><h1>Portale ${esc(P.n)} · ${esc(P.nome)}</h1><n
 <div class="bar"><button class="b" id="play" type="button" aria-label="Riproduci">▶</button><button class="b" id="again" type="button">Dall'inizio</button><div class="track"><input id="seek" type="range" min="0" max="${DUR}" step="0.01" value="0" aria-label="Posizione nel video"></div><span class="time" id="time">0:00 / ${Math.floor(DUR/60)}:${String(Math.floor(DUR%60)).padStart(2,"0")}</span><button class="b" id="snd" type="button" aria-pressed="true">Audio sì</button><button class="b" id="recb" type="button">Registra video</button></div>
 <div class="chap" id="chap"></div>
 <p class="rec" id="rec">«Registra video» riproduce il filmato in tempo reale e ne salva un file (MP4 o WebM, secondo il browser). Tieni la pagina in primo piano durante la registrazione.</p>
-<section class="facts"><div><h2>Che cosa si vede</h2><ul>${(P.scienza||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h2>Verifiche</h2><ul>${(P.verifiche||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h2>Da decidere</h2><ul>${(P.daDecidere||[]).map(x=>`<li class="warn">${esc(x)}</li>`).join('')}</ul></div></section>`;
+<section class="facts"><div><h2>Che cosa si vede</h2><ul>${(P.scienza||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h2>Verifiche</h2><ul>${(P.verifiche||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></section>`;
 
 const img0=new Image(),img1=new Image();img0.src=P.asset+'foto.jpg';img1.src=P.asset+'starless.jpg';
 const cv=document.getElementById('cv'),g=cv.getContext('2d');
