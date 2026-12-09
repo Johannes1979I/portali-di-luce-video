@@ -8,7 +8,7 @@ anniFa:290e6,arrivo:'Permiano: la luce del Quintetto parte',etichettaArrivo:'La 
 dove:{tipo:'globo',terre:'pangea',capitolo:'Pangea',lon0:3,lat0:12,punto:[12,9],etichetta:'qui, un giorno, Bolzano',titolo:'La Terra, 290 milioni di anni fa',nota:'mappa semplificata',nomi:[['Pangea',-15,42,'#fff3dc'],['Tetide',62,4,'#bfe3ff'],['Panthalassa',-80,-12,'#bfe3ff']]},
 capScena:'Permiano',epoca:'290 milioni di anni fa · Permiano inferiore',
 didascalie:['Tutte le terre emerse formano un solo continente: la Pangea.','Dove un giorno sorgerà Bolzano eruttano i vulcani atesini. Dalle loro ceneri nascerà il porfido rosso.','Il Dimetrodon sembra un dinosauro, ma è un lontano parente dei mammiferi. I dinosauri arriveranno fra 50 milioni di anni.'],
-frase:['«Chi ha acceso tutto questo?»','«Lo scoprirai alla fine del libro.»'],pagina:'26',capitolo:'Capitolo III',
+frase:['«Chi ha acceso tutto questo?»','«Lo scoprirai alla fine del tuo viaggio…»'],pagina:'26',capitolo:'Capitolo III',
 personaggi:{x:.4,u:.5,forma:0},
 scienza:['Quattro galassie del Quintetto (NGC 7317, 7318 A e B, 7319) sono a circa 290 milioni di anni luce.','La quinta, NGC 7320, è molto più vicina: circa 40 milioni di anni luce. La sua luce è partita nell’Eocene.','Il Gruppo Vulcanico Atesino fu attivo tra circa 290 e 275 milioni di anni fa.','Il Dimetrodon è un sinapside: è più vicino ai mammiferi che ai dinosauri.'],
 verifiche:['290 milioni di anni fa è il Permiano inferiore (confine Sakmariano-Artinskiano).','I primi dinosauri risalgono a circa 245–230 milioni di anni fa.','Le libellule giganti (Meganeuridi) vivono ancora nel Permiano inferiore.','La scena è composita: i Dimetrodon europei sono noti in Germania, non a Bolzano.'],
