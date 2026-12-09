@@ -8,12 +8,12 @@ anniFa:11000,arrivo:'Neolitico: la luce della Chela d’Aragosta parte',etichett
 dove:{tipo:'mappa',box:[30,27.5,50,40.5],punto:[39.8,37.65],etichetta:'qui: i monti Karacadağ (Turchia)',titolo:'Dove siamo',nota:'Sono le coste di oggi. La «Mezzaluna fertile» è l’arco di terre tra il Mediterraneo, il Tigri e l’Eufrate.',nomi:[['Mediterraneo',32.2,33.2,'#bfe3ff'],['Tigri',44.6,34.6,'#3b2a1a'],['Eufrate',41,34.2,'#3b2a1a'],['Golfo Persico',49,29.2,'#bfe3ff']]},
 capScena:'Neolitico',epoca:'circa 9.000 a.C. · Mezzaluna fertile',
 didascalie:['Fino a poco fa il grano si raccoglieva dove cresceva da solo. Qui, ai piedi dei monti, qualcuno ha cominciato a seminarlo.','Si miete con falcetti di selce, si macina tra due pietre. I semi migliori si tengono da parte per l’anno dopo.','Anno dopo anno il grano cambia: le spighe non si sgranano più da sole. È nato il primo grano coltivato.'],
-frase:['«Hanno piantato… per restare.»','«Con il grano comincia un’altra storia: le case, i villaggi, le città.»'],pagina:'…',capitolo:'Portale 25',
+frase:['«Hanno piantato… per restare.»','«Con il grano comincia un’altra storia: le case, i villaggi, le città.»'],pagina:'228',capitolo:'Capitolo VIII',
 personaggi:{x:.18,u:.48,forma:.56,rimTop:'rgba(255,220,160,.95)',rimLow:'rgba(255,230,170,.9)'},
 suono:{scena:[73.42,110,146.8,185,220],vento:.1,rombo:0,rumoreScena:['highpass',3000,4000,.5,.025,3,3]},
 scienza:['Il farro piccolo (monococco) fu addomesticato nel sud-est della Turchia: il suo DNA è più vicino a quello delle piante selvatiche dei monti Karacadağ.','Il grano selvatico perde i chicchi appena maturo; quello coltivato tiene la spiga intera: è il segno della coltivazione, perché i contadini ne seminavano i semi.','Falcetti di selce, macine di pietra e granai sono tra le prime tracce del Neolitico, fra 11.000 e 9.000 anni fa.'],
 verifiche:['Regola dell’8 dicembre 2026 per le distanze incerte: si usa il valore, dentro le stime pubblicate, che porta all’evento; nel video è indicato come «stima incerta». La forbice va ricontrollata sulle fonti prima della stampa.','La distanza di Sh2-157 è incerta: alcune stime danno circa 8.000–9.000 anni luce, altre di più. Il piano editoriale usa 11.000.','La nascita dell’agricoltura nella Mezzaluna fertile fu lenta, tra circa 9.500 e 8.000 a.C.: «circa 9.000 a.C.» cade nel mezzo.','Il luogo preciso della scena è un’ipotesi ragionevole, non un sito scavato.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 const far=x=>.56-.06*Math.pow(Math.max(0,Math.sin(x*2.4+.3)),2)-.015*Math.sin(x*11);

@@ -8,12 +8,12 @@ anniFa:7000,arrivo:'Neolitico: la luce di Sh2-237 parte',etichettaArrivo:'La luc
 dove:{tipo:'mappa',box:[4.5,46.8,18,55.2],punto:[11.86,51.2],etichetta:'qui: Goseck (Sassonia-Anhalt)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Mare del Nord',6.4,54.4,'#bfe3ff'],['Germania',9.4,50.2,'#3b2a1a'],['Elba',13.4,52.6,'#bfe3ff']]},
 capScena:'Il solstizio',epoca:'circa 5.000 a.C. · Goseck · 21 dicembre',
 didascalie:['In Germania, a Goseck, c’è un grande cerchio: un fossato e due palizzate di legno, con tre porte. È il giorno più corto dell’anno.','All’alba il Sole sorge proprio dentro la porta di sud-est. Al tramonto, tramonterà dentro quella di sud-ovest.','È uno dei più antichi «osservatori» del Sole che conosciamo: un calendario di legno e di terra, per sapere quando ricomincia la luce.'],
-frase:['«Il giorno più corto… come stanotte, a casa.»','«Da settemila anni qualcuno aspetta che la luce ricominci.»'],pagina:'…',capitolo:'Portale 33',
+frase:['«Il giorno più corto… come la notte in cui ho aperto il libro.»','«Da settemila anni qualcuno aspetta che la luce ricominci.»'],pagina:'244',capitolo:'Capitolo VIII',
 personaggi:{x:.17,u:.47,forma:.72,rimTop:'rgba(255,210,150,.95)',rimLow:'rgba(255,220,170,.9)'},
 suono:{scena:[69.3,103.8,138.6,174.6,207.7],vento:.1,rombo:0,rumoreScena:['highpass',2600,3400,.6,.02,3,3]},
 scienza:['Il cerchio di Goseck (Sassonia-Anhalt, Germania) fu costruito intorno al 4.900 a.C.: un fossato circolare di circa 75 metri con due palizzate di legno e tre porte.','Due porte sono allineate con il sorgere e il tramonto del Sole al solstizio d’inverno: è uno dei più antichi recinti «solari» conosciuti.','Oggi la palizzata è stata ricostruita e ogni anno, al solstizio, si può vedere il Sole sorgere nella porta.'],
 verifiche:['Regola dell’8 dicembre 2026 per le distanze incerte: si usa il valore, dentro le stime pubblicate, che porta all’evento; nel video è indicato come «stima incerta». La forbice va ricontrollata sulle fonti prima della stampa.','La distanza di Sh2-237 è incerta (circa 6.000–8.000 anni luce): il piano editoriale usa 7.000, che porta al 5.000 a.C., cioè all’epoca di Goseck.','Gli allineamenti al solstizio sono la lettura più diffusa, ma alcuni studiosi li considerano discutibili.','La neve e la piccola folla della scena sono libere.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 const hx2=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,u)=>{const A=hx2(a),B=hx2(b);return'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*u)).join(',')+')'};

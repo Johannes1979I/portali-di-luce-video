@@ -8,12 +8,12 @@ anniFa:14000,arrivo:'Epigravettiano: la luce dell’Elmo di Thor parte',etichett
 dove:{tipo:'mappa',box:[9.2,44.6,14.8,47.4],punto:[11.83,46.08],etichetta:'qui: Riparo Villabruna, Sovramonte (Belluno)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Dolomiti',12.1,46.55,'#3b2a1a'],['Adriatico',13.4,45.1,'#bfe3ff'],['Belluno',12.22,46.3,'#3b2a1a']]},
 capScena:'Epigravettiano',epoca:'circa 12.000 a.C. · Dolomiti',
 didascalie:['I ghiacciai si sono ritirati e nelle valli delle Dolomiti crescono i primi boschi. Qui vivono cacciatori di stambecchi e di cervi.','Sotto un riparo di roccia, il gruppo saluta un giovane cacciatore. Gli mettono accanto i suoi attrezzi: una lama di selce, un punteruolo, l’ocra.','Sopra la tomba appoggiano pietre dipinte con l’ocra rossa. Le ritroveremo nel 1988, quasi intatte.'],
-frase:['«Si salutano… come facciamo noi.»','«Da quattordicimila anni. Ricordare è una cosa molto antica.»'],pagina:'…',capitolo:'Portale 24',
+frase:['«Si salutano… come facciamo noi.»','«Da quattordicimila anni. Ricordare è una cosa molto antica.»'],pagina:'226',capitolo:'Capitolo VIII',
 personaggi:{x:.17,u:.34,forma:.54,rimTop:'rgba(190,200,255,.8)',rimLow:'rgba(255,200,140,.85)'},
 suono:{scena:[55,82.4,110,130.8,164.8],vento:.06,rombo:0,rumoreScena:['bandpass',700,600,1.2,.02,2,2]},
 scienza:['Il Riparo Villabruna è in Val Rosna, a Sovramonte (Belluno). Nel 1988 vi fu trovata la sepoltura di un uomo di circa 25 anni, vissuto circa 14.000 anni fa.','Accanto a lui c’erano una lama e un nucleo di selce, un punteruolo d’osso, un coltello, ocra e resina; sopra la tomba, pietre dipinte con l’ocra.','Il DNA di Villabruna ha dato il nome a una popolazione di cacciatori-raccoglitori che si diffuse in Europa alla fine dell’era glaciale.'],
 verifiche:['Regola dell’8 dicembre 2026 per le distanze incerte: si usa il valore, dentro le stime pubblicate, che porta all’evento; nel video è indicato come «stima incerta». La forbice va ricontrollata sulle fonti prima della stampa.','La distanza di NGC 2359 è incerta: le stime vanno da circa 11.000 a 16.000 anni luce. Il video usa 14.000, che porta all’età della sepoltura di Villabruna.','Scelta dell’8 dicembre 2026: si usa 14.000 anni luce, un valore dentro le stime pubblicate che porta all’età della sepoltura di Villabruna (il piano editoriale indicava 12.000 e «circa 10.000 a.C.»).','Il corredo è quello pubblicato dagli archeologi; la scena del rito è ricostruita liberamente.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 const mnt=x=>.5-.16*Math.pow(Math.max(0,1-Math.abs(x-.62)*3.2),1.2)-.05*Math.abs(Math.sin(x*9))-.02*Math.sin(x*23);

@@ -8,12 +8,12 @@ anniFa:12000,arrivo:'Fine dell’era glaciale: la luce dei Girini parte',etichet
 dove:{tipo:'mappa',box:[24,30.5,47,43],punto:[38.92,37.22],etichetta:'qui: Göbekli Tepe (Turchia)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Mediterraneo',30,33.6,'#bfe3ff'],['Anatolia',33,39.3,'#3b2a1a'],['Eufrate',40.6,35.2,'#3b2a1a']]},
 capScena:'Fine dell’era glaciale',epoca:'circa 10.000 a.C. · fine dell’era glaciale',
 didascalie:['L’era glaciale finisce: i ghiacci si ritirano e il mare risale. Sulle colline della Turchia cresce il grano selvatico.','Qui, a Göbekli Tepe, cacciatori e raccoglitori alzano pilastri di pietra in cerchio e ci scolpiscono volpi, cinghiali e avvoltoi.','Nello stesso millennio, in Sicilia, nella Grotta dell’Addaura, qualcuno incide sulla roccia figure umane che sembrano danzare.'],
-frase:['«Non hanno nemmeno le case… e costruiscono questo?»','«Prima il cielo e le storie. Le case verranno dopo.»'],pagina:'…',capitolo:'Portale 23',
+frase:['«Non hanno nemmeno le case… e costruiscono questo?»','«Prima il cielo e le storie. Le case verranno dopo.»'],pagina:'224',capitolo:'Capitolo VIII',
 personaggi:{x:.19,u:.46,forma:.52,rimTop:'rgba(255,190,140,.9)',rimLow:'rgba(255,215,160,.9)'},
 suono:{scena:[69.3,103.8,138.6,174.6,207.7],vento:.08,rombo:0,rumoreScena:['bandpass',600,500,1.5,.02,2,2]},
 scienza:['Göbekli Tepe, vicino a Şanlıurfa (Turchia), è uno dei più antichi luoghi monumentali conosciuti: i primi recinti di pilastri a T risalgono a circa 9.500 a.C.','I pilastri più alti superano i 5 metri e pesano fino a 10 tonnellate; molti sono scolpiti con animali: volpi, cinghiali, serpenti, avvoltoi.','Lo costruirono gruppi di cacciatori e raccoglitori, prima dell’agricoltura vera e propria; il grano monococco selvatico cresceva sulle colline vicine.','La Grotta dell’Addaura, sul Monte Pellegrino (Palermo), ha incisioni del Paleolitico finale con figure umane e animali.'],
 verifiche:['La distanza dei Girini (NGC 1893 e IC 410) è stimata intorno ai 12.000 anni luce, con un’incertezza di qualche migliaio di anni.','Con 12.000 anni luce la luce parte intorno al 10.000 a.C.: il video mostra Göbekli Tepe all’inizio, qualche secolo dopo, dentro l’incertezza.','La datazione delle incisioni dell’Addaura è discussa (circa 13.000–10.000 anni fa): il video dice «nello stesso millennio».','Come alzassero i pilastri non è noto con certezza: corde, leve e slitte sono l’ipotesi più semplice.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 const hill=x=>.66-.05*Math.cos((x-.6)*3);

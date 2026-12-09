@@ -8,12 +8,12 @@ anniFa:24e6,arrivo:'Oligocene: la luce di M106 parte',etichettaArrivo:'La luce d
 dove:{tipo:'mappa',box:[0.5,37.6,14,46.4],punto:[8.7,40.6],etichetta:'qui, oggi, la Sardegna',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora la Sardegna era ancora vicina alla Francia.',nomi:[['Mediterraneo',5.2,40.6,'#bfe3ff'],['Tirreno',12.2,39.6,'#bfe3ff']]},
 capScena:'Oligocene',epoca:'24 milioni di anni fa · fine dell’Oligocene',
 didascalie:['La spaccatura tra Francia e Sardegna si allarga: il mare comincia a entrare.','Sulla Sardegna fumano i vulcani: le loro rocce si vedono ancora oggi in molte zone dell’isola.','Sta finendo l’Oligocene e sta per cominciare il Miocene: la Sardegna si prepara al suo viaggio.'],
-frase:['«Un’isola che viaggia… davvero?»','«Pochi centimetri all’anno. Ma per milioni di anni.»'],pagina:'…',capitolo:'Portale 12',
+frase:['«Un’isola che viaggia… davvero?»','«Pochi centimetri all’anno. Ma per milioni di anni.»'],pagina:'150',capitolo:'Capitolo VII',
 personaggi:{x:.34,u:.5,forma:.22,rimTop:'rgba(255,150,90,.95)',rimLow:'rgba(255,200,140,.85)'},
 suono:{scena:[58.27,87.31,116.5,146.8,174.6],vento:.06,rombo:.14,rumoreScena:['lowpass',300,260,.6,.06,3,3]},
 scienza:['Tra circa 32 e 15 milioni di anni fa in Sardegna ci sono molti vulcani: le loro rocce (andesiti e ignimbriti) affiorano ancora in tante zone dell’isola.','Il confine tra Oligocene e Miocene è a 23 milioni di anni fa.','Tra circa 21 e 16 milioni di anni fa Sardegna e Corsica ruotano e si allontanano dalla Francia, aprendo il mare tra loro.'],
 verifiche:['M106 è a circa 24 milioni di anni luce (7,6 megaparsec).','Manca la data di scatto della foto: va presa dai metadati.','La spaccatura che si allarga e l’ingresso del mare sono semplificati: il mare vero e proprio si apre con la rotazione, poco dopo questa data.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 const far=x=>.58-.16*Math.max(0,1-Math.abs(x-.72)/.13)**1.4-.02*Math.exp(-(((x-.45)/.1)**2))-.006*Math.sin(x*29);

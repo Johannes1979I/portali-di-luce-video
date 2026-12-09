@@ -8,7 +8,7 @@ anniFa:80e6,arrivo:'Cretaceo: la luce di NGC 5566 parte',etichettaArrivo:'La luc
 dove:{tipo:'mappa',box:[6,38.5,20,47.8],punto:[13.62,45.78],etichetta:'qui, oggi, Villaggio del Pescatore (Trieste)',titolo:'Dove siamo',nota:'Sono le coste di oggi: 80 milioni di anni fa l’Italia non esisteva ancora.',nomi:[['Adriatico',15.6,43.2,'#bfe3ff'],['Tirreno',11.4,40.2,'#bfe3ff']]},
 capScena:'Cretaceo',epoca:'80 milioni di anni fa · Cretaceo superiore',
 didascalie:['Dove oggi c’è Trieste ci sono lagune tropicali, in mezzo al mare della Tetide.','Qui vive Antonio, un Tethyshadros: un dinosauro erbivoro lungo circa 4 metri, ritrovato al Villaggio del Pescatore.','All’asteroide che chiuderà l’era dei dinosauri mancano ancora 14 milioni di anni.'],
-frase:['«Tipo… un dinosauro a Trieste?»','«Trieste arriverà fra ottanta milioni di anni. Lui era qui prima.»'],pagina:'82',capitolo:'Capitolo V',
+frase:['«Tipo… un dinosauro a Trieste?»','«Trieste arriverà fra ottanta milioni di anni. Lui era qui prima.»'],pagina:'83',capitolo:'Capitolo V',
 personaggi:{x:.36,u:.5,forma:.03},
 suono:{scena:[65.41,98,130.8,164.8,196],vento:.06,rombo:0,rumoreScena:['bandpass',900,700,.5,.05,3,3]},
 scienza:['Antonio è lo scheletro di dinosauro più completo trovato in Italia (Tethyshadros insularis, Villaggio del Pescatore, Duino-Aurisina).','Viveva tra le lagune di una piattaforma carbonatica nella Tetide; se fosse davvero un’isola è ancora discusso.','Gli pterosauri volano ancora nei cieli del Cretaceo.'],

@@ -8,12 +8,12 @@ anniFa:7200,arrivo:'Neolitico: la luce della Nebulosa del Mago parte',etichettaA
 dove:{tipo:'mappa',box:[11.2,36.4,17.8,40.8],punto:[14.95,38.48],etichetta:'qui: Lipari, isole Eolie',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Tirreno',12.8,39.6,'#bfe3ff'],['Sicilia',13.9,37.55,'#3b2a1a'],['Calabria',16.4,39.1,'#3b2a1a']]},
 capScena:'Neolitico',epoca:'circa 5.200 a.C. · Lipari',
 didascalie:['A Lipari, nelle isole Eolie, c’è una roccia nera e lucida come il vetro: l’ossidiana. L’ha fatta il vulcano, raffreddando la lava di colpo.','Scheggiata, dà lame più taglienti di un bisturi. Per questo da qui parte in canoa verso tutta l’Italia, fino alla Francia e alla Dalmazia.','All’orizzonte fuma Stromboli. Per i naviganti di ogni tempo sarà un faro acceso in mezzo al mare.'],
-frase:['«Vetro… fatto dal fuoco.»','«E portato a remi per centinaia di chilometri. Il primo commercio del Mediterraneo.»'],pagina:'…',capitolo:'Portale 31',
+frase:['«Vetro… fatto dal fuoco.»','«E portato a remi per centinaia di chilometri. Il primo commercio del Mediterraneo.»'],pagina:'240',capitolo:'Capitolo VIII',
 personaggi:{x:.18,u:.47,forma:.68,rimTop:'rgba(255,170,110,.9)',rimLow:'rgba(255,205,150,.85)'},
 suono:{scena:[61.74,92.5,123.5,155.6,185],vento:.07,rombo:.08,rumoreScena:['lowpass',500,400,.7,.05,3,3]},
 scienza:['L’ossidiana è un vetro vulcanico: si forma quando una lava ricca di silice si raffredda così in fretta da non fare cristalli.','Nel Neolitico l’ossidiana di Lipari (soprattutto dalle colate di Monte Pelato e Gabellotto) arrivò in tutta l’Italia, in Francia meridionale e in Dalmazia: si riconosce la provenienza dalla sua chimica.','Le lame d’ossidiana hanno un filo più sottile di quello dei bisturi d’acciaio: ancora oggi se ne usano in alcune operazioni.'],
 verifiche:['NGC 7380 è a circa 7.200 anni luce: la luce parte intorno al 5.175 a.C., in pieno commercio neolitico dell’ossidiana di Lipari.','Le colate che si vedono oggi a Rocche Rosse sono del Medioevo; nel Neolitico si usavano colate più antiche: il paesaggio è semplificato.','Che Stromboli fosse attivo proprio allora come oggi non è certo: il video lo mostra con un filo di fumo e un bagliore leggero.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 function canoa(k,x,y,s,t,col,rim,n){const{g}=k;const b=Math.sin(t*1.2+x*.01)*s*.006;g.save();g.translate(x,y+b);for(let i=0;i<n;i++){const r=Math.sin(t*1.8+i)*.4;k.umano(-s*.35+i*s*.25,-s*.015,s*.17,t,{dir:1,seduto:1,china:.25+r*.2,a1:[1.4+r,.5],a2:[1.1-r*.6,.6],veste:.6,col,rim})}

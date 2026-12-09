@@ -8,12 +8,12 @@ anniFa:2.5e6,arrivo:'Pleistocene: la luce di Andromeda parte',etichettaArrivo:'L
 dove:{tipo:'mappa',box:[30,-4,54,19],punto:[40.4,11.1],etichetta:'qui, oggi, Gona (Etiopia)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Mar Rosso',38.5,17.2,'#bfe3ff'],['Oceano Indiano',48,2,'#bfe3ff'],['Etiopia',38.3,7.6,'#3b2a1a']]},
 capScena:'Pleistocene',epoca:'2,5 milioni di anni fa · Pleistocene',
 didascalie:['Al nord cominciano le grandi glaciazioni. Qui in Etiopia, lungo un fiume, qualcuno batte una pietra contro un’altra.','Ne escono schegge taglienti: sono tra i primi attrezzi di pietra che conosciamo. Gli studiosi li chiamano «olduvaiani».','Viene la notte. In alto c’è una macchia chiara: Andromeda, la cosa più lontana che si vede a occhio nudo.'],
-frase:['«Lui la vede… e non sa che cos’è.»','«Neanche tu lo sapevi, fino a ieri. E la luce della foto parte adesso.»'],pagina:'…',capitolo:'Portale 20',
+frase:['«Lui la vede… e non sa che cos’è.»','«Neanche tu lo sapevi, finché tuo padre non te l’ha mostrata. E la luce della foto parte adesso.»'],pagina:'216',capitolo:'Capitolo VIII',
 personaggi:{x:.22,u:.48,forma:.45,rimTop:'rgba(170,190,255,.8)',rimLow:'rgba(255,200,140,.85)'},
 suono:{scena:[61.74,92.5,123.5,155.6,185],vento:.06,rombo:0,rumoreScena:['bandpass',1800,1600,3,.015,3,3]},
 scienza:['A Gona, nella regione di Afar (Etiopia), sono stati trovati attrezzi di pietra scheggiata di circa 2,6 milioni di anni: per molto tempo i più antichi conosciuti.','Circa 2,58 milioni di anni fa comincia il Quaternario: i ghiacci si allargano e si ritirano molte volte sull’emisfero nord.','Con un cielo buio la galassia di Andromeda si vede a occhio nudo come una macchiolina allungata: è l’oggetto più lontano che i nostri occhi possono vedere senza strumenti.','La luce che l’antenato vede è partita da Andromeda 2,5 milioni di anni prima di lui; quella della foto parte proprio in quel momento.'],
 verifiche:['Andromeda è a circa 2,5 milioni di anni luce.','Esistono pietre lavorate più antiche (Lomekwi, Kenya, 3,3 milioni di anni; Nyayanga, Kenya, forse 2,9): il video dice «tra i primi», non «i primi».','Chi abbia fatto gli attrezzi di Gona non è certo (un Homo antico o un altro ominino): il disegno è libero.','In 2,5 milioni di anni Andromeda si è spostata pochissimo nel cielo: allora appariva quasi come oggi.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 const far=x=>.58-.05*Math.sin(x*3+1.4)-.012*Math.sin(x*14)-.04*k0(x);const k0=x=>Math.max(0,1-Math.abs(x-.2)*5);

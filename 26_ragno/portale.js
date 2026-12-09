@@ -8,12 +8,12 @@ anniFa:10000,arrivo:'Neolitico: la luce del Ragno parte',etichettaArrivo:'La luc
 dove:{tipo:'mappa',box:[32.2,29.2,38.2,34.2],punto:[35.44,31.87],etichetta:'qui: Gerico',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Mediterraneo',33.4,32.8,'#bfe3ff'],['Giordano',36.2,32.4,'#3b2a1a']]},
 capScena:'Neolitico',epoca:'circa 8.000 a.C. · Gerico',
 didascalie:['Vicino a una sorgente, nella valle del Giordano, c’è un villaggio di case rotonde. Intorno, qualcuno costruisce un muro di pietra.','Dentro il muro si alza una torre alta più di otto metri, con una scala interna: è una delle più antiche costruzioni in pietra del mondo.','Al tramonto del giorno più lungo dell’anno, l’ombra della montagna arriva proprio sulla torre. Forse non è un caso.'],
-frase:['«L’hanno costruita… per il Sole?»','«Forse. Sapevano già che il cielo ha un calendario.»'],pagina:'…',capitolo:'Portale 26',
+frase:['«L’hanno costruita… per il Sole?»','«Forse. Sapevano già che il cielo ha un calendario.»'],pagina:'230',capitolo:'Capitolo VIII',
 personaggi:{x:.18,u:.47,forma:.58,rimTop:'rgba(255,190,130,.95)',rimLow:'rgba(255,215,160,.9)'},
 suono:{scena:[65.41,98,130.8,164.8,196],vento:.06,rombo:0,rumoreScena:['bandpass',2600,2400,3,.015,3,3]},
 scienza:['La torre di Gerico (Tell es-Sultan) è del Neolitico preceramico: circa 8.000 a.C. È alta circa 8,5 metri e ha una scala interna di 22 gradini.','Gerico nasce vicino alla sorgente di Ein es-Sultan, che ancora oggi dà acqua.','Nel 2011 due archeologi (Ran Barkai e Roy Liran) hanno notato che al tramonto del solstizio d’estate l’ombra del monte Quruntul cade proprio sulla torre: forse la torre fu costruita anche per questo.'],
 verifiche:['Regola dell’8 dicembre 2026 per le distanze incerte: si usa il valore, dentro le stime pubblicate, che porta all’evento; nel video è indicato come «stima incerta». La forbice va ricontrollata sulle fonti prima della stampa.','La distanza di Sh2-234 (IC 417) è incerta, circa 7.000–10.000 anni luce: il piano editoriale usa 10.000.','A cosa servisse la torre è discusso (difesa, piene, rito, segnale): il video dice «forse», come l’ipotesi del solstizio.','La scena mette insieme in un solo tramonto il cantiere del muro e la torre già finita.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 const mt=x=>.42+.2*Math.pow(x,1.4)-.02*Math.sin(x*14);/* il monte Quruntul, a ovest (sinistra) */

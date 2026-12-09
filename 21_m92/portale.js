@@ -8,12 +8,12 @@ anniFa:26700,arrivo:'Gravettiano: la luce di M92 parte',etichettaArrivo:'La luce
 dove:{tipo:'mappa',box:[11,39.3,19.8,44.6],punto:[15.62,41.66],etichetta:'qui: Grotta Paglicci, Rignano Garganico (Foggia)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora il mare era molto più basso e l’Adriatico più piccolo.',nomi:[['Adriatico',16.4,43.2,'#bfe3ff'],['Tirreno',12.2,40,'#bfe3ff'],['Gargano',16.3,41.35,'#3b2a1a']]},
 capScena:'Gravettiano',epoca:'circa 24.700 a.C. · Gravettiano',
 didascalie:['Sul Gargano fa freddo: il mondo va verso l’ultima grande glaciazione. In una grotta brucia un fuoco.','Qualcuno appoggia la mano alla roccia e soffia sopra polvere di ocra rossa: quando la toglie, resta l’impronta della mano.','Sulla parete ci sono cavalli dipinti. In quegli stessi secoli, in Emilia, qualcuno scolpisce la Venere di Savignano.'],
-frase:['«Una mano… come la mia.»','«È una firma. Dice: “Io c’ero”.»'],pagina:'…',capitolo:'Portale 21',
+frase:['«Una mano… come la mia.»','«È una firma. Dice: “Io c’ero”.»'],pagina:'220',capitolo:'Capitolo VIII',
 personaggi:{x:.17,u:.46,forma:.48,rimTop:'rgba(255,170,100,.95)',rimLow:'rgba(255,200,130,.9)'},
 suono:{scena:[55,82.4,110,138.6,164.8],vento:.04,rombo:0,rumoreScena:['bandpass',900,700,1.2,.03,2,2]},
 scienza:['La Grotta Paglicci, a Rignano Garganico (Foggia), è uno dei pochi luoghi d’Italia con pitture del Paleolitico: cavalli dipinti e mani «in negativo».','Le mani in negativo si fanno appoggiando la mano alla roccia e soffiando sopra il colore, per esempio ocra rossa: resta la sagoma della mano.','La Venere di Savignano è una statuetta di pietra (serpentino) trovata nel 1925 a Savignano sul Panaro (Modena): è del Gravettiano, come le pitture di Paglicci.','M92 è uno degli ammassi globulari più antichi della Via Lattea: le sue stelle hanno più di 12 miliardi di anni.'],
 verifiche:['M92 è a circa 26.700 anni luce: la luce parte intorno al 24.700 a.C.','Le date delle pitture di Paglicci e della Venere di Savignano sono incerte: si parla in genere di 20.000–25.000 anni fa, nel Gravettiano. Il video dice «in quei secoli».','Che le mani e i cavalli siano stati dipinti proprio nello stesso momento non è sicuro: la scena li riunisce.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 const lerp=(a,b,u)=>a+(b-a)*u;

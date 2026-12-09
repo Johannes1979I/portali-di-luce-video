@@ -8,12 +8,12 @@ anniFa:7100,arrivo:'La luce della Nebulosa Bolla parte',etichettaArrivo:'La luce
 dove:{tipo:'mappa',box:[13.5,40,28.5,48.2],punto:[21.43,44.32],etichetta:'qui: Belovode (Serbia)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Danubio',22.6,45.3,'#bfe3ff'],['Adriatico',15.8,42.6,'#bfe3ff'],['Serbia',20.6,43.4,'#3b2a1a']]},
 capScena:'L’età del rame',epoca:'circa 5.000 a.C. · Belovode',
 didascalie:['In un villaggio della Serbia si scaldano pietre verdi, la malachite, in un fuoco chiuso e soffiato con lunghe canne.','Il fuoco diventa così caldo che dalla pietra cola qualcosa di nuovo: gocce rosse e lucenti. È rame.','È una delle più antiche fusioni di un metallo che conosciamo. Comincia l’età del rame.'],
-frase:['«Dalla pietra… il metallo!»','«Il primo. Dopo verranno il bronzo, il ferro… e i fili del tuo telefono.»'],pagina:'…',capitolo:'Portale 32',
+frase:['«Dalla pietra… il metallo!»','«Il primo. Dopo verranno il bronzo, il ferro… e i fili del tuo telefono.»'],pagina:'242',capitolo:'Capitolo VIII',
 personaggi:{x:.17,u:.47,forma:.7,rimTop:'rgba(255,160,90,.95)',rimLow:'rgba(255,200,130,.9)'},
 suono:{scena:[55,82.4,110,138.6,164.8],vento:.03,rombo:.05,rumoreScena:['bandpass',800,600,1.4,.05,2,2]},
 scienza:['A Belovode, villaggio della cultura di Vinča vicino a Petrovac na Mlavi (Serbia), sono state trovate scorie di fusione del rame di circa 7.000 anni fa: tra le più antiche del mondo.','Il rame si ottiene scaldando minerali come la malachite (verde) oltre i 1.000 °C, in un fuoco chiuso e soffiato.','Non lontano, a Rudna Glava, c’è una delle più antiche miniere di rame d’Europa.'],
 verifiche:['NGC 7635 è a circa 7.100 anni luce: la luce parte intorno al 5.075 a.C.; le scorie di Belovode sono datate circa 5.000 a.C.','Come fossero fatti i primi forni non è noto in dettaglio: il disegno (fossa e canne per soffiare) è una ricostruzione semplice.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.']
 };
 window.SCENA=(()=>{
 return{
