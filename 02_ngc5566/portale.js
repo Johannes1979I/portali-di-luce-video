@@ -1,19 +1,19 @@
-/* Portale 02 · NGC 5566 → fine del Cretaceo (≈ 70 milioni di anni fa): "Antonio" a Trieste */
+/* Portale 02 · NGC 5566 → Cretaceo superiore (≈ 80 milioni di anni fa, stima incerta): "Antonio" a Trieste */
 window.PORTALE={
-n:'02',nome:'NGC 5566',costellazione:'Costellazione della Vergine',distanza:'≈ 70 milioni di anni luce',scatto:'2024',scattoAnno:2024,
+n:'02',nome:'NGC 5566',costellazione:'Costellazione della Vergine',distanza:'≈ 80 milioni di anni luce (stima incerta)',scatto:'2024',scattoAnno:2024,
 asset:'../asset/02/',fuoco:[.495,.496],zoom:3.6,
 sottotitolo:'Dalla foto al Cretaceo: dove oggi c’è Trieste, un arcipelago tropicale e il dinosauro Antonio.',
-stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di NGC 5566: è in viaggio da 70 milioni di anni.'],
-anniFa:70e6,arrivo:'Cretaceo: la luce di NGC 5566 parte',etichettaArrivo:'La luce di NGC 5566 parte',
-dove:{tipo:'mappa',box:[6,38.5,20,47.8],punto:[13.62,45.78],etichetta:'qui, oggi, Villaggio del Pescatore (Trieste)',titolo:'Dove siamo',nota:'Sono le coste di oggi: 70 milioni di anni fa l’Italia non esisteva ancora.',nomi:[['Adriatico',15.6,43.2,'#bfe3ff'],['Tirreno',11.4,40.2,'#bfe3ff']]},
-capScena:'Cretaceo',epoca:'70 milioni di anni fa · Cretaceo superiore',
-didascalie:['Dove oggi c’è Trieste c’è un arcipelago tropicale, in mezzo al mare della Tetide.','Qui vive Antonio, un Tethyshadros: un dinosauro erbivoro lungo circa 4 metri, ritrovato al Villaggio del Pescatore.','All’asteroide che chiuderà l’era dei dinosauri mancano ancora 4 milioni di anni.'],
-frase:['«Tipo… un dinosauro a Trieste?»','«Trieste arriverà fra 70 milioni di anni. Lui era qui prima.»'],pagina:'…',capitolo:'Portale 02',
+stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di NGC 5566: è in viaggio da circa 80 milioni di anni.'],
+anniFa:80e6,arrivo:'Cretaceo: la luce di NGC 5566 parte',etichettaArrivo:'La luce di NGC 5566 parte',
+dove:{tipo:'mappa',box:[6,38.5,20,47.8],punto:[13.62,45.78],etichetta:'qui, oggi, Villaggio del Pescatore (Trieste)',titolo:'Dove siamo',nota:'Sono le coste di oggi: 80 milioni di anni fa l’Italia non esisteva ancora.',nomi:[['Adriatico',15.6,43.2,'#bfe3ff'],['Tirreno',11.4,40.2,'#bfe3ff']]},
+capScena:'Cretaceo',epoca:'80 milioni di anni fa · Cretaceo superiore',
+didascalie:['Dove oggi c’è Trieste ci sono lagune tropicali, in mezzo al mare della Tetide.','Qui vive Antonio, un Tethyshadros: un dinosauro erbivoro lungo circa 4 metri, ritrovato al Villaggio del Pescatore.','All’asteroide che chiuderà l’era dei dinosauri mancano ancora 14 milioni di anni.'],
+frase:['«Tipo… un dinosauro a Trieste?»','«Trieste arriverà fra ottanta milioni di anni. Lui era qui prima.»'],pagina:'82',capitolo:'Capitolo V',
 personaggi:{x:.36,u:.5,forma:.03},
 suono:{scena:[65.41,98,130.8,164.8,196],vento:.06,rombo:0,rumoreScena:['bandpass',900,700,.5,.05,3,3]},
-scienza:['Antonio è lo scheletro di dinosauro più completo trovato in Italia (Tethyshadros insularis, Villaggio del Pescatore, Duino-Aurisina).','Viveva su isole di una piattaforma carbonatica nella Tetide; era più piccolo dei suoi parenti dei continenti.','Gli pterosauri volano ancora nei cieli del Cretaceo.'],
-verifiche:['L’età del sito del Villaggio del Pescatore è circa 80–70 milioni di anni (Campaniano-Maastrichtiano): compatibile con la distanza di NGC 5566.','Il T. rex del piano editoriale va corretto: compare circa 68 milioni di anni fa, poco dopo la partenza di questa luce.','L’asteroide di Chicxulub cade 66 milioni di anni fa.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+scienza:['Antonio è lo scheletro di dinosauro più completo trovato in Italia (Tethyshadros insularis, Villaggio del Pescatore, Duino-Aurisina).','Viveva tra le lagune di una piattaforma carbonatica nella Tetide; se fosse davvero un’isola è ancora discusso.','Gli pterosauri volano ancora nei cieli del Cretaceo.'],
+verifiche:['Lo studio del 2021 (Chiarenza e colleghi) data il sito al Campaniano, circa 80 milioni di anni fa: con la distanza di NGC 5566 (66–100 milioni di anni luce) si sceglie 80, stima incerta.','Il T. rex del piano editoriale va corretto: compare circa 68 milioni di anni fa, poco dopo la partenza di questa luce.','L’asteroide di Chicxulub cade 66 milioni di anni fa.'],
+daDecidere:['La battuta finale viene dal capitolo V del libro.','Il numero di pagina va fissato con l’impaginato.']
 };
 window.SCENA=(()=>{
 const isl=x=>.66-.06*Math.exp(-(((x-.22)/.16)**2))-.03*Math.exp(-(((x-.8)/.1)**2))-.005*Math.sin(x*40);
