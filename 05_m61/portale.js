@@ -1,6 +1,6 @@
 /* Portale 05 · M61 → Eocene (≈ 52 milioni di anni fa): la foresta tropicale dove oggi c'è Londra */
 window.PORTALE={
-n:'05',nome:'M61',costellazione:'Costellazione della Vergine',distanza:'≈ 52 milioni di anni luce',scatto:'2024',scattoAnno:2024,
+n:'05',nome:'M61',costellazione:'Costellazione della Vergine',distanza:'≈ 52 milioni di anni luce (stima incerta)',scatto:'2024',scattoAnno:2024,
 asset:'../asset/05/',fuoco:[.49,.474],zoom:2.8,
 sottotitolo:'Dalla foto a una foresta tropicale dove oggi c’è Londra: i primi cavalli e i primi primati.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di M61: è in viaggio da 52 milioni di anni.'],
@@ -8,12 +8,12 @@ anniFa:52e6,arrivo:'Eocene: la luce di M61 parte',etichettaArrivo:'La luce di M6
 dove:{tipo:'mappa',box:[-11,44.5,13,57.5],punto:[-.1,51.5],etichetta:'qui, oggi, Londra',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora il mare copriva gran parte di questa zona.',nomi:[['Mare del Nord',3.5,55.6,'#bfe3ff'],['Atlantico',-8,47,'#bfe3ff']]},
 capScena:'Eocene',epoca:'52 milioni di anni fa · Eocene',
 didascalie:['Dove oggi c’è Londra cresce una foresta tropicale, con le palme sulla riva del mare.','Tra le felci passa l’Hyracotherium, uno dei primi cavalli: è grande come una volpe.','Sui rami salta un piccolo primate: un lontano parente delle scimmie, e anche nostro.'],
-frase:['«Quello sarebbe un cavallo?»','«Dagli tempo: cinquanta milioni di anni.»'],pagina:'…',capitolo:'Portale 05',
+frase:['«Quello sarebbe un cavallo?»','«Dagli tempo: cinquanta milioni di anni.»'],pagina:'125',capitolo:'Capitolo VI',
 personaggi:{x:.42,u:.5,forma:.08,rimTop:'rgba(200,255,200,.6)',rimLow:'rgba(255,225,150,.85)'},
 suono:{scena:[61.74,92.5,123.5,155.6,185],vento:.04,rombo:0,rumoreScena:['bandpass',3200,3000,6,.012,3,3]},
 scienza:['L’Argilla di Londra (London Clay) conserva semi e frutti di una foresta tropicale, comprese palme di mangrovia (Nypa).','I primi resti di Hyracotherium furono trovati proprio nell’Argilla di Londra, nel Kent.','In Inghilterra si trovano anche alcuni dei primati più antichi d’Europa (Cantius).'],
 verifiche:['M61 è a circa 45–52 milioni di anni luce secondo le misure: la London Clay (≈ 54–50 milioni di anni) cade nella finestra.','La scena è composita: animali e piante della stessa epoca e della stessa zona.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale viene dal capitolo VI del libro.','Il numero di pagina va fissato con l’impaginato.']
 };
 window.SCENA=(()=>{
 const gnd=x=>.74-.015*Math.sin(x*9+1);

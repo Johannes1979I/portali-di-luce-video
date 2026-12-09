@@ -1,6 +1,6 @@
 /* Portale 06 · NGC 3718 → Eocene (≈ 52 milioni di anni fa): Pakicetus, l'antenato delle balene che camminava */
 window.PORTALE={
-n:'06',nome:'NGC 3718',costellazione:'Costellazione dell’Orsa Maggiore',distanza:'≈ 52 milioni di anni luce',scatto:'2024',scattoAnno:2024,
+n:'06',nome:'NGC 3718',costellazione:'Costellazione dell’Orsa Maggiore',distanza:'≈ 52 milioni di anni luce (stima incerta)',scatto:'2024',scattoAnno:2024,
 asset:'../asset/06/',fuoco:[.505,.496],zoom:3.2,
 sottotitolo:'Dalla foto alla riva della Tetide, dove l’antenato delle balene cammina ancora sulle zampe.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di NGC 3718: è in viaggio da 52 milioni di anni.'],
@@ -8,12 +8,12 @@ anniFa:52e6,arrivo:'Eocene: la luce di NGC 3718 parte',etichettaArrivo:'La luce 
 dove:{tipo:'mappa',box:[52,12,92,42],punto:[71.6,33.6],etichetta:'qui, oggi, il Pakistan',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora l’India era ancora separata dall’Asia da un braccio di mare.',nomi:[['India',78,22,'#3b2a1a'],['Asia',80,38,'#3b2a1a'],['Mar Arabico',63,17,'#bfe3ff']]},
 capScena:'Eocene',epoca:'52 milioni di anni fa · Eocene',
 didascalie:['L’India viaggia verso nord come un’enorme zattera: sta per scontrarsi con l’Asia.','Sulla riva caccia il Pakicetus, grande come un lupo: è un antenato delle balene.','Le ossa delle sue orecchie sono già quelle di una balena. I suoi discendenti, un giorno, lasceranno la terra.'],
-frase:['«Un lupo… che diventerà una balena?»','«Ogni grande viaggio comincia con un passo. Anche quello verso il mare.»'],pagina:'…',capitolo:'Portale 06',
+frase:['«Un lupo… che diventerà una balena?»','«Ogni grande viaggio comincia con un passo. Anche quello verso il mare.»'],pagina:'127',capitolo:'Capitolo VI',
 personaggi:{x:.38,u:.5,forma:.08},
 suono:{scena:[65.41,98,130.8,174.6,196],vento:.05,rombo:0,rumoreScena:['lowpass',500,450,.5,.08,3,3]},
 scienza:['Il Pakicetus visse circa 50 milioni di anni fa in quello che oggi è il Pakistan.','Si riconosce come antenato delle balene dalla forma dell’orecchio interno e del cranio.','L’India comincia a urtare l’Asia circa 50 milioni di anni fa: da quello scontro nascerà l’Himalaya.'],
 verifiche:['NGC 3718 è a circa 52 milioni di anni luce: con un’incertezza del 5% la finestra arriva a ≈ 49 milioni di anni, l’età del Pakicetus.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale viene dal capitolo VI del libro.','Il numero di pagina va fissato con l’impaginato.']
 };
 window.SCENA=(()=>{
 const hills=x=>.58-.03*Math.sin(x*6+2)-.02*Math.sin(x*15);

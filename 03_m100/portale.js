@@ -8,12 +8,12 @@ anniFa:55e6,arrivo:'Eocene: la luce di M100 parte',etichettaArrivo:'La luce di M
 dove:{tipo:'globo',lon0:-75,lat0:58,punto:[-80,79.5],etichetta:'qui, oggi, l’isola di Ellesmere (Canada)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora i continenti erano in posizioni un po’ diverse.',nomi:[['Groenlandia',-40,66,'#3b2a1a']]},
 capScena:'Eocene',epoca:'55 milioni di anni fa · inizio dell’Eocene',
 didascalie:['La Terra è appena uscita dal suo periodo più caldo degli ultimi 60 milioni di anni.','Ai poli non c’è ghiaccio: vicino al Polo Nord crescono foreste di metasequoie.','Nelle paludi artiche vivono tartarughe e parenti degli alligatori. D’estate il sole non tramonta mai.'],
-frase:['«Fa caldo. Al Polo Nord.»','«La Terra ha cambiato clima tante volte. Guarda bene com’era.»'],pagina:'…',capitolo:'Portale 03',
+frase:['«Fa caldo. Al Polo Nord.»','«La Terra ha cambiato clima tante volte. Guarda bene com’era.»'],pagina:'115',capitolo:'Capitolo VI',
 personaggi:{x:.4,u:.5,forma:.05,rimTop:'rgba(255,200,120,.95)',rimLow:'rgba(255,225,150,.9)'},
 suono:{scena:[73.42,110,138.6,185,220],vento:.03,rombo:0,rumoreScena:['bandpass',2400,2000,2,.015,3,3]},
 scienza:['Il Massimo Termico Paleocene-Eocene, circa 56 milioni di anni fa, è stato il picco di caldo più forte degli ultimi 60 milioni di anni.','Sull’isola di Ellesmere (Canada artico) si trovano fossili di foreste, tartarughe e alligatori di circa 53–50 milioni di anni fa.','Le metasequoie esistono ancora oggi, in Cina.'],
 verifiche:['M100 è a circa 55 milioni di anni luce: la luce parte subito dopo il picco di caldo (≈ 56 milioni di anni fa).','I fossili di Ellesmere sono un po’ più giovani (≈ 53–50 milioni di anni): stessa epoca calda, dentro la finestra di incertezza.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['La battuta finale viene dal capitolo VI del libro.','Il numero di pagina va fissato con l’impaginato.']
 };
 window.SCENA=(()=>{
 const far=x=>.6-.025*Math.sin(x*7+1)-.015*Math.sin(x*19);
