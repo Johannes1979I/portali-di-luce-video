@@ -8,7 +8,7 @@ anniFa:7500,arrivo:'Neolitico: la luce della nebulosa Anima parte',etichettaArri
 dove:{tipo:'mappa',box:[3,45.2,20,54.8],punto:[10.14,49.92],etichetta:'qui: Schwanfeld (Baviera)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Danubio',13,48.3,'#bfe3ff'],['Reno',7.2,50.8,'#bfe3ff'],['Alpi',11,46.9,'#3b2a1a']]},
 capScena:'Neolitico',epoca:'circa 5.500 a.C. · Europa centrale',
 didascalie:['L’agricoltura risale il Danubio e arriva nel cuore dell’Europa. Nelle foreste si aprono radure per i campi.','Si costruiscono case lunghe anche trenta metri, di legno e d’argilla, con il tetto di paglia. Sotto lo stesso tetto vivono famiglie e animali.','Le pentole hanno fasce di linee e di spirali incise: per questo gli archeologi chiamano questa gente «della ceramica lineare».'],
-frase:['«Trenta metri… ci sta tutta la mia scuola.»','«Ci stava tutto un villaggio piccolo. E l’inverno era lungo.»'],pagina:'236',capitolo:'Capitolo VIII',
+frase:['«Trenta metri… ci sta tutta la mia scuola.»','«Ci stava tutto un villaggio piccolo. E l’inverno era lungo.»'],pagina:'240',capitolo:'Capitolo VIII',
 personaggi:{x:.17,u:.47,forma:.66,rimTop:'rgba(255,220,170,.9)',rimLow:'rgba(255,225,170,.85)'},
 suono:{scena:[65.41,98,130.8,164.8,196],vento:.05,rombo:0,rumoreScena:['bandpass',3200,2800,4,.015,3,3]},
 scienza:['La cultura della ceramica lineare (in tedesco Linearbandkeramik) si diffonde in Europa centrale tra circa 5.500 e 4.900 a.C., dall’Ungheria alla Francia.','Le sue case lunghe misuravano spesso 20–40 metri: cinque file di pali di legno, pareti di rami intrecciati coperti d’argilla, tetto di paglia.','Schwanfeld, in Baviera, è uno dei villaggi più antichi di questa cultura.'],

@@ -8,7 +8,7 @@ anniFa:35e6,arrivo:'Eocene: la luce di NGC 3628 parte',etichettaArrivo:'La luce 
 dove:{tipo:'globo',lon0:-60,lat0:-55,punto:[-56.7,-64.25],etichetta:'qui, oggi, l’isola di Seymour (Antartide)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora l’Antartide era ancora vicina al Sud America.',nomi:[['Antartide',-15,-80,'#3b2a1a'],['Sud America',-64,-30,'#3b2a1a']]},
 capScena:'Eocene',epoca:'35 milioni di anni fa · fine dell’Eocene',
 didascalie:['L’Antartide è ancora verde: foreste di faggi australi, ma dalle montagne il ghiaccio comincia a scendere.','Sulla riva camminano pinguini giganti, alti quasi come una persona.','Proprio in questi anni due asteroidi cadono in Siberia e in America: lasciano crateri enormi, ma la vita va avanti.'],
-frase:['«Pinguini alti come papà?»','«Guardali bene: tra poco qui sarà tutto bianco.»'],pagina:'142',capitolo:'Capitolo VII',
+frase:['«Pinguini alti come papà?»','«Il freddo non arriva mai tutto insieme. Arriva un passo alla volta, mentre nessuno guarda.»'],pagina:'144',capitolo:'Capitolo VII',
 personaggi:{x:.36,u:.5,forma:.12,rimTop:'rgba(170,255,210,.7)',rimLow:'rgba(255,215,160,.8)'},
 suono:{scena:[55,82.41,110,138.6,164.8],vento:.09,rombo:0,rumoreScena:['bandpass',600,450,.6,.05,3,3]},
 scienza:['Sull’isola di Seymour si trovano fossili di Anthropornis e Palaeeudyptes, pinguini alti fino a circa 1,7 metri.','Foglie e legni fossili mostrano che in Antartide crescevano foreste di Nothofagus, i faggi australi.','Circa 34 milioni di anni fa, alla fine dell’Eocene, la calotta di ghiaccio antartica comincia a crescere.'],

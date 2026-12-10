@@ -8,7 +8,7 @@ anniFa:21e6,arrivo:'Miocene: la stella esplode',etichettaArrivo:'La stella esplo
 dove:{tipo:'mappa',box:[5.5,36.4,19.5,47.6],punto:[13.4,42.4],etichetta:'qui, oggi, l’Appennino',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora gran parte dell’Italia era ancora sotto il mare.',nomi:[['Tirreno',11.2,40.2,'#bfe3ff'],['Adriatico',15.6,43.3,'#bfe3ff']]},
 capScena:'Miocene',epoca:'21 milioni di anni fa · Miocene',
 didascalie:['In una galassia lontana una stella enorme esplode. Sulla Terra nessuno lo sa.','Intanto qui, dal mare, cominciano a sollevarsi gli Appennini: le prime isole della futura Italia.','Il lampo di quella stella arriverà sulla Terra il 19 maggio 2023: una notizia vecchia 21 milioni di anni.'],
-frase:['«Quindi quella stella esplode… adesso?»','«Adesso. E fra 21 milioni di anni qualcuno la fotograferà.»'],pagina:'189',capitolo:'Capitolo VIII',
+frase:['«Quindi quella stella esplode… adesso?»','«Adesso. E fra 21 milioni di anni qualcuno la fotograferà.»'],pagina:'193',capitolo:'Capitolo VIII',
 personaggi:{x:.34,u:.5,forma:.25,rimTop:'rgba(150,190,255,.9)',rimLow:'rgba(255,220,160,.85)'},
 suono:{scena:[69.3,103.8,138.6,185,207.7],vento:.05,rombo:0,rumoreScena:['lowpass',600,500,.5,.07,3,3]},
 scienza:['La supernova SN 2023ixf è stata scoperta il 19 maggio 2023 da Koichi Itagaki, in Giappone: è una delle supernove più vicine degli ultimi decenni.','È esplosa una stella supergigante rossa, molte volte più grande del Sole.','Gli Appennini cominciano a formarsi tra Oligocene e Miocene, quando la placca africana spinge contro l’Europa e la Sardegna ruota.'],
