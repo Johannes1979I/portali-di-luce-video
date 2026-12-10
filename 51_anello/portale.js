@@ -1,11 +1,11 @@
 /* Portale 51 · M57 Nebulosa Anello → circa 545 a.C.: i Focei verso Velia; poi Pitagora a Crotone.
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): il monocordo e la musica delle sfere, con note vere. */
 window.PORTALE={
-n:'51',nome:'M57 Nebulosa Anello',costellazione:'Costellazione della Lira',distanza:'≈ 2.570 anni luce',scatto:'8 agosto 2026',scattoAnno:2026,
+n:'51',nome:'M57 Nebulosa Anello',costellazione:'Costellazione della Lira',distanza:'≈ 2.560 anni luce (stima incerta)',scatto:'8 agosto 2026',scattoAnno:2026,
 asset:'../asset/51/',fuoco:[.495,.496],zoom:2.4,
 sottotitolo:'Dalla nebulosa Anello, nella Lira, alla costa del Cilento, dove arrivano navi greche. E poco più a sud, Pitagora fa suonare il cielo.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta l’Anello: il guscio di gas soffiato via da una stella alla fine della sua vita. Sta nella Lira, la costellazione di uno strumento musicale.'],
-anniFa:2570,arrivo:'Velia: la luce dell’Anello parte',etichettaArrivo:'La luce dell’Anello parte',
+anniFa:2560,arrivo:'Velia: la luce dell’Anello parte',etichettaArrivo:'La luce dell’Anello parte',
 dove:{tipo:'mappa',box:[13.6,38.3,18.4,41.4],punto:[15.15,40.16],etichetta:'qui: Velia (Cilento)',titolo:'Dove siamo',nota:'Sono le coste di oggi. Più a sud c’è Crotone, la città di Pitagora.',nomi:[['Tirreno',14.2,39.2,'#bfe3ff'],['Crotone',17.12,39.08,'#3b2a1a'],['Ionio',17.6,38.6,'#bfe3ff']]},
 capScena:'Le navi dei Focei',epoca:'circa 545 a.C. · Cilento',
 didascalie:['I Persiani conquistano la Ionia. Gli abitanti di Focea caricano tutto sulle navi e partono verso occidente.','Dopo anni di viaggio approdano sulla costa del Cilento e fondano una città: Elea, che i Romani chiameranno Velia.','A Elea nascerà Parmenide, uno dei più grandi filosofi greci. E pochi anni dopo, più a sud, a Crotone, arriva Pitagora.'],
@@ -14,11 +14,11 @@ incontro:{durata:38,momento:17,capitolo:'La musica delle sfere',epoca:'circa 530
   didascalie:[[.6,5.4,'Qualche anno dopo, a Crotone. Pitagora tende una corda su una cassa di legno: è il monocordo.'],[5.6,10.3,'Metà corda: l’ottava. Due terzi: la quinta. Tre quarti: la quarta. Le note belle nascono da numeri semplici.'],[10.5,16.4,'Allora, pensa, anche i pianeti che girano nel cielo devono suonare. È la «musica delle sfere».'],[27.8,31.8,'Per Pitagora e i suoi allievi il mondo è ordine e numero. Lo chiamano «cosmo»: ordine, e bellezza.']],
   battute:[[17.6,20.4,'personaggio','La senti? Tutto il cielo suona.'],[20.7,23,'ragazzo','Io sento solo il vento.'],[23.3,26.6,'personaggio','Perché ascolti con le orecchie. Prova con i numeri.']],
   citazione:{t0:32.1,t1:37.6,testo:'Pensarono che gli elementi dei numeri fossero gli elementi di tutte le cose, e che il cielo intero fosse armonia e numero.',fonte:'Aristotele, Metafisica, I, 5, sui Pitagorici (traduzione libera)'}},
-frase:['«Il cielo suona davvero?»','«Non con le orecchie. Ma prova a contare le stelle che tornano: è una musica lenta.»'],pagina:'…',capitolo:'Portale 51',
+frase:['«Il cielo suona davvero?»','«Non con le orecchie. Ma prova a contare le stelle che tornano: è una musica lenta.»'],pagina:'387',capitolo:'Portale 51',
 personaggi:{x:.15,u:.45,forma:.74,nascosti:true,rimTop:'rgba(255,215,170,.95)',rimLow:'rgba(255,225,180,.9)'},
 suono:{vento:.05,rombo:0,rumoreScena:['bandpass',3600,3200,4,.014,3,3]},
 scienza:['La Nebulosa Anello (M57) è una nebulosa planetaria: il gas che una stella come il Sole ha soffiato via alla fine della sua vita. Sta nella costellazione della Lira.','Il monocordo è una corda tesa su una cassa: spostando un ponticello si sente che l’ottava, la quinta e la quarta corrispondono ai rapporti 2:1, 3:2 e 4:3.','La «musica delle sfere» è un’idea dei Pitagorici: i pianeti, girando, producono suoni in rapporti armonici. Quasi due millenni dopo, Keplero la riprenderà nell’Armonia del mondo (1619).','In questo video le note del monocordo e delle sfere sono intonate con i rapporti pitagorici.'],
-verifiche:['M57 è a circa 2.570 anni luce: la luce parte intorno al 545 a.C.','La fondazione di Elea da parte dei Focei è di poco dopo (circa 540 a.C.); Pitagora arriva a Crotone intorno al 530 a.C.','L’esperimento del monocordo è attribuito a Pitagora dalla tradizione antica: è una leggenda istruttiva, non un fatto documentato.','La citazione è di Aristotele (Metafisica, 985b–986a), che parla dei Pitagorici: Pitagora non ha lasciato scritti. Il ritratto è libero.'],
+verifiche:['Regola delle distanze incerte: si usa il valore, dentro le stime pubblicate (circa 2.000–2.600 anni luce), che porta all’evento; nel video è indicato come «stima incerta».','Con 2.560 anni luce la luce parte intorno al 535 a.C.: Elea è stata fondata dai Focei da pochi anni (circa 540 a.C.) e Pitagora arriva a Crotone (circa 530 a.C.).','L’esperimento del monocordo è attribuito a Pitagora dalla tradizione antica: è una leggenda istruttiva, non un fatto documentato.','La citazione è di Aristotele (Metafisica, 985b–986a), che parla dei Pitagorici: Pitagora non ha lasciato scritti. Il ritratto è libero.'],
 daDecidere:['Il dialogo e la battuta finale sono proposte: vanno presi dal testo del libro.','Lux qui prende l’aspetto di una ragazza greca di Velia (dallo storyboard): è disegnata come figura di luce, senza volto.','Il numero di pagina va fissato con l’impaginato.']
 };
 window.SCENA=(()=>{

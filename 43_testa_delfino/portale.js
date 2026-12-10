@@ -8,7 +8,7 @@ anniFa:5200,arrivo:'Egitto: la luce della Testa di Delfino parte',etichettaArriv
 dove:{tipo:'mappa',box:[27.6,22.2,35.4,32.6],punto:[32.78,25.1],etichetta:'qui: Nekhen (Ieracompoli), Alto Egitto',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Nilo',30.6,27.6,'#bfe3ff'],['Mar Rosso',34.4,26.4,'#bfe3ff'],['Mediterraneo',29.6,32.1,'#bfe3ff']]},
 capScena:'Le due corone',epoca:'circa 3.100 a.C. · Egitto',
 didascalie:['Lungo il Nilo ci sono due regni: l’Alto Egitto, a sud, e il Basso Egitto, sul delta. Ognuno ha la sua corona: una bianca, una rossa.','Intorno al 3.100 a.C. un re dell’Alto Egitto, Narmer, li riunisce. Sulla sua «tavolozza» di pietra porta prima una corona, poi l’altra.','Nasce l’Egitto dei faraoni, che durerà tremila anni. E proprio in questi secoli si comincia a scrivere con i geroglifici.'],
-frase:['«Due corone su una testa sola.»','«E tremila anni di faraoni. Le piramidi arriveranno fra cinque secoli.»'],pagina:'…',capitolo:'Portale 43',
+frase:['«Due corone su una testa sola.»','«E tremila anni di faraoni. Le piramidi arriveranno fra cinque secoli.»'],pagina:'367',capitolo:'Portale 43',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,210,150,.95)',rimLow:'rgba(255,220,170,.9)'},
 suono:{vento:.06,rombo:0,rumoreScena:['lowpass',600,500,.6,.04,3,3]},
 scienza:['La «tavolozza di Narmer», trovata a Nekhen (Ieracompoli) nel 1898, mostra il re con la corona bianca dell’Alto Egitto su un lato e con la corona rossa del Basso Egitto sull’altro. Oggi è al Museo Egizio del Cairo.','Narmer è considerato il primo re dell’Egitto unito, intorno al 3.100 a.C.: l’inizio della I dinastia.','Sulla tavolozza ci sono anche alcuni dei più antichi geroglifici, tra cui il nome del re: un pesce gatto (nar) e uno scalpello (mer).'],

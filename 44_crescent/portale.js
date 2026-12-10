@@ -8,7 +8,7 @@ anniFa:5000,arrivo:'La luce della Crescent parte',etichettaArrivo:'La luce della
 dove:{tipo:'mappa',box:[-6.4,49.6,2.2,54.2],punto:[-1.826,51.179],etichetta:'qui: Stonehenge (Inghilterra)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Inghilterra',-1,52.8,'#3b2a1a'],['Galles',-3.9,52.3,'#3b2a1a'],['Manica',-2.4,50.2,'#bfe3ff']]},
 capScena:'Il primo cerchio',epoca:'circa 3.000 a.C. · Stonehenge',
 didascalie:['Nella piana di Salisbury, in Inghilterra, si scava un grande cerchio: un fossato e un terrapieno bianco di gesso, largo più di cento metri.','Si scava con picconi fatti di corna di cervo. Dentro il cerchio si piantano pali, o forse le prime pietre, in 56 buche.','Le grandi pietre arriveranno cinque secoli dopo. Alcune verranno da più di 200 chilometri, dalle colline del Galles.'],
-frase:['«Stonehenge… senza le pietre?»','«Prima viene il cerchio. Le cose grandi cominciano sempre da un segno per terra.»'],pagina:'…',capitolo:'Portale 44',
+frase:['«Stonehenge… senza le pietre?»','«Prima viene il cerchio. Le cose grandi cominciano sempre da un segno per terra.»'],pagina:'369',capitolo:'Portale 44',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,195,150,.95)',rimLow:'rgba(255,210,170,.9)'},
 suono:{vento:.12,rombo:0,rumoreScena:['bandpass',3000,2600,3,.015,3,3]},
 scienza:['La prima Stonehenge, intorno al 3.000 a.C., era un recinto circolare di circa 110 metri: un fossato e un terrapieno di gesso, con 56 buche lungo il bordo (le «buche di Aubrey»).','Nel fossato sono stati trovati picconi di corna di cervo usati per scavare: alcuni sono serviti a datare il monumento.','I grandi blocchi di arenaria (i sarsen) arrivano verso il 2.500 a.C.; le «pietre blu» vengono dalle colline di Preseli, in Galles, a circa 225 km.'],

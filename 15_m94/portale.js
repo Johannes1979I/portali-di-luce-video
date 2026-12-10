@@ -8,7 +8,7 @@ anniFa:16e6,arrivo:'Miocene: la luce di M94 parte',etichettaArrivo:'La luce di M
 dove:{tipo:'globo',lon0:15,lat0:30,punto:[0.6,43.5],etichetta:'qui, oggi, la Francia del sud',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora l’Africa e l’Arabia avevano appena toccato l’Asia.',nomi:[['Africa',18,8,'#3b2a1a'],['Arabia',45,22,'#3b2a1a']]},
 capScena:'Miocene',epoca:'16 milioni di anni fa · Miocene',
 didascalie:['L’Africa e l’Arabia hanno toccato l’Asia: tra i continenti c’è un ponte di terra.','Da lì arrivano in Europa i Gomphotherium: mastodonti con quattro zanne, due sopra e due sotto.','Sono lontani parenti degli elefanti di oggi: con la proboscide e le zanne strappano rami, cortecce e radici.'],
-frase:['«Quattro zanne? È un elefante potenziato.»','«Gli elefanti di oggi ne hanno solo due. A volte l’evoluzione toglie.»'],pagina:'212',capitolo:'Capitolo VIII',
+frase:['«Quattro zanne? È un elefante potenziato.»','«Gli elefanti di oggi ne hanno solo due. A volte l’evoluzione toglie.»'],pagina:'210',capitolo:'Capitolo VIII',
 personaggi:{x:.3,u:.5,forma:.3,rimTop:'rgba(255,215,150,.95)',rimLow:'rgba(255,225,160,.9)'},
 suono:{scena:[61.74,92.5,123.5,155.6,185],vento:.05,rombo:0,rumoreScena:['bandpass',2600,2300,3,.015,3,3]},
 scienza:['Circa 19–17 milioni di anni fa l’Africa-Arabia si salda all’Asia: proboscidati africani come il Gomphotherium passano in Eurasia.','Il Gomphotherium angustidens era alto circa 3 metri alla spalla, con due zanne superiori e due inferiori a forma di pala.','In Francia è famoso il sito di Sansan (Gers), ricchissimo di mammiferi del Miocene.'],

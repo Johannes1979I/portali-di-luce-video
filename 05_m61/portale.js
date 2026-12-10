@@ -8,7 +8,7 @@ anniFa:52e6,arrivo:'Eocene: la luce di M61 parte',etichettaArrivo:'La luce di M6
 dove:{tipo:'mappa',box:[-11,44.5,13,57.5],punto:[-.1,51.5],etichetta:'qui, oggi, Londra',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora il mare copriva gran parte di questa zona.',nomi:[['Mare del Nord',3.5,55.6,'#bfe3ff'],['Atlantico',-8,47,'#bfe3ff']]},
 capScena:'Eocene',epoca:'52 milioni di anni fa · Eocene',
 didascalie:['Dove oggi c’è Londra cresce una foresta tropicale, con le palme sulla riva del mare.','Tra le felci passa l’Hyracotherium, uno dei primi cavalli: è grande come una volpe.','Sui rami salta un piccolo primate: un lontano parente delle scimmie, e anche nostro.'],
-frase:['«C’era un’altra strada. Venti passi.»','«Le strade più corte non sono sempre quelle che si misurano.»'],pagina:'127',capitolo:'Capitolo VI',
+frase:['«C’era un’altra strada. Venti passi.»','«Le strade più corte non sono sempre quelle che si misurano.»'],pagina:'125',capitolo:'Capitolo VI',
 personaggi:{x:.42,u:.5,forma:.08,rimTop:'rgba(200,255,200,.6)',rimLow:'rgba(255,225,150,.85)'},
 suono:{scena:[61.74,92.5,123.5,155.6,185],vento:.04,rombo:0,rumoreScena:['bandpass',3200,3000,6,.012,3,3]},
 scienza:['L’Argilla di Londra (London Clay) conserva semi e frutti di una foresta tropicale, comprese palme di mangrovia (Nypa).','I primi resti di Hyracotherium furono trovati proprio nell’Argilla di Londra, nel Kent.','In Inghilterra si trovano anche alcuni dei primati più antichi d’Europa (Cantius).'],

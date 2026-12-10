@@ -8,7 +8,7 @@ anniFa:40e6,arrivo:'Eocene: la luce di NGC 4565 parte',etichettaArrivo:'La luce 
 dove:{tipo:'mappa',box:[22,22,38,35],punto:[30.03,29.27],etichetta:'qui, oggi, Wadi Al-Hitan (Egitto)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora qui c’era il mare della Tetide.',nomi:[['Mediterraneo',27,33.6,'#bfe3ff'],['Egitto',28,26,'#3b2a1a'],['Mar Rosso',36.2,24.2,'#bfe3ff']]},
 capScena:'Eocene',epoca:'40 milioni di anni fa · Eocene',
 didascalie:['Dove oggi c’è il deserto egiziano si stende il mare caldo della Tetide.','Nuota il Basilosaurus, lungo come un autobus e mezzo. Ha ancora due zampette posteriori, minuscole.','Intanto, lontano, l’India spinge contro l’Asia: l’Himalaya comincia a sollevarsi.'],
-frase:['«Ha ancora i piedi!»','«Gli sono rimasti dalla terra. La storia lascia sempre una traccia.»'],pagina:'144',capitolo:'Capitolo VII',
+frase:['«Ha ancora i piedi!»','«Gli sono rimasti dalla terra. La storia lascia sempre una traccia.»'],pagina:'142',capitolo:'Capitolo VII',
 personaggi:{x:.24,u:.44,y:1.02,forma:.1},
 suono:{scena:[58.27,87.31,116.5,155.6,174.6],vento:.04,rombo:0,rumoreScena:['lowpass',420,380,.5,.09,3,3]},
 scienza:['Wadi Al-Hitan, la «Valle delle balene», è un sito Patrimonio dell’Umanità UNESCO nel deserto egiziano.','Lì si trovano centinaia di scheletri di balene antiche, tra cui il Basilosaurus, lungo fino a circa 18 metri.','Le sue zampe posteriori erano lunghe circa mezzo metro: non servivano più per camminare.'],

@@ -8,7 +8,7 @@ anniFa:2900,arrivo:'Assiria: la luce di Sh2-171 parte',etichettaArrivo:'La luce 
 dove:{tipo:'mappa',box:[38,32.4,47.2,38.6],punto:[43.33,36.1],etichetta:'qui: Nimrud (Iraq)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Tigri',44.3,35,'#bfe3ff'],['Eufrate',40.2,35.2,'#bfe3ff'],['Assiria',42.6,37,'#3b2a1a']]},
 capScena:'Il palazzo di Nimrud',epoca:'879 a.C. · Nimrud',
 didascalie:['In Assiria il re Assurnasirpal II fa di Nimrud la sua capitale. Le porte del palazzo sono custodite da tori alati con la testa d’uomo.','Per l’inaugurazione, nell’879 a.C., offre un banchetto di dieci giorni. Secondo la sua stele, gli invitati furono 69.574.','Gli Assiri sono guerrieri temuti, ma i loro scribi sono anche attenti osservatori del cielo: annotano eclissi, comete e il moto dei pianeti.'],
-frase:['«Settantamila invitati?»','«Lo dice il re. Sulle pietre, i re contavano sempre un po’ in grande.»'],pagina:'…',capitolo:'Portale 48',
+frase:['«Settantamila invitati?»','«Lo dice il re. Sulle pietre, i re contavano sempre un po’ in grande.»'],pagina:'377',capitolo:'Portale 48',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,190,130,.95)',rimLow:'rgba(255,205,150,.9)'},
 suono:{vento:.04,rombo:0,rumoreScena:['bandpass',1200,1000,1.2,.03,3,3]},
 scienza:['Assurnasirpal II regnò sull’Assiria dall’883 all’859 a.C. e spostò la capitale a Kalkhu, l’attuale Nimrud, sul fiume Tigri.','La «stele del banchetto», trovata nel 1951, racconta la festa per l’inaugurazione del palazzo (879 a.C.): 69.574 invitati per dieci giorni.','Le porte erano custodite dai lamassu, tori alati con la testa umana: hanno cinque zampe, per sembrare fermi visti di fronte e in cammino visti di lato.'],

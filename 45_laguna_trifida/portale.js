@@ -8,7 +8,7 @@ anniFa:4100,arrivo:'Ur: la luce della Laguna parte',etichettaArrivo:'La luce del
 dove:{tipo:'mappa',box:[41.6,28.6,50.2,34.2],punto:[46.1,30.96],etichetta:'qui: Ur (Iraq)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora il mare arrivava più vicino a Ur.',nomi:[['Eufrate',43.4,32.2,'#bfe3ff'],['Tigri',45.6,33.4,'#bfe3ff'],['Golfo Persico',48.8,29.4,'#bfe3ff']]},
 capScena:'La prima legge',epoca:'circa 2.100 a.C. · Ur',
 didascalie:['A Ur, in Mesopotamia, il re Ur-Nammu fa costruire una grande ziggurat: una montagna di mattoni, con un tempio in cima.','E fa scrivere su tavolette d’argilla le prime leggi che conosciamo: un elenco di colpe, e per ognuna la sua pena.','Per molte colpe la pena non è una vendetta, ma una multa in argento. La giustizia comincia a essere scritta, perché tutti possano conoscerla.'],
-frase:['«Le prime leggi… scritte sull’argilla.»','«Scritte vuol dire uguali domani come oggi. È questo che le rende leggi.»'],pagina:'…',capitolo:'Portale 45',
+frase:['«Le prime leggi… scritte sull’argilla.»','«Scritte vuol dire uguali domani come oggi. È questo che le rende leggi.»'],pagina:'371',capitolo:'Portale 45',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,195,140,.95)',rimLow:'rgba(255,210,160,.9)'},
 suono:{vento:.06,rombo:0,rumoreScena:['bandpass',2600,2400,3,.015,3,3]},
 scienza:['Il Codice di Ur-Nammu, re di Ur (circa 2.112–2.095 a.C.), è la più antica raccolta di leggi giunta fino a noi: più antica di tre secoli del più famoso Codice di Hammurabi.','Molte pene sono multe in argento, misurato in mine e sicli: per esempio, per chi rompe un osso a un altro.','La grande ziggurat di Ur, costruita da Ur-Nammu e da suo figlio Shulgi, è ancora in piedi nella parte bassa, restaurata nel Novecento.'],
