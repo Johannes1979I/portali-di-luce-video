@@ -13,7 +13,7 @@ incontro:{durata:34,momento:14,capitolo:'Di nuovo Galileo',epoca:'Padova · inve
   didascalie:[[2.4,8.4,'Galileo non ha ancora un cannocchiale. Lo costruirà qui, a Padova, nel 1609, e cambierà per sempre il modo di guardare il cielo.'],[8.7,13.2,'Al telescopio Albireo si divide in due stelle: una d’oro e una azzurra.']],
   battute:[[15.4,19,'personaggio','Tu… ti ho già visto. A Pisa, sui gradini del Duomo.'],[19.3,22.6,'ragazzo','Per te sono passati undici anni. Per me, un portale.'],[22.9,27,'personaggio','Allora resta a guardare. Qui costruirò un occhio nuovo per il cielo.']],
   citazione:{t0:27.4,t1:33.6,testo:'…in Padova, dove ho consumato li diciotto anni migliori di tutta la mia età.',fonte:'Galileo Galilei, lettera a Fortunio Liceti, 1640'}},
-frase:['«Diciotto anni a Padova…»','«E in una di quelle notti punterà al cielo il suo cannocchiale.»'],pagina:'…',capitolo:'Portale 67',
+frase:['«Diciotto anni a Padova…»','«Ed in una di quelle notti punterà al cielo il suo cannocchiale.»'],pagina:'…',capitolo:'Portale 67',
 personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,205,150,.95)',rimLow:'rgba(255,215,170,.9)'},
 suono:{vento:.04,rombo:0,rumoreScena:['bandpass',1200,900,1,.018,3,3]},
 scienza:['Albireo è la stella doppia più bella del cielo: una gigante arancione e una stella azzurra più piccola. Non è chiaro se girino davvero l’una intorno all’altra.','Galileo insegnò matematica a Padova dal dicembre 1592 al 1610. Qui, nel 1609, costruì il suo cannocchiale.','L’orologio astronomico della Torre dell’Orologio di Padova (1437) riprende quello di Jacopo Dondi del 1344. Nel suo quadrante manca un segno: la Bilancia.'],
