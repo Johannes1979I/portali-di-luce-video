@@ -8,7 +8,7 @@ anniFa:10.7e6,arrivo:'Miocene: la luce di IC 342 parte',etichettaArrivo:'La luce
 dove:{tipo:'mappa',box:[-5,37.6,8.5,45.2],punto:[2.0,41.55],etichetta:'qui, oggi, il Vallès-Penedès (Catalogna)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Mediterraneo',5,39.6,'#bfe3ff'],['Spagna',-2.5,40.2,'#3b2a1a'],['Francia',2.5,44.4,'#3b2a1a']]},
 capScena:'Miocene',epoca:'10,7 milioni di anni fa · Miocene',
 didascalie:['Dall’America del Nord, attraverso un ponte di terra all’estremo nord, arrivano in Eurasia nuovi cavalli.','Sono gli Hipparion: hanno tre dita per zampa e corrono in branco.','Le praterie si allargano: il clima diventa un po’ più fresco e più secco.'],
-frase:['«Tre dita per zampa… e i cavalli di oggi?»','«Uno solo, lo zoccolo. Le altre due dita sono diventate ossicini nascosti.»'],pagina:'209',capitolo:'Capitolo VIII',
+frase:['«Tre dita per zampa… e i cavalli di oggi?»','«Uno solo, lo zoccolo. Le altre due dita sono diventate ossicini nascosti.»'],pagina:'208',capitolo:'Capitolo VIII',
 personaggi:{x:.3,u:.5,forma:.36,rimTop:'rgba(255,205,140,.95)',rimLow:'rgba(255,225,160,.9)'},
 suono:{scena:[69.3,103.8,138.6,174.6,207.7],vento:.08,rombo:.05,rumoreScena:['lowpass',140,120,.7,.1,3,3]},
 scienza:['Gli Hipparion arrivano in Europa circa 11 milioni di anni fa dal Nord America, passando per la Beringia: i paleontologi lo chiamano «l’evento Hipparion».','Nel Vallès-Penedès, vicino a Barcellona, questo arrivo è datato con precisione a circa 11,1 milioni di anni fa.','Il cavallo di oggi ha un solo dito per zampa; le altre due dita sono rimaste come piccole ossa lungo lo stinco.'],

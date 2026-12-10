@@ -8,7 +8,7 @@ anniFa:9500,arrivo:'Neolitico: la luce di Pacman parte',etichettaArrivo:'La luce
 dove:{tipo:'mappa',box:[25,33.5,42,42.5],punto:[32.83,37.67],etichetta:'qui: Çatalhöyük (Turchia)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Mediterraneo',30,34.6,'#bfe3ff'],['Mar Nero',34.5,42.2,'#bfe3ff'],['Anatolia',36.5,39.2,'#3b2a1a']]},
 capScena:'Neolitico',epoca:'circa 7.500 a.C. · Çatalhöyük',
 didascalie:['Nella piana di Konya, in Turchia, migliaia di persone vivono in case di mattoni crudi, attaccate l’una all’altra.','Non ci sono strade e non ci sono porte: si cammina sui tetti e si entra in casa da un buco, scendendo con una scala.','Dentro dipingono tori e avvoltoi. E forse un vulcano che erutta: potrebbe essere una delle prime mappe.'],
-frase:['«Una città… sui tetti!»','«Il tetto era la piazza. Le scale erano le porte.»'],pagina:'231',capitolo:'Capitolo VIII',
+frase:['«Una città… sui tetti!»','«Il tetto era la piazza. Le scale erano le porte.»'],pagina:'230',capitolo:'Capitolo VIII',
 personaggi:{x:.17,u:.47,forma:.6,rimTop:'rgba(255,195,140,.95)',rimLow:'rgba(255,215,160,.9)'},
 suono:{scena:[69.3,103.8,138.6,174.6,207.7],vento:.06,rombo:0,rumoreScena:['bandpass',1200,1000,1.5,.018,3,3]},
 scienza:['Çatalhöyük, nella piana di Konya (Turchia), fu abitata da circa 7.100 a 5.950 a.C.: vi vissero fino a qualche migliaio di persone.','Le case non avevano porte: si entrava da un’apertura nel tetto, con una scala di legno. I tetti facevano da strade e da piazze.','Una pittura murale con una fila di case e un monte a due punte è stata letta come una mappa del villaggio con il vulcano Hasan Dağı; altri studiosi pensano che sia solo una decorazione.'],

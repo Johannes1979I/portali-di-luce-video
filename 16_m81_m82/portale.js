@@ -8,7 +8,7 @@ anniFa:12e6,arrivo:'Miocene: la luce di M81 parte',etichettaArrivo:'La luce di M
 dove:{tipo:'mappa',box:[4.5,44.2,17.5,52.4],punto:[10.6,47.93],etichetta:'qui, oggi, Pforzen (Baviera)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora a nord delle Alpi c’erano fiumi, laghi e foreste.',nomi:[['Adriatico',14.2,44.6,'#bfe3ff'],['Alpi',11.5,46.6,'#3b2a1a'],['Germania',10.5,50.6,'#3b2a1a'],['Francia',6.3,47.3,'#3b2a1a']]},
 capScena:'Miocene',epoca:'12 milioni di anni fa · Miocene',
 didascalie:['In Baviera un fiume scorre tra foreste calde e umide.','Sui rami cammina Danuvius: una scimmia alta circa un metro, che sta in piedi sulle gambe.','Con le braccia si tiene ai rami più alti. Forse il camminare eretto è cominciato così, sugli alberi.'],
-frase:['«Cammina… come me?»','«Quasi. Ma su un ramo, a dieci metri da terra.»'],pagina:'207',capitolo:'Capitolo VIII',
+frase:['«Cammina… come me?»','«Quasi. Ma su un ramo, a dieci metri da terra.»'],pagina:'206',capitolo:'Capitolo VIII',
 personaggi:{x:.3,u:.5,forma:.33,rimTop:'rgba(220,255,190,.85)',rimLow:'rgba(255,225,160,.9)'},
 suono:{scena:[73.42,110,146.8,185,220],vento:.03,rombo:0,rumoreScena:['bandpass',3400,3000,4,.018,3,3]},
 scienza:['I resti di Danuvius guggenmosi vengono dalla cava di argilla di Hammerschmiede, vicino a Pforzen (Baviera), e hanno circa 11,6 milioni di anni.','È stato descritto nel 2019: gambe e braccia fanno pensare a una scimmia che camminava eretta sui rami, aggrappandosi con le braccia.','Pesava circa 17–31 chili, come un bambino di sei-dieci anni.'],
