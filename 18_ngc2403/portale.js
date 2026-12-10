@@ -8,7 +8,7 @@ anniFa:8e6,arrivo:'Miocene: la luce di NGC 2403 parte',etichettaArrivo:'La luce 
 dove:{tipo:'mappa',box:[6.8,38.2,14.6,45.2],punto:[10.95,43.03],etichetta:'qui, oggi, Monte Bamboli (Grosseto)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora Toscana e Sardegna erano un arcipelago di isole.',nomi:[['Tirreno',11.4,40.6,'#bfe3ff'],['Sardegna',9.0,40.1,'#3b2a1a'],['Toscana',11.3,43.5,'#3b2a1a']]},
 capScena:'Miocene',epoca:'8 milioni di anni fa · Miocene',
 didascalie:['Toscana e Sardegna sono un arcipelago di isole, con paludi e foreste.','Qui vive l’Oreopithecus, la «scimmia di Monte Bamboli». Sulle isole non ci sono grandi predatori.','Il suo scheletro più famoso è stato trovato nel 1958, in una miniera di lignite della Maremma.'],
-frase:['«Una scimmia toscana!»','«Toscana prima della Toscana. E tutta per lei.»'],pagina:'217',capitolo:'Capitolo VIII',
+frase:['«Una scimmia toscana!»','«Toscana prima della Toscana. E tutta per lei.»'],pagina:'218',capitolo:'Capitolo VIII',
 personaggi:{x:.3,u:.5,forma:.4,rimTop:'rgba(210,240,200,.85)',rimLow:'rgba(255,225,160,.9)'},
 suono:{scena:[65.41,98,130.8,164.8,196],vento:.03,rombo:0,rumoreScena:['bandpass',2800,2500,3,.02,3,3]},
 scienza:['L’Oreopithecus bambolii prende il nome da Monte Bamboli, vicino a Massa Marittima, dove fu trovato nell’Ottocento.','Lo scheletro quasi completo fu scoperto il 2 agosto 1958 da Johannes Hürzeler nella miniera di lignite di Baccinello (Grosseto).','La lignite è un carbone giovane: si forma dai resti delle foreste di palude come quella del video.'],

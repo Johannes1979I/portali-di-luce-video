@@ -8,7 +8,7 @@ anniFa:52e6,arrivo:'Eocene: la luce di NGC 3718 parte',etichettaArrivo:'La luce 
 dove:{tipo:'mappa',box:[52,12,92,42],punto:[71.6,33.6],etichetta:'qui, oggi, il Pakistan',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora l’India era ancora separata dall’Asia da un braccio di mare.',nomi:[['India',78,22,'#3b2a1a'],['Asia',80,38,'#3b2a1a'],['Mar Arabico',63,17,'#bfe3ff']]},
 capScena:'Eocene',epoca:'52 milioni di anni fa · Eocene',
 didascalie:['L’India viaggia verso nord come un’enorme zattera: sta per scontrarsi con l’Asia.','Sulla riva caccia il Pakicetus, grande come un lupo: è un antenato delle balene.','Le ossa delle sue orecchie sono già quelle di una balena. I suoi discendenti, un giorno, lasceranno la terra.'],
-frase:['«Lo sa che cosa diventerà?»','«No. Ma l’acqua lo chiama. E lui, adesso, ha cominciato a rispondere.»'],pagina:'129',capitolo:'Capitolo VI',
+frase:['«Lo sa che cosa diventerà?»','«No. Ma l’acqua lo chiama. E lui, adesso, ha cominciato a rispondere.»'],pagina:'130',capitolo:'Capitolo VI',
 personaggi:{x:.38,u:.5,forma:.08},
 suono:{scena:[65.41,98,130.8,174.6,196],vento:.05,rombo:0,rumoreScena:['lowpass',500,450,.5,.08,3,3]},
 scienza:['Il Pakicetus visse circa 50 milioni di anni fa in quello che oggi è il Pakistan.','Si riconosce come antenato delle balene dalla forma dell’orecchio interno e del cranio.','L’India comincia a urtare l’Asia circa 50 milioni di anni fa: da quello scontro nascerà l’Himalaya.'],

@@ -8,7 +8,7 @@ anniFa:31e6,arrivo:'Oligocene: la luce di M104 parte',etichettaArrivo:'La luce d
 dove:{tipo:'globo',lon0:65,lat0:38,punto:[63.5,48.5],etichetta:'qui, oggi, il Kazakistan',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora i continenti erano in posizioni un po’ diverse.',nomi:[['Asia',90,55,'#3b2a1a'],['India',78,20,'#3b2a1a']]},
 capScena:'Oligocene',epoca:'31 milioni di anni fa · Oligocene',
 didascalie:['In Asia centrale il mondo è più fresco e più secco di prima: boschi radi e grandi spazi aperti.','Qui vive il Paraceratherium, il mammifero di terra più grande mai esistito: pesa quanto tre elefanti.','Non ha corna e ha il collo lungo: bruca le foglie in cima agli alberi, con la testa a circa 7 metri d’altezza.'],
-frase:['«È… un rinoceronte giraffa?»','«Un rinoceronte senza corno, alto come una casa. La Terra sa esagerare.»'],pagina:'152',capitolo:'Capitolo VII',
+frase:['«È… un rinoceronte giraffa?»','«Un rinoceronte senza corno, alto come una casa. La Terra sa esagerare.»'],pagina:'153',capitolo:'Capitolo VII',
 personaggi:{x:.3,u:.46,forma:.18,rimTop:'rgba(255,200,130,.95)',rimLow:'rgba(255,220,160,.9)'},
 suono:{scena:[55,82.41,110,146.8,164.8],vento:.09,rombo:0,rumoreScena:['bandpass',800,600,.5,.04,3,3]},
 scienza:['Il Paraceratherium era un rinoceronte senza corno: alto circa 4,8 metri alla spalla, pesava 15–20 tonnellate.','I suoi fossili si trovano in Asia, dal Kazakistan alla Mongolia, alla Cina e al Pakistan, in rocce di circa 34–23 milioni di anni fa.','Dopo il raffreddamento di 34 milioni di anni fa il clima dell’Asia centrale diventa più secco e più aperto.'],

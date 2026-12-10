@@ -8,7 +8,7 @@ anniFa:28e6,arrivo:'Oligocene: la luce di M51 parte',etichettaArrivo:'La luce di
 dove:{tipo:'mappa',box:[0.5,38.2,13.5,46.6],punto:[5.45,43.53],etichetta:'qui, oggi, Aix-en-Provence',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora Sardegna e Corsica erano attaccate alla Provenza.',nomi:[['Corsica',10.5,42.3,'#f4f1ea'],['Sardegna',10.9,40.0,'#f4f1ea'],['Mediterraneo',5.2,40.6,'#bfe3ff']]},
 capScena:'Oligocene',epoca:'28 milioni di anni fa · Oligocene',
 didascalie:['Sardegna e Corsica sono ancora attaccate alla Francia, proprio qui, in Provenza.','Ma la crosta si sta spaccando: nascono lunghe valli con laghi, palme, pesci e insetti.','Da questa crepa nascerà un mare. Sardegna e Corsica si staccheranno e ruoteranno fino al loro posto di oggi.'],
-frase:['«Quindi la Sardegna era attaccata qui?»','«Proprio qui. Anche le isole, a volte, partono per un viaggio.»'],pagina:'154',capitolo:'Capitolo VII',
+frase:['«Quindi la Sardegna era attaccata qui?»','«Proprio qui. Anche le isole, a volte, partono per un viaggio.»'],pagina:'155',capitolo:'Capitolo VII',
 personaggi:{x:.36,u:.5,forma:.2,rimTop:'rgba(255,210,170,.9)',rimLow:'rgba(255,225,170,.85)'},
 suono:{scena:[65.41,98,130.8,174.6,196],vento:.05,rombo:.08,rumoreScena:['bandpass',3000,2600,4,.012,3,3]},
 scienza:['Circa 30 milioni di anni fa la crosta tra Provenza e Sardegna-Corsica comincia ad allungarsi e a spaccarsi.','Nei laghi di queste valli, ad Aix-en-Provence, si sono conservati insetti, pesci e foglie di palma dell’Oligocene.','Tra circa 21 e 16 milioni di anni fa Sardegna e Corsica si staccano e ruotano in senso antiorario: si apre il mare tra Francia e Sardegna.'],

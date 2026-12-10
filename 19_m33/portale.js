@@ -8,7 +8,7 @@ anniFa:2.73e6,arrivo:'Pliocene: la luce di M33 parte',etichettaArrivo:'La luce d
 dove:{tipo:'globo',lon0:-20,lat0:12,punto:[40.85,11.35],etichetta:'qui, oggi, Ledi-Geraru (Etiopia)',titolo:'Dove siamo',nota:'Sono le coste di oggi. Dall’altra parte dell’oceano, Panama.',nomi:[['Africa',18,2,'#3b2a1a'],['Panama',-80,4,'#ffe7b8'],['Atlantico',-35,18,'#bfe3ff']]},
 capScena:'Pliocene',epoca:'2,7 milioni di anni fa · Pliocene',
 didascalie:['Tra le due Americhe il mare si chiude: nasce l’istmo di Panama, e le correnti degli oceani cambiano strada.','Il clima del mondo diventa più fresco e più secco. In Africa orientale le foreste lasciano posto alle praterie.','Qui, in Etiopia, cammina uno dei primi Homo, i primi della nostra famiglia. Di lui ci resta mezza mandibola.'],
-frase:['«È… uno di noi?»','«Uno dei primi. Di lui resta mezza mandibola, ma è di famiglia.»'],pagina:'219',capitolo:'Capitolo VIII',
+frase:['«È… uno di noi?»','«Uno dei primi. Di lui resta mezza mandibola, ma è di famiglia.»'],pagina:'220',capitolo:'Capitolo VIII',
 personaggi:{x:.2,u:.36,forma:.42,rimTop:'rgba(255,200,140,.95)',rimLow:'rgba(255,225,160,.9)'},
 suono:{scena:[65.41,98,130.8,164.8,196],vento:.09,rombo:.04,rumoreScena:['lowpass',160,120,.7,.08,3,3]},
 scienza:['La mandibola LD 350-1 è stata trovata nel 2013 a Ledi-Geraru, nella regione di Afar (Etiopia): ha circa 2,8 milioni di anni ed è il più antico resto attribuito al genere Homo.','Molti studiosi datano la chiusura dell’istmo di Panama a circa 2,8–3 milioni di anni fa: separa Atlantico e Pacifico e cambia le correnti, e con esse il clima.','A Ledi-Geraru, in quel periodo, c’erano praterie aperte, fiumi e laghi, con antilopi e altri animali da pascolo.'],
