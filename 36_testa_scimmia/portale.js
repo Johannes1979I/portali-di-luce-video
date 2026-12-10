@@ -8,7 +8,7 @@ anniFa:6400,arrivo:'Età del rame: la luce della Testa di Scimmia parte',etichet
 dove:{tipo:'mappa',box:[22,40.6,31.4,45.6],punto:[27.87,43.21],etichetta:'qui: Varna (Bulgaria)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Mar Nero',30,43.3,'#bfe3ff'],['Danubio',24.6,43.95,'#bfe3ff'],['Bulgaria',25.2,42.7,'#3b2a1a']]},
 capScena:'Il primo oro',epoca:'circa 4.400 a.C. · Varna',
 didascalie:['Sulle rive di un lago vicino al Mar Nero, dove oggi c’è la città di Varna, vive un popolo di contadini, pastori e artigiani.','Qui si lavora l’oro: perle, dischi, anelli, scettri. È il più antico oro lavorato che conosciamo al mondo.','Le persone più importanti vengono sepolte con i loro ori. Nel 1972 un operaio, scavando, trovò la necropoli: più di tremila oggetti d’oro.'],
-frase:['«Oro… già allora.»','«L’oro dura. Ma non racconta niente: per quello ci vuole qualcuno che si ricordi.»'],pagina:'312',capitolo:'Portale 36',
+frase:['«Oro… già allora.»','«L’oro dura. Ma non racconta niente: per quello ci vuole qualcuno che si ricordi.»'],pagina:'316',capitolo:'Portale 36',
 personaggi:{x:.16,u:.46,forma:.7,rimTop:'rgba(255,200,120,.9)',rimLow:'rgba(255,215,150,.85)'},
 suono:{scena:[58.27,87.3,116.5,146.8,174.6],vento:.05,rombo:0,rumoreScena:['lowpass',600,500,.7,.03,3,3]},
 scienza:['La necropoli di Varna, sulla costa bulgara del Mar Nero, ha circa 300 tombe dell’età del rame, datate intorno al 4.500 a.C.','Vi sono stati trovati più di tremila oggetti d’oro, per circa sei chili: è il più antico oro lavorato del mondo. Una sola tomba (la numero 43) ne conteneva più di un chilo e mezzo.','La necropoli fu scoperta per caso nel 1972, durante i lavori per una linea elettrica. Gli ori oggi sono al Museo archeologico di Varna.'],

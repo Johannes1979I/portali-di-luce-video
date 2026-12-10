@@ -8,7 +8,7 @@ anniFa:7000,arrivo:'Neolitico: la luce di Sh2-237 parte',etichettaArrivo:'La luc
 dove:{tipo:'mappa',box:[4.5,46.8,18,55.2],punto:[11.86,51.2],etichetta:'qui: Goseck (Sassonia-Anhalt)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Mare del Nord',6.4,54.4,'#bfe3ff'],['Germania',9.4,50.2,'#3b2a1a'],['Elba',13.4,52.6,'#bfe3ff']]},
 capScena:'Il solstizio',epoca:'circa 5.000 a.C. · Goseck · 21 dicembre',
 didascalie:['In Germania, a Goseck, c’è un grande cerchio: un fossato e due palizzate di legno, con tre porte. È il giorno più corto dell’anno.','All’alba il Sole sorge proprio dentro la porta di sud-est. Al tramonto, tramonterà dentro quella di sud-ovest.','È uno dei più antichi «osservatori» del Sole che conosciamo: un calendario di legno e di terra, per sapere quando ricomincia la luce.'],
-frase:['«Il giorno più corto… come lunedì.»','«Da settemila anni qualcuno aspetta che la luce ricominci.»'],pagina:'246',capitolo:'Capitolo VIII',
+frase:['«Il giorno più corto… come lunedì.»','«Da settemila anni qualcuno aspetta che la luce ricominci.»'],pagina:'250',capitolo:'Capitolo VIII',
 personaggi:{x:.17,u:.47,forma:.72,rimTop:'rgba(255,210,150,.95)',rimLow:'rgba(255,220,170,.9)'},
 suono:{scena:[69.3,103.8,138.6,174.6,207.7],vento:.1,rombo:0,rumoreScena:['highpass',2600,3400,.6,.02,3,3]},
 scienza:['Il cerchio di Goseck (Sassonia-Anhalt, Germania) fu costruito intorno al 4.900 a.C.: un fossato circolare di circa 75 metri con due palizzate di legno e tre porte.','Due porte sono allineate con il sorgere e il tramonto del Sole al solstizio d’inverno: è uno dei più antichi recinti «solari» conosciuti.','Oggi la palizzata è stata ricostruita e ogni anno, al solstizio, si può vedere il Sole sorgere nella porta.'],

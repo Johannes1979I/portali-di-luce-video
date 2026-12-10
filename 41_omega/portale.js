@@ -8,7 +8,7 @@ anniFa:5500,arrivo:'Età del rame: la luce della Nebulosa Omega parte',etichetta
 dove:{tipo:'mappa',box:[10,44.4,25,53],punto:[20.33,50.33],etichetta:'qui: Bronocice (Polonia)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Vistola',21.4,52,'#bfe3ff'],['Danubio',17.6,47.6,'#bfe3ff'],['Lubiana',14.5,46.3,'#3b2a1a']]},
 capScena:'La ruota',epoca:'circa 3.500 a.C. · Europa centrale',
 didascalie:['Intorno al 3.500 a.C., quasi nello stesso tempo in Mesopotamia e in Europa, compare un’invenzione nuova: la ruota.','Le prime ruote sono dischi pieni di legno, fatti di tavole unite. Le tirano i buoi: carri lenti, ma capaci di portare carichi pesanti.','Su un vaso trovato a Bronocice, in Polonia, qualcuno ha disegnato un carro con quattro ruote: è uno dei più antichi disegni di un veicolo.'],
-frase:['«La ruota! Questa la conosco.»','«Tutti la conoscono. Ma qualcuno, un giorno, l’ha vista girare per la prima volta.»'],pagina:'331',capitolo:'Portale 41',
+frase:['«La ruota! Questa la conosco.»','«Tutti la conoscono. Ma qualcuno, un giorno, l’ha vista girare per la prima volta.»'],pagina:'335',capitolo:'Portale 41',
 personaggi:{x:.16,u:.46,forma:.7,rimTop:'rgba(255,210,160,.9)',rimLow:'rgba(255,220,170,.85)'},
 suono:{scena:[58.27,87.3,116.5,146.8,174.6],vento:.06,rombo:.02,rumoreScena:['bandpass',2800,2600,3.5,.015,3,3]},
 scienza:['Le più antiche prove della ruota e del carro compaiono tra il 3.600 e il 3.400 a.C., quasi insieme in Mesopotamia, nel Caucaso e in Europa centrale.','Il vaso di Bronocice (Polonia), datato tra circa il 3.600 e il 3.400 a.C., porta il disegno di un carro a quattro ruote.','La più antica ruota di legno con il suo asse è stata trovata nelle paludi di Lubiana (Slovenia): ha circa 5.150 anni.'],
