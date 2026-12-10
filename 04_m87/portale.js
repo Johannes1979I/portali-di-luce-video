@@ -8,7 +8,7 @@ anniFa:53.5e6,arrivo:'Eocene: la luce di M87 parte',etichettaArrivo:'La luce di 
 dove:{tipo:'mappa',box:[6,40.5,18.5,47.8],punto:[11.2,45.6],etichetta:'qui, oggi, Bolca (Verona)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora qui c’era il mare.',nomi:[['Adriatico',15.4,43.3,'#bfe3ff']]},
 capScena:'Eocene',epoca:'53 milioni di anni fa · Eocene',
 didascalie:['Il Veneto è sott’acqua: un mare tropicale, caldo e poco profondo, pieno di barriere coralline.','Ci nuotano pesci molto simili a quelli dei mari tropicali di oggi, e piccoli squali.','Fra qualche milione di anni, nel fango di una laguna qui vicino, si formeranno i pesci fossili perfetti di Bolca.'],
-frase:['«Pesci tropicali… in Veneto?»','«Un giorno li vedrai di pietra, in un museo di Verona.»'],pagina:'123',capitolo:'Capitolo VI',
+frase:['«Il nonno puliva un vetro già pulito.»','«Ci sono cose che si puliscono per non farle sparire.»'],pagina:'123',capitolo:'Capitolo VI',
 personaggi:{x:.3,u:.46,y:1.03,forma:.07},
 suono:{scena:[69.3,103.8,138.6,174.6,207.7],vento:.03,rombo:0,rumoreScena:['bandpass',700,500,.4,.06,3,3]},
 scienza:['La Pesciara di Bolca (Verona) è uno dei giacimenti di pesci fossili più famosi del mondo.','Molti fossili di Bolca sono esposti al Museo di Storia Naturale di Verona.','Nella foto si vede il getto di M87: materia spinta via dal buco nero quasi alla velocità della luce.'],

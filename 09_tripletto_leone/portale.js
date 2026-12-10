@@ -8,7 +8,7 @@ anniFa:35e6,arrivo:'Eocene: la luce del Tripletto parte',etichettaArrivo:'La luc
 dove:{tipo:'globo',lon0:28,lat0:22,punto:[30.6,29.4],etichetta:'qui, oggi, il Fayum (Egitto)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora il mare arrivava quasi fin qui.',nomi:[['Africa',20,8,'#3b2a1a'],['Arabia',45,22,'#3b2a1a']]},
 capScena:'Eocene',epoca:'35 milioni di anni fa · fine dell’Eocene',
 didascalie:['Dove oggi c’è il deserto egiziano scorre un grande fiume tra paludi e foreste, vicino al mare.','Nell’acqua bassa pascola l’Arsinoitherium, grande come un rinoceronte, con due enormi corna sul naso.','Sui rami saltano piccole scimmie: tra i loro parenti ci sono gli antenati delle scimmie, e i nostri.'],
-frase:['«Ma questa galassia l’abbiamo già vista!»','«Stessa luce, stesso momento. Il mondo è grande: guardiamone un altro pezzo.»'],pagina:'147',capitolo:'Capitolo VII',
+frase:['«Ma questa galassia l’abbiamo già vista!»','«Stessa luce, stesso momento. Il mondo è grande: guardiamone un altro pezzo.»'],pagina:'150',capitolo:'Capitolo VII',
 personaggi:{x:.28,u:.4,forma:.15,rimTop:'rgba(255,190,120,.95)',rimLow:'rgba(255,220,150,.9)'},
 suono:{scena:[61.74,92.5,123.5,164.8,185],vento:.03,rombo:0,rumoreScena:['bandpass',2800,2400,3,.02,3,3]},
 scienza:['Nel Fayum (Egitto) si trovano fossili di foreste e paludi di circa 37–30 milioni di anni fa: alberi, coccodrilli, i primi parenti degli elefanti e tantissimi primati.','L’Arsinoitherium aveva due grandi corna affiancate sul naso; non era un rinoceronte ma un animale di un gruppo oggi estinto.','Nel Fayum vivevano alcune delle scimmie più antiche conosciute, vicine all’antenato comune delle scimmie africane e dell’uomo.'],

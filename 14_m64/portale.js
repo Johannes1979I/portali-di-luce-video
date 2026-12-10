@@ -8,7 +8,7 @@ anniFa:17e6,arrivo:'Miocene: la luce di M64 parte',etichettaArrivo:'La luce di M
 dove:{tipo:'globo',lon0:12,lat0:36,punto:[9.5,48.6],etichetta:'qui, oggi, la Germania del sud',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora il mare copriva parte dell’Europa.',nomi:[['Africa',18,10,'#3b2a1a']]},
 capScena:'Miocene',epoca:'17 milioni di anni fa · Miocene',
 didascalie:['La Terra vive l’Ottimo climatico del Miocene: è di parecchi gradi più calda di oggi.','In Europa crescono palme e alberi della canfora, e nei laghi nuotano i coccodrilli, fino in Germania.','Il ghiaccio dell’Antartide si riduce e il livello del mare è più alto di oggi.'],
-frase:['«Coccodrilli in Germania. Ormai non mi stupisco più.»','«Il clima della Terra è sempre cambiato. Conta quanto in fretta.»'],pagina:'202',capitolo:'Capitolo VIII',
+frase:['«Coccodrilli in Germania. Ormai non mi stupisco più.»','«Il clima della Terra è sempre cambiato. Conta quanto in fretta.»'],pagina:'205',capitolo:'Capitolo VIII',
 personaggi:{x:.36,u:.5,forma:.28,rimTop:'rgba(255,230,160,.9)',rimLow:'rgba(255,225,160,.9)'},
 suono:{scena:[65.41,98,130.8,164.8,196],vento:.03,rombo:0,rumoreScena:['bandpass',3600,3200,5,.015,3,3]},
 scienza:['L’Ottimo climatico del Miocene va da circa 17 a 15 milioni di anni fa: la temperatura media della Terra era di diversi gradi più alta di oggi.','In Germania si trovano fossili di coccodrilli (Diplocynodon), palme e alberi della canfora di quest’epoca.','La calotta dell’Antartide in quel periodo si riduce e si allarga più volte.'],
