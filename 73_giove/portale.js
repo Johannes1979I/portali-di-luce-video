@@ -1,25 +1,25 @@
-/* Portale 73 · Giove → la luce è partita 37 minuti fa; la storia: Parigi, novembre 1676, Ole Rømer scopre che la luce ha una velocità.
+/* Portale 73 · Giove → la luce è partita 38 minuti fa; la storia: Parigi, novembre 1676, Ole Rømer scopre che la luce ha una velocità.
    Video «spettacolare» (personaggio guida: Rømer, STILE.md § 8 bis): Io esce dall'ombra di Giove in ritardo. È il «trucco» del libro. */
 window.PORTALE={
-n:'73',nome:'Giove',costellazione:'Costellazione dei Gemelli',distanza:'≈ 37 minuti luce',scatto:'26 febbraio 2026',scattoAnno:2026,
+n:'73',nome:'Giove',costellazione:'Costellazione dei Gemelli',distanza:'≈ 38 minuti luce',scatto:'26 febbraio 2026',scattoAnno:2026,
 asset:'../asset/73/',fuoco:[.53,.49],zoom:2.4,spegni:false,
 sottotitolo:'Giove e una delle sue lune. Guardandole, nel 1676, si è scoperto che la luce viaggia: è il segreto di tutti i portali.',
 stelle:['Giove con le sue bande di nuvole e, in basso a sinistra, un puntino: una delle sue lune.','Le lune di Giove passano nell’ombra del pianeta e spariscono, come in un’eclissi. Sono un orologio nel cielo.'],
-anniFa:37/525960,luce:{n:37,unita:'minuti',testo:'37 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'9 novembre 1676',arrivo:'Rømer: la luce ha una velocità',etichettaArrivo:'La luce di Giove parte',
+anniFa:38/525960,luce:{n:38,unita:'minuti',testo:'38 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'9 novembre 1676',arrivo:'Rømer: la luce ha una velocità',etichettaArrivo:'La luce di Giove parte',
 dove:{tipo:'mappa',box:[-2.0,47.6,5.4,50.6],punto:[2.336,48.836],etichetta:'qui: Parigi, l’Osservatorio',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Parigi',2.35,49.05,'#3b2a1a'],['Manica',-.6,50.1,'#bfe3ff'],['Senna',1.3,49.35,'#bfe3ff']]},
 capScena:'L’orologio di Giove',epoca:'1676 · Osservatorio di Parigi',
 didascalie:['Parigi, 1676. All’Osservatorio il giovane danese Ole Rømer cronometra le eclissi di Io, la luna di Giove che sparisce nell’ombra del pianeta.','Quando la Terra è lontana da Giove, Io esce dall’ombra in ritardo. Rømer capisce perché: la luce non arriva subito, ci mette tempo.','Annuncia che il 9 novembre Io uscirà dall’ombra con dieci minuti di ritardo sui calcoli. Ed è così.'],
 incontro:{durata:36,momento:16,capitolo:'La luce viaggia',epoca:'Parigi · 9 novembre 1676 · Ole Rømer, 32 anni',
   didascalie:[[1.8,7.4,'Secondo i calcoli Io dovrebbe uscire dall’ombra di Giove alle 5 e 25. Rømer guarda l’orologio a pendolo.'],[7.6,13.4,'Le 5 e 25. Niente. La luce di Io deve ancora attraversare lo spazio fino alla Terra…'],[13.6,15.8,'Le 5 e 35.']],
-  battute:[[17.6,21.4,'personaggio','Dieci minuti di ritardo. La luce non arriva subito: viaggia.'],[21.7,25.6,'ragazzo','Allora ogni stella che ho visto era un messaggio partito tanto tempo fa.'],[25.9,29.4,'personaggio','Sì. Chi guarda il cielo, guarda il passato.']],
+  battute:[[17.6,21.4,'lux','Non ci crederà mai. Ma alla luce non serve che le si creda.'],[21.7,25.6,'ragazzo','Dieci minuti. La luce non arriva subito: viaggia.'],[25.9,29.4,'ragazzo','Quindi è vero. È tutto vero.']],
   note:[[13.6,523.25,.09,3.4],[13.6,783.99,.06,3.4],[13.75,1046.5,.04,3]],
   citazione:{t0:29.8,t1:35.4,testo:'Démonstration touchant le mouvement de la lumière (Dimostrazione sul movimento della luce)',fonte:'Ole Rømer, titolo del suo articolo, Journal des sçavans, 7 dicembre 1676'}},
-frase:['«È tutto vero. La luce viaggia nel tempo.»','«Te l’avevo detto. Adesso lo sai anche tu.»'],pagina:'…',capitolo:'Portale 73',
+frase:['La capii lì, sulla terrazza, la differenza tra sentirsi dire una cosa e saperla.','«Te l’avevo detto. Adesso lo sai anche tu.»'],pagina:'…',capitolo:'Portale 73',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(255,220,170,.9)',rimLow:'rgba(255,205,150,.85)'},
 suono:{vento:.02,rombo:0,rumoreScena:['bandpass',2400,2200,5,.01,3,3]},
-scienza:['Giove è il pianeta più grande. A fine febbraio 2026 era a circa 670 milioni di km: la sua luce arriva in circa 37 minuti.','Rømer stimò che la luce impiega circa 22 minuti ad attraversare l’orbita della Terra (oggi sappiamo che sono circa 16 e mezzo). Era la prima prova che la luce ha una velocità.','Oggi sappiamo che la luce viaggia a quasi 300.000 km al secondo: in un secondo farebbe più di sette volte il giro della Terra.'],
-verifiche:['Giove era all’opposizione il 10 gennaio 2026 (circa 4,2 unità astronomiche); il 26 febbraio era a circa 4,5 unità astronomiche, cioè circa 37 minuti luce. Il piano diceva ≈ 35.','Rømer annunciò all’Accademia delle Scienze, nel settembre 1676, che l’emersione di Io del 9 novembre sarebbe arrivata circa 10 minuti dopo i calcoli; l’articolo uscì il 7 dicembre 1676. Gli orari «5 e 25 / 5 e 35» del video sono illustrativi.','Il dialogo è inventato (è il racconto del libro); il ritratto di Rømer è libero.'],
-daDecidere:['Il dialogo e la battuta finale sono proposte: vanno presi dal testo del libro.','Il numero di pagina va fissato con l’impaginato.','La musica: il momento in cui Io riappare è pensato per un accento forte.']
+scienza:['Giove è il pianeta più grande. A fine febbraio 2026 era a circa 685 milioni di km: la sua luce arriva in circa 38 minuti.','Rømer stimò che la luce impiega circa 22 minuti ad attraversare l’orbita della Terra (oggi sappiamo che sono circa 16 e mezzo). Era la prima prova che la luce ha una velocità.','Oggi sappiamo che la luce viaggia a quasi 300.000 km al secondo: in un secondo farebbe più di sette volte il giro della Terra.'],
+verifiche:['Giove era all’opposizione il 10 gennaio 2026 (circa 4,2 unità astronomiche); il 26 febbraio era a circa 4,58 unità astronomiche, cioè circa 38 minuti luce (il piano diceva ≈ 35, la prima versione del video 37).','Rømer annunciò all’Accademia delle Scienze, nel settembre 1676, che l’emersione di Io del 9 novembre sarebbe arrivata circa 10 minuti dopo i calcoli; l’articolo uscì il 7 dicembre 1676. Gli orari «5 e 25 / 5 e 35» del video sono illustrativi.','Le battute vengono dal libro (capitolo XVIII): Rømer non parla, parlano Lux e Rigel. La presenza di Cassini quella sera è una ricostruzione; il ritratto di Rømer è libero.'],
+daDecidere:[]
 };
 window.SCENA=(()=>{
 const P=window.PORTALE,FOTO=new Image();FOTO.src=P.asset+'foto.jpg';const lerp2=(a,b,u)=>a+(b-a)*u;

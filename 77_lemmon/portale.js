@@ -5,16 +5,16 @@ n:'77',nome:'Cometa C/2025 A6 (Lemmon)',costellazione:'Costellazione del Serpent
 asset:'../asset/77/',fuoco:[.455,.353],zoom:1.9,spegni:false,
 sottotitolo:'Una cometa che torna dopo più di mille anni: l’ultima volta passò sopra il Medioevo che abbiamo già visto.',
 stelle:['La cometa Lemmon: la testa verde in alto e una lunga coda di gas, sottile e mossa dal vento del Sole.','Nei riquadri, la stessa cometa elaborata per mostrare i filamenti della coda.'],
-anniFa:5/525960,luce:{n:5,unita:'minuti',testo:'5 minuti',nota:'prima dello scatto',ponte:'Ma l’ultima volta era passata molto prima'},dataArrivo:'circa 680',arrivo:'La cometa passa sopra il Molise dei cavalieri',etichettaArrivo:'La luce della cometa parte',
+anniFa:5/525960,luce:{n:5,unita:'minuti',testo:'5 minuti',nota:'prima dello scatto',ponte:'Ma l’ultima volta era passata molto prima'},dataArrivo:'circa 682',arrivo:'La cometa passa sopra il Molise dei cavalieri',etichettaArrivo:'La luce della cometa parte',
 dove:{tipo:'mappa',box:[13.4,40.9,15.6,42.2],punto:[14.52,41.48],etichetta:'qui: Campochiaro, tra Boiano e Sepino',titolo:'Dove siamo',nota:'Lo stesso posto del portale 61.',nomi:[['Matese',14.3,41.43,'#3b2a1a'],['Benevento',14.78,41.13,'#3b2a1a'],['Adriatico',15.3,42.05,'#bfe3ff']]},
-capScena:'La cometa del Medioevo',epoca:'circa 680 · Molise',
-didascalie:['Ottobre 2025: la cometa Lemmon passa a circa 90 milioni di km dalla Terra. Si vede anche a occhio nudo.','Il suo giro intorno al Sole dura più di mille anni: l’ultima volta era passata intorno al 680, nell’Alto Medioevo.','Quelle notti i cavalieri bulgari del Molise potevano vederla sopra il Matese, come l’abbiamo vista noi.'],
-frase:['«L’ho già vista! Sopra i cavalieri del Molise.»','«Le comete sono messaggere: tornano a trovarci, a volte dopo mille anni.»'],pagina:'…',capitolo:'Portale 77',
+capScena:'La cometa del Medioevo',epoca:'circa 682 · Molise',
+didascalie:['Ottobre 2025: la cometa Lemmon passa a circa 90 milioni di km dalla Terra. Si vede anche a occhio nudo.','Il suo giro intorno al Sole dura più di mille anni: l’ultima volta era passata intorno al 682 (stima incerta), nell’Alto Medioevo.','Quelle notti i cavalieri bulgari del Molise potevano vederla sopra il Matese, come l’abbiamo vista noi.'],
+frase:['Qualcuno la guardava. Ci stavamo tutti.','«È il suo cuore. Si consuma un po’. Ma è così che si vede.»'],pagina:'…',capitolo:'Portale 77',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(150,240,200,.85)',rimLow:'rgba(255,210,160,.85)'},
 suono:{vento:.08,rombo:0,rumoreScena:['bandpass',600,500,1,.02,3,3]},
 scienza:['La cometa C/2025 A6 fu scoperta il 3 gennaio 2025 dal Mount Lemmon Survey, in Arizona. Passò alla minima distanza dalla Terra il 21 ottobre 2025 e al perielio l’8 novembre.','Il suo periodo, prima di questo passaggio, era stimato in circa 1.300–1.400 anni; dopo il passaggio vicino ai pianeti si è un po’ accorciato.','Il 28 ottobre 2025 era a circa 0,6 unità astronomiche: la luce impiega circa 5 minuti.'],
-verifiche:['Regola delle stime incerte: con un periodo di circa 1.350 anni il passaggio precedente cade intorno al 675–680, quando i Bulgari di Alzeco erano già in Molise. Nel video è indicato come «circa 680»: è una stima, non una data registrata.','Non ci sono cronache che parlino di una cometa vista in Molise in quegli anni: la scena è una ricostruzione.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+verifiche:['Regola delle stime incerte: con un periodo di circa 1.350 anni il passaggio precedente cade tra il 625 ed il 725 circa (periodo di 1.300–1.400 anni), quando i Bulgari di Alzeco erano in Molise. Nel libro e nel video è «circa 682», un anno dopo il portale 61 (marzo 681): è una stima, non una data registrata.','Non ci sono cronache che parlino di una cometa vista in Molise in quegli anni: la scena è una ricostruzione.'],
+daDecidere:[]
 };
 window.SCENA=(()=>{
 return{

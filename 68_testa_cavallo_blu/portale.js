@@ -8,12 +8,12 @@ anniFa:420,dataArrivo:'maggio 1605',arrivo:'Roma: viene eletto Paolo V',etichett
 dove:{tipo:'mappa',box:[11.6,41.3,13.4,42.4],punto:[12.457,41.902],etichetta:'qui: Roma, piazza San Pietro',titolo:'Dove siamo',nota:'Roma è la capitale dello Stato della Chiesa.',nomi:[['Tevere',12.3,41.78,'#bfe3ff'],['Tirreno',11.9,41.55,'#bfe3ff'],['Tivoli',12.8,41.96,'#3b2a1a']]},
 capScena:'Roma, 1605',epoca:'maggio 1605 · Roma',
 didascalie:['Roma, 16 maggio 1605. Il nuovo papa è il cardinale Camillo Borghese: si chiamerà Paolo V.','Dietro la grande cupola di Michelangelo c’è ancora un pezzo della vecchia basilica. Paolo V la farà abbattere e costruire la facciata che vediamo oggi.','Nello stesso anno in Spagna esce il Don Chisciotte, e a Praga Keplero scopre che Marte gira intorno al Sole su un’ellisse.'],
-frase:['«È il papa che ce l’avrà con Galileo?»','«Sotto di lui, nel 1616, arriverà il primo avvertimento. Ma oggi nessuno lo sa ancora.»'],pagina:'…',capitolo:'Portale 68',
+frase:['«Come fai a saperlo? Nessuno sa come si chiama.»','«Io me li ricordo tutti.»'],pagina:'…',capitolo:'Portale 68',
 personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,215,170,.95)',rimLow:'rgba(255,220,180,.9)'},
 suono:{vento:.04,rombo:0,rumoreScena:['bandpass',700,600,1,.022,3,3]},
 scienza:['La Testa di Cavallo Blu (IC 4592) è una nebulosa a riflessione: la sua polvere riflette la luce di Nu Scorpii, una stella calda e azzurra.','Paolo V (Camillo Borghese) fu papa dal 1605 al 1621. Fece completare San Pietro con la navata e la facciata di Carlo Maderno.','Keplero trovò l’orbita ellittica di Marte nel 1605 e la pubblicò nel 1609 nell’Astronomia nova. La prima parte del Don Chisciotte di Cervantes esce a Madrid nel gennaio 1605.'],
 verifiche:['Regola delle distanze incerte: le stime per IC 4592 e Nu Scorpii vanno da circa 420 a 470 anni luce. Con 420 anni luce la luce parte nel 1605, l’anno di Paolo V: nel video è indicato come «stima incerta».','Camillo Borghese è eletto il 16 maggio 1605. La facciata di Maderno è del 1607–1614; la cupola è finita nel 1590, l’obelisco è al centro della piazza dal 1586.','Nel 1616, sotto Paolo V, il cardinale Bellarmino ammonisce Galileo di non sostenere la teoria di Copernico: non è ancora il processo, che è del 1633.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 function cupola(k,x,y,s,col,rim){const{g}=k;

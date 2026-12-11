@@ -8,12 +8,12 @@ anniFa:4/525960,luce:{n:4,unita:'minuti',testo:'4 minuti',nota:'prima dello scat
 dove:{tipo:'globo',lon0:12,lat0:30,punto:[12.5,42.5],etichetta:'in tutta Italia',titolo:'Dove siamo',nota:'Si vedeva da ogni parte d’Italia, dopo il tramonto.'},
 capScena:'Tutti con il naso all’insù',epoca:'ottobre 2024 · una piazza italiana',
 didascalie:['Ottobre 2024. Dopo il tramonto, verso ovest, si vede a occhio nudo una cometa: la Tsuchinshan-ATLAS.','Ha la coda e anche una «anti-coda», una punta sottile che sembra rivolta verso il Sole: è polvere che vediamo di taglio.','L’ultima volta era passata decine di migliaia di anni fa. Per qualche sera, in tutta Italia, la gente si ferma e alza gli occhi.'],
-frase:['«Tutti a guardare lo stesso cielo.»','«Succede di rado. Quando succede, è una festa.»'],pagina:'…',capitolo:'Portale 78',
+frase:['«E poi?» Mi uscì da solo, prima di pensarci.','«Questa la conosco. Me l’ha fatta vedere lui, una sera.»'],pagina:'…',capitolo:'Portale 78',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(255,200,160,.9)',rimLow:'rgba(255,210,170,.85)'},
 suono:{vento:.03,rombo:0,rumoreScena:['bandpass',700,600,1,.025,3,3]},
 scienza:['La cometa C/2023 A3 fu scoperta nel 2023 dall’osservatorio cinese di Zijinshan (Purple Mountain) e dal sistema ATLAS. Passò al perielio il 27 settembre 2024 e vicino alla Terra il 12 ottobre.','Il 12 ottobre 2024 era a circa 70 milioni di km (0,47 unità astronomiche): la luce impiega circa 4 minuti.','L’anti-coda si vede quando la Terra passa quasi sul piano dell’orbita della cometa: la polvere lasciata indietro appare come una punta dalla parte del Sole.'],
 verifiche:['«Decine di migliaia di anni» è l’ordine di grandezza stimato per il passaggio precedente; dopo questo giro la cometa potrebbe anche lasciare il sistema solare. Sono stime incerte.','La piazza è inventata: rappresenta le tante piazze italiane dove la gente si fermò a guardarla.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 return{

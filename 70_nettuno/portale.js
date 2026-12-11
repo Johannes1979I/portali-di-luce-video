@@ -11,14 +11,14 @@ capScena:'Galileo e la stellina',epoca:'dicembre 1612 · vicino a Firenze',
 didascalie:['Dicembre 1612. Galileo, 48 anni, guarda Giove ogni notte con il cannocchiale e disegna le sue quattro lune.','Il 28 dicembre, accanto a Giove, disegna anche una stellina. Un mese dopo nota che si è spostata… e non ci pensa più.','Era Nettuno. Sarà scoperto 234 anni dopo, il 23 settembre 1846: quasi lo stesso giorno di calendario di questa foto.'],
 incontro:{durata:26,momento:9,capitolo:'La stellina',epoca:'gennaio 1613 · Galileo Galilei, 48 anni',
   didascalie:[[2.2,8.2,'Gennaio 1613: Galileo confronta i disegni di due notti. La stellina vicino a Giove non è più dov’era.']],
-  battute:[[10.4,14,'personaggio','Questa stellina ieri era più in là. Le stelle non si muovono…'],[14.3,17.8,'ragazzo','Non è una stella. Un giorno la chiameranno Nettuno.'],[18.1,22,'personaggio','Allora la troverà qualcun altro. Io intanto la disegno.']],
+  battute:[[10.4,14,'personaggio','Questa stellina ieri era più in là. Le stelle non si muovono…'],[14.3,17.8,'ragazzo','L’aveva visto! L’aveva visto per primo!'],[18.1,22,'personaggio','Stella fissa. Scrivo così, e basta.']],
   citazione:{t0:22.4,t1:25.6,testo:'Stella fissa, scrive accanto al puntino. Era un pianeta.',fonte:'Dai quaderni di osservazione di Galileo, 1612–1613'}},
-frase:['«Galileo l’aveva visto per primo!»','«L’aveva visto. Ma per scoprire una cosa bisogna anche capirla.»'],pagina:'…',capitolo:'Portale 70',
+frase:['Le avevo viste tutte, quel giorno. Non ne avevo capita nessuna.','«L’aveva visto. Ma per scoprire una cosa bisogna anche capirla.»'],pagina:'…',capitolo:'Portale 70',
 personaggi:{x:.15,u:.45,forma:.82,rimTop:'rgba(170,200,255,.85)',rimLow:'rgba(255,200,140,.85)'},
 suono:{vento:.03,rombo:0,rumoreScena:['bandpass',1800,1600,4,.01,3,3]},
 scienza:['Nettuno è a circa 4,3 miliardi di km: la sua luce (cioè la luce del Sole riflessa) arriva da noi in circa 4 ore.','Fu trovato il 23 settembre 1846 da Johann Galle a Berlino, nel punto calcolato da Urbain Le Verrier studiando i disturbi nell’orbita di Urano.','Nei disegni di Giove del 28 dicembre 1612 e del gennaio 1613 Galileo segna una «stella fissa» che era Nettuno. Lo si è capito solo nel 1980.'],
 verifiche:['Nel settembre 2022 Nettuno era all’opposizione, a circa 28,9 unità astronomiche: la luce impiega circa 4 ore.','Le osservazioni di Galileo sono del 28 dicembre 1612 e del 27–28 gennaio 1613 (studio di Kowal e Drake, 1980). Il luogo esatto (Firenze o la villa delle Selve) è incerto: nel video «vicino a Firenze».','La «citazione» non è una frase di Galileo: riassume quello che segnò nel quaderno. Da sostituire con la trascrizione esatta se la si vuole.','Il dialogo è inventato (è il racconto del libro).'],
-daDecidere:['Il dialogo e la battuta finale sono proposte: vanno presi dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 const lerp2=(a,b,u)=>a+(b-a)*u;

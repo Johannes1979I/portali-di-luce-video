@@ -11,14 +11,14 @@ capScena:'Le orecchie di Saturno',epoca:'luglio 1610 · Padova',
 didascalie:['Luglio 1610, Padova. Galileo punta il cannocchiale su Saturno e vede una cosa strana: tre stelle attaccate, una grande e due piccole ai lati.','Per non farsi rubare la scoperta la scrive in un anagramma, una frase con le lettere mescolate. Poi la svela: «Ho osservato il pianeta più alto triplo».','Nel 1659 Huygens capisce che è un anello. Nel 1675 l’italiano Cassini, a Parigi, vede che l’anello ha una riga scura: la «divisione di Cassini».'],
 incontro:{durata:28,momento:10,capitolo:'Il pianeta triplo',epoca:'Padova · estate 1610 · Galileo Galilei, 46 anni',
   didascalie:[[2.2,8.6,'Nel cannocchiale di Galileo l’anello appare come due «orecchie». Con un telescopio più grande diventa quello che è: un anello sottile, fatto di ghiaccio e polvere.']],
-  battute:[[11.4,15,'personaggio','Saturno non è solo. Ha due servitori che non lo lasciano mai.'],[15.3,18.8,'ragazzo','Non sono servitori. È un anello: lo vedrete tra cinquant’anni.'],[19.1,22.4,'personaggio','Un anello? Allora devo costruire un occhio più grande.']],
+  battute:[[11.4,15,'personaggio','Tre corpi. Uno grande in mezzo e due piccoli che quasi lo toccano…'],[15.3,18.8,'ragazzo','Non sono tre. È un anello.'],[19.1,22.4,'lux','Lo capirà un olandese, tra cinquant’anni.']],
   citazione:{t0:22.8,t1:27.6,testo:'La stella di Saturno non è una sola, ma un composto di 3, le quali quasi si toccano.',fonte:'Galileo Galilei, lettera a Belisario Vinta, 30 luglio 1610'}},
-frase:['«Anche Galileo poteva sbagliare?»','«Non sbagliava: scriveva quello che vedeva. Capire è venuto dopo, con occhi più grandi.»'],pagina:'…',capitolo:'Portale 72',
+frase:['Un codice segreto. Un trucco da giocatore.','«Lui intanto ha visto. Ed ha scritto, perché qualcuno capisse dopo.»'],pagina:'…',capitolo:'Portale 72',
 personaggi:{x:.15,u:.45,forma:.82,rimTop:'rgba(255,215,160,.9)',rimLow:'rgba(255,200,140,.85)'},
 suono:{vento:.02,rombo:0,rumoreScena:['bandpass',2600,2400,5,.012,3,3]},
 scienza:['Saturno è a circa 1,3 miliardi di km: la sua luce arriva in poco più di un’ora. I suoi anelli sono larghi 270.000 km ma spessi spesso meno di un chilometro.','L’anagramma di Galileo era SMAISMRMILMEPOETALEUMIBUNENUGTTAUIRAS: «Altissimum planetam tergeminum observavi», ho osservato il pianeta più alto triplo.','Nel 1612 le «orecchie» sparirono: la Terra vedeva gli anelli di taglio. Christiaan Huygens spiegò l’anello nel 1659; Giovanni Domenico Cassini, ligure, trovò la divisione nel 1675.'],
 verifiche:['Nel settembre 2022 Saturno era a circa 8,9 unità astronomiche: la luce impiega circa 74 minuti (il piano diceva ≈ 1,2 ore).','La lettera a Belisario Vinta è del 30 luglio 1610: da controllare la grafia esatta sull’Edizione Nazionale.','Il dialogo è inventato (è il racconto del libro).'],
-daDecidere:['Il dialogo e la battuta finale sono proposte: vanno presi dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 const P=window.PORTALE,FOTO=new Image();FOTO.src=P.asset+'foto.jpg';const lerp2=(a,b,u)=>a+(b-a)*u;

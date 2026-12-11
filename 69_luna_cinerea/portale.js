@@ -15,7 +15,7 @@ personaggi:{x:.15,u:.45,forma:.82,rimTop:'rgba(190,210,255,.9)',rimLow:'rgba(255
 suono:{vento:.03,rombo:0,rumoreScena:['bandpass',1700,1500,3,.01,3,3]},
 scienza:['La luce cinerea è la luce del Sole riflessa dalla Terra verso la Luna e poi dalla Luna di nuovo verso di noi: si vede bene quando la Luna è una falce sottile, pochi giorni prima o dopo la Luna nuova.','La Luna è a circa 384.000 km: la sua luce arriva in circa 1,3 secondi. La luce cinerea fa il viaggio due volte, dalla Terra alla Luna e ritorno: circa 2,6 secondi.','Leonardo da Vinci aveva già capito la luce cinerea intorno al 1510, nel Codice Leicester, ma i suoi quaderni non erano pubblicati. Galileo la spiega a tutti nel Sidereus Nuncius, a Venezia, il 13 marzo 1610.'],
 verifiche:['Data dello scatto: i dati del file dicono 24 maggio 2023 (elaborazione); la Luna nuova era il 19 maggio 2023, quindi la falce di 4–5 giorni è della sera del 23 o del 24 maggio. Da confermare con l’autore.','Galileo osserva la Luna con il cannocchiale dalla fine di novembre 1609; i suoi acquerelli della Luna sono di quei mesi. Il Sidereus Nuncius esce il 13 marzo 1610.','Anche Michael Maestlin, il maestro di Keplero, aveva spiegato la luce cinerea alla fine del Cinquecento: Galileo non fu il primo a capirla, ma il primo a mostrarla al mondo con le osservazioni al cannocchiale.'],
-daDecidere:['La battuta finale va presa dal testo del libro, quando il capitolo XVIII sarà scritto.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 const lerp2=(a,b,u)=>a+(b-a)*u;

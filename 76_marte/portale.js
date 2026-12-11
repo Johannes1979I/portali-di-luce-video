@@ -11,14 +11,14 @@ capScena:'I canali di Marte',epoca:'settembre 1877 · Milano, Brera',
 didascalie:['Milano, settembre 1877. Marte è vicinissimo alla Terra. Dalla Specola di Brera Giovanni Schiaparelli lo disegna notte dopo notte.','Sulla sua mappa dà i nomi a mari e terre, e segna delle righe sottili che chiama «canali».','In inglese diventano «canals», canali scavati: molti cominciano a immaginare i marziani. Erano illusioni dell’occhio, ma i nomi di Schiaparelli si usano ancora.'],
 incontro:{durata:28,momento:10,capitolo:'Leggere la luce',epoca:'Roma · 1877 · padre Angelo Secchi, 59 anni',
   didascalie:[[1.8,8.6,'A Roma, sul tetto della chiesa di Sant’Ignazio, il gesuita Angelo Secchi fa passare la luce delle stelle in un prisma. La luce si apre come un arcobaleno, con tante righe scure.']],
-  battute:[[11.2,14.8,'personaggio','Ogni riga è una lettera. La luce ci dice di che cosa sono fatte le stelle.'],[15.1,18.6,'ragazzo','Allora anche la luce si legge. Come un libro.'],[18.9,22.4,'personaggio','Sì. Ma piano: una riga alla volta.']],
+  battute:[[11.2,14.8,'personaggio','Ogni riga è una lettera. La luce ci dice di che cosa sono fatte le stelle.'],[15.1,18.6,'ragazzo','Allora anche la luce si legge. È un libro.'],[18.9,22.4,'personaggio','Sì. Ma piano: una riga alla volta.']],
   citazione:{t0:22.8,t1:27.4,testo:'Le stelle. Saggio di astronomia siderale',fonte:'Angelo Secchi, il libro che pubblica nel 1877'}},
-frase:['«Quindi i marziani non c’erano?»','«No. Ma per guardare bene, a volte bisogna prima sbagliare.»'],pagina:'…',capitolo:'Portale 76',
+frase:['Abbassai la testa senza deciderlo, finché le campane non si spensero.','«Morirà quest’inverno. Lo sa.»'],pagina:'…',capitolo:'Portale 76',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(255,190,150,.85)',rimLow:'rgba(255,205,160,.85)'},
 suono:{vento:.02,rombo:0,rumoreScena:['bandpass',1800,1600,4,.01,3,3]},
 scienza:['Marte gira intorno al Sole in quasi due anni. Ogni 26 mesi passa vicino alla Terra; ogni 15–17 anni c’è una «grande opposizione», come quella del 1877.','Giovanni Schiaparelli (1835–1910) diresse l’Osservatorio di Brera. I nomi che diede ai luoghi di Marte, presi dal Mediterraneo antico, sono usati ancora oggi.','Padre Angelo Secchi (1818–1878) fu tra i primi a dividere le stelle in classi secondo il loro spettro: è uno dei padri dell’astrofisica.'],
 verifiche:['Lo scatto è di gennaio 2023 (giorno non noto): Marte era a circa 0,65–0,75 unità astronomiche, cioè 5½–6 minuti luce. Il piano diceva ≈ 5.','La grande opposizione fu il 5 settembre 1877. La parola «canali» per Marte era già stata usata da Secchi nel 1858–59.','Il libro di Secchi «Le stelle. Saggio di astronomia siderale» uscì a Milano nel 1877: da confermare l’editore e il mese.','L’incontro con Secchi e il dialogo sono inventati (sono il racconto del libro); il ritratto è libero.'],
-daDecidere:['Il dialogo e la battuta finale sono proposte: vanno presi dal testo del libro.','Il numero di pagina va fissato con l’impaginato.','Il cameo di Secchi è qui, nel 76, perché Schiaparelli e Secchi lavorano nello stesso anno: si può spostare.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 const lerp2=(a,b,u)=>a+(b-a)*u;

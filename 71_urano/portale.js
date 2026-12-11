@@ -8,12 +8,12 @@ anniFa:2.6/8766,luce:{n:2.6,unita:'ore',testo:'2,6 ore',nota:'prima dello scatto
 dove:{tipo:'mappa',box:[-5.8,50.0,1.8,53.2],punto:[-2.366,51.384],etichetta:'qui: Bath, in Inghilterra',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Londra',-.12,51.5,'#3b2a1a'],['Galles',-3.6,52.3,'#3b2a1a'],['Manica',-2.4,50.3,'#bfe3ff']]},
 capScena:'Il pianeta nuovo',epoca:'13 marzo 1781 · Bath, Inghilterra',
 didascalie:['13 marzo 1781, Bath, Inghilterra. William Herschel, musicista e astronomo, guarda il cielo dal giardino di casa con un telescopio costruito da lui.','Vede una «stella» che non è un puntino ma un dischetto. Pensa a una cometa. È un pianeta nuovo: il primo scoperto dalla preistoria.','Lo chiameranno Urano. Sua sorella Caroline, che scrive ogni osservazione, diventerà una grande cacciatrice di comete.'],
-frase:['«Un pianeta… dal giardino di casa?»','«Come tuo padre. Basta guardare più a lungo degli altri.»'],pagina:'…',capitolo:'Portale 71',
+frase:['«Tu te la ricordi.» Non era una domanda.','«Tutti.»'],pagina:'…',capitolo:'Portale 71',
 personaggi:{x:.15,u:.45,forma:.82,rimTop:'rgba(170,210,220,.85)',rimLow:'rgba(255,200,140,.85)'},
 suono:{vento:.05,rombo:0,rumoreScena:['bandpass',1500,1300,3,.012,3,3]},
 scienza:['Nel novembre 2022 Urano era a circa 2,8 miliardi di km: la sua luce arrivava in circa 2 ore e 35 minuti. Gira intorno al Sole in 84 anni, coricato su un fianco.','Herschel lo vide con un telescopio a specchio di 7 piedi (circa 2 metri), costruito da lui, dal giardino della sua casa al numero 19 di New King Street, a Bath.','Caroline Herschel scoprì otto comete e fu la prima donna pagata come astronoma.'],
 verifiche:['La data esatta dello scatto non è nota: si usa novembre 2022, il mese dell’opposizione (9 novembre 2022), quando Urano era a circa 18,6 unità astronomiche, cioè circa 2,6 ore luce. Il piano diceva aprile 2022 e 2,7 ore, ma in aprile Urano era vicino al Sole e quasi invisibile.','La scoperta è del 13 marzo 1781; Herschel la annunciò come una cometa. Il nome Urano fu proposto da Johann Bode.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 function riflettore(k,x,y,s,ang){const{g}=k;/* il telescopio a specchio di 7 piedi sul suo cavalletto di legno */

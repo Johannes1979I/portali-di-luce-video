@@ -8,12 +8,12 @@ anniFa:15/525960,luce:{n:15,unita:'minuti',testo:'15 minuti',nota:'prima dello s
 dove:{tipo:'globo',lon0:12,lat0:28,punto:[12.5,42.5],etichetta:'noi la guardiamo da qui',titolo:'Da dove la guardiamo',nota:'La cometa era a circa 270 milioni di km da noi.'},
 capScena:'Il viaggio della cometa',epoca:'il sistema solare · milioni di anni',
 didascalie:['La cometa K2 viene dalla Nube di Oort: un guscio di miliardi di blocchi di ghiaccio, lontanissimo, ai confini del sistema solare.','È stata scoperta nel 2017, quando era ancora oltre l’orbita di Saturno: una cometa già attiva così lontano dal Sole non si era mai vista.','Il suo viaggio verso il Sole è durato milioni di anni. Nel luglio 2022 è passata alla minima distanza dalla Terra.'],
-frase:['«Milioni di anni di viaggio e passa in un’estate.»','«Per questo bisogna esserci, la notte giusta.»'],pagina:'…',capitolo:'Portale 74',
+frase:['«Qui non c’è nessuno.»','«Ci sono io.»'],pagina:'…',capitolo:'Portale 74',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(150,210,255,.85)',rimLow:'rgba(255,210,160,.8)'},
 suono:{vento:0,rombo:.02,rumoreScena:['bandpass',300,200,1,.015,3,3]},
 scienza:['La Nube di Oort è così lontana che la luce del Sole ci mette più di un anno per arrivarci. Nessuno l’ha mai vista: la conosciamo dalle comete che ne arrivano.','La cometa C/2017 K2 fu scoperta il 21 maggio 2017 dal telescopio Pan-STARRS, alle Hawaii, a circa 16 unità astronomiche dal Sole.','Il 14 luglio 2022 passò a circa 1,8 unità astronomiche dalla Terra (270 milioni di km): la luce impiega circa 15 minuti.'],
 verifiche:['Distanza al 14 luglio 2022: circa 1,8 unità astronomiche, 15 minuti luce. Lo scatto è di luglio 2022.','«Milioni di anni» è un ordine di grandezza: le comete che arrivano dalla Nube di Oort impiegano milioni di anni a cadere verso il Sole. Per K2 non c’è una data precisa.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 return{
