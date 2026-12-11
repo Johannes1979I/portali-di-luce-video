@@ -17,7 +17,7 @@ personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,215,160,.95)',rimLow:'rgba(25
 suono:{vento:.04,rombo:0,rumoreScena:null},
 scienza:['La Nebulosa Gufo (M97) è una nebulosa planetaria nell’Orsa Maggiore: il gas espulso da una stella simile al Sole alla fine della sua vita. Le due zone scure sembrano gli occhi di un gufo.','Nel 7 a.C. Giove e Saturno si avvicinarono tre volte nella costellazione dei Pesci (maggio, settembre-ottobre, dicembre). Keplero, nel 1604, propose che fosse questa la «stella» dei Magi.','Per la stella di Betlemme sono state proposte altre spiegazioni (una cometa, una nova); nessuna è certa.'],
 verifiche:['M97 è a circa 2.030 anni luce; la foto è del 2023: la luce parte intorno al 7 a.C.','La data della nascita di Gesù non è certa: gli studiosi propongono tra il 7 e il 4 a.C. (Erode muore nel 4 a.C.).','Scena rispettosa e senza ritratti: la stalla si vede solo come una luce calda; la famiglia non è mostrata.','I Magi «astrofili» seguono la scelta dello storyboard (Personaggi, Betlemme).','Il gesto di Lux segue lo storyboard (sezione 10): a Betlemme il ragazzo vede in lei un gesto che faceva la nonna. Nel video, per un attimo, dentro la luce si vede la sagoma di una donna anziana inginocchiata con le mani giunte: solo una sagoma, senza volto.'],
-daDecidere:['Quale gesto della nonna: per ora mani giunte e scialle. Va preso dal testo del libro.','La battuta e la frase finale sono proposte: vanno prese dal testo del libro (lì c’è anche la prima preghiera del protagonista, che il video non mostra).','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['Quale gesto della nonna: per ora mani giunte e scialle. Va preso dal testo del libro.','La battuta e la frase finale sono proposte: vanno prese dal testo del libro (lì c’è anche la prima preghiera del protagonista, che il video non mostra).','Le tre figure sulla collina (capitoli X e XV): sagome lontane nella nebbia, senza volto; la più bassa con un lampo d’argento alla bocca. Vanno guardate nel video.']
 };
 window.SCENA=(()=>{
 const lerp=(a,b,u)=>a+(b-a)*u;
@@ -39,6 +39,11 @@ function magio(k,x,y,s,t,walk,col,dono){const{g}=k;const b=Math.abs(Math.sin(t*2
   g.lineWidth=s*.04;for(let i=0;i<4;i++){const ph=t*2.2*walk+i*Math.PI/2;g.beginPath();g.moveTo(x+(i<2?-.2:.2)*s,y-s*.55+b);g.lineTo(x+(i<2?-.2:.2)*s+Math.sin(ph)*s*.08,y);g.stroke()}
   const r=k.umano(x+s*.02,y-s*.72+b,s*.5,t,{dir:-1,seduto:1,a1:[.5,.3],a2:[1.4,.3],veste:1,capelli:.8,col,rim:'rgba(200,215,255,.7)'});
   g.fillStyle=dono;g.fillRect(r.mano2[0]-s*.02,r.mano2[1]-s*.03,s*.05,s*.04);return r}
+/* le tre figure sulla collina, nella nebbia, che guardano verso la casa con la lucerna (capitolo X; tornano nel XV). Una più alta ed una più bassa; la più bassa ha un lampo d'argento alla bocca. Nessun volto */
+function tre(k,t,st,cam){const{g,W,H}=k;const a=k.sm(8,13,st);if(a<=0)return;const bx=W*.27+cam(.1),gy=H*.556;
+  [[0,.105],[.035,.125],[.072,.14]].forEach(([dx,h],i)=>{k.umano(bx+W*dx,gy,H*h,t,{dir:1,a1:[.12,.15],a2:[-.08,.2],veste:.9,capelli:.5,col:`rgba(18,18,30,${.85*a})`,rim:`rgba(220,225,240,${.35*a})`})});
+  g.save();g.globalCompositeOperation='lighter';const lampo=Math.max(0,Math.sin(t*.9))**24;k.glow(bx+H*.004,gy-H*.092,H*.006,'235,240,255',.9*a*lampo);
+  for(let i=0;i<4;i++)k.glow(bx+W*(-.05+.06*i)+Math.sin(t*.2+i)*W*.01,gy+H*.005,H*.07,'200,205,220',.12*a);g.restore()}
 /* la sagoma della nonna: di profilo, inginocchiata, scialle sul capo chino, mani giunte. Solo luce, senza volto */
 function donna(k,x,gy,h,a){const{g}=k;const P=new Path2D();
   P.moveTo(x-h*.2,gy);P.lineTo(x+h*.24,gy);P.quadraticCurveTo(x+h*.24,gy-h*.1,x+h*.1,gy-h*.16);P.quadraticCurveTo(x+h*.02,gy-h*.3,x+h*.03,gy-h*.42);
@@ -55,6 +60,7 @@ return{
 disegna(k,t,st,cam){const{g,W,H}=k;
   cielo(k,t,cam,0);colline(k,cam);
   g.fillStyle='#10121c';g.fillRect(0,H*.62,W,H*.38);
+  tre(k,t,st,cam);
   stalla(k,W*.56+cam(.3),H*.7,H*.2,t,0);
   /* i pastori intorno al fuoco, con il gregge */
   const FX=W*.84+cam(.5),FY=H*.9,f=.85+.15*Math.sin(t*9);g.save();g.globalCompositeOperation='lighter';k.glow(FX,FY-H*.03,H*.18*f,'255,150,70',.45);g.restore();g.fillStyle='rgba(255,210,120,.9)';g.beginPath();g.ellipse(FX,FY-H*.02,H*.012,H*.03*f,0,0,k.TAU);g.fill();
