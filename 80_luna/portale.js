@@ -2,9 +2,9 @@
    un tetto della città, un telescopio e un papà all'oculare che cerca il figlio. Il viaggio è durato poco più di un respiro. */
 window.PORTALE={
 n:'80',nome:'Luna',costellazione:'La nostra Luna',distanza:'≈ 1,3 secondi luce',scatto:'25 febbraio 2026',scattoAnno:2026,
-asset:'../asset/80/',fuoco:[.52,.467],zoom:3,spegni:false,
+asset:'../asset/80/',fuoco:[.48,.40],zoom:2.6,spegni:false,
 sottotitolo:'L’ultimo portale: la luce più vicina di tutto il libro. Da qui si torna a casa.',
-stelle:['La Luna al primo quarto: metà è illuminata dal Sole, metà è al buio.','Lungo il confine tra luce e ombra i crateri si vedono meglio: le loro ombre sono lunghissime.'],
+stelle:['La Luna crescente: i colori sono veri ma esaltati e raccontano le rocce. Il blu è il titanio del Mare della Tranquillità, dove nel 1969 scesero i primi uomini.','Lungo il confine tra luce e ombra i crateri si vedono meglio: le loro ombre sono lunghissime.'],
 anniFa:1.3/31557600,luce:{n:1.3,unita:'secondi',testo:'1,3 secondi',nota:'prima dello scatto',ponte:'E la storia, adesso, sei tu'},dataArrivo:'adesso',arrivo:'Si torna a casa',etichettaArrivo:'La luce della Luna parte',
 dove:{tipo:'globo',lon0:12,lat0:30,punto:[12.5,42.5],etichetta:'qui: casa',titolo:'Dove siamo',nota:'Una città qualunque, piena di luci, rumori e schermi.'},
 capScena:'La Terra vista dalla Luna',epoca:'adesso · dalla Luna',
@@ -17,7 +17,7 @@ frase:['«Quanto è durato il viaggio?»','«Un respiro. E tutta la storia del m
 personaggi:{x:.15,u:.45,forma:.9,rimTop:'rgba(200,215,255,.9)',rimLow:'rgba(255,215,170,.85)'},
 suono:{vento:0,rombo:0,rumoreScena:['bandpass',400,300,1,.008,3,3]},
 scienza:['La Luna è in media a 384.400 km: la luce impiega circa 1,3 secondi ad arrivare. Gli astronauti dell’Apollo, parlando con la Terra, sentivano le risposte con quasi 3 secondi di ritardo.','Dalla Luna la Terra resta quasi ferma nel cielo e mostra le fasi, come la Luna vista da noi.','Sulla Luna ci sono specchi lasciati dalle missioni Apollo: puntandoci un laser e misurando quanto torna indietro la luce, si misura la distanza con una precisione di pochi millimetri.'],
-verifiche:['Il 25 febbraio 2026 la Luna era al primo quarto, a circa 390.000 km: 1,3 secondi luce.','Il tetto, la città e il papà sono il racconto del libro: la città non è precisata (decisione dell’8 dicembre 2026).'],
+verifiche:['La Luna è a circa 384.000 km in media (da 356.000 a 407.000): la sua luce arriva in 1,2–1,4 secondi, 1,3 secondi luce.','Il tetto, la città e il papà sono il racconto del libro: la città non è precisata (decisione dell’8 dicembre 2026).'],
 daDecidere:['Le battute di Lux vengono dallo storyboard («Io sono la prima luce…», «Questo portale lo scrivi tu»): vanno prese dal testo definitivo del libro.','La voce di Lux nel finale: nello storyboard è la voce della nonna. Il video per ora non lo dice.','Il numero di pagina va fissato con l’impaginato.']
 };
 window.SCENA=(()=>{
