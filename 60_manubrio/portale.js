@@ -8,12 +8,12 @@ anniFa:1360,arrivo:'Siracusa: la luce del Manubrio parte',etichettaArrivo:'La lu
 dove:{tipo:'mappa',box:[12.2,36.2,16.4,38.7],punto:[15.29,37.06],etichetta:'qui: Siracusa',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Ionio',15.9,36.7,'#bfe3ff'],['Etna',14.99,37.75,'#3b2a1a'],['Sicilia',13.9,37.5,'#3b2a1a']]},
 capScena:'L’imperatore a Siracusa',epoca:'circa 666 · Siracusa',
 didascalie:['L’imperatore bizantino Costante II lascia Costantinopoli e sceglie come capitale Siracusa: per qualche anno il centro dell’Impero è in Sicilia.','Passando da Roma ha fatto togliere le tegole di bronzo dorato del Pantheon. Le navi le portano qui.','Nel 666 concede alla Chiesa di Ravenna di non dipendere più da Roma. Due anni dopo sarà ucciso nelle terme del suo palazzo.'],
-frase:['«Ha smontato il tetto del Pantheon?»','«Solo le tegole. Il Pantheon è ancora lì. L’imperatore ed il suo bronzo, no.»'],pagina:'…',capitolo:'Portale 60',
+frase:['«Il buco in cima. Quello da cui si vede il cielo.»','«Che cosa resta?» aveva chiesto Lux. La sua luce tremò, una volta.'],pagina:'570',capitolo:'Portale 60',
 personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,215,160,.95)',rimLow:'rgba(255,220,170,.9)'},
 suono:{vento:.05,rombo:0,rumoreScena:['bandpass',2600,2200,2,.018,3,3]},
 scienza:['La Nebulosa Manubrio (M27) fu la prima nebulosa planetaria scoperta: la trovò Charles Messier nel 1764. Dista circa 1.360 anni luce.','Costante II (630–668) governò l’Impero romano d’Oriente; dal 663 al 668 visse a Siracusa.','Nel 663 a Roma fece togliere le tegole di bronzo del Pantheon per portarle via: lo racconta il Liber Pontificalis.'],
 verifiche:['M27 è a circa 1.360 anni luce: la luce parte intorno al 666.','L’autocefalia della Chiesa di Ravenna è datata al 1 marzo 666.','Il ritratto dell’imperatore è libero; le vesti seguono i mosaici bizantini.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 return{

@@ -8,12 +8,12 @@ anniFa:1500,dataArrivo:'20 marzo 526',arrivo:'Ravenna, l’equinozio di primaver
 dove:{tipo:'mappa',box:[11.2,43.8,13.2,45.0],punto:[12.2,44.42],etichetta:'qui: Ravenna',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora Ravenna era molto più vicina al mare.',nomi:[['Adriatico',12.8,44.3,'#bfe3ff'],['Classe',12.25,44.36,'#3b2a1a'],['Po',11.9,44.9,'#bfe3ff']]},
 capScena:'Ravenna',epoca:'20 marzo 526 · Ravenna',
 didascalie:['Ravenna, capitale del regno dei Goti. Teodorico è vecchio e sospettoso: dopo Boezio ha fatto imprigionare anche papa Giovanni I.','Fuori dalle mura è pronta la sua tomba: un mausoleo coperto da un’unica pietra d’Istria di circa 230 tonnellate, arrivata per mare.','Il papa morirà in prigione il 18 maggio, Teodorico il 30 agosto. Il regno dei Goti comincia a sgretolarsi.'],
-frase:['«Una pietra di duecento tonnellate per una tomba?»','«Voleva essere ricordato. Lo è: la tomba c’è ancora. Il suo regno no.»'],pagina:'…',capitolo:'Portale 58',
+frase:['«Ed il suo regno?»','«La tomba c’è ancora. Puoi andarla a vedere. La pietra è lassù.»'],pagina:'564',capitolo:'Portale 58',
 personaggi:{x:.15,u:.45,forma:.78,rimTop:'rgba(255,225,185,.95)',rimLow:'rgba(255,225,185,.9)'},
 suono:{vento:.05,rombo:0,rumoreScena:['bandpass',2400,2000,2,.02,3,3]},
 scienza:['La Nebulosa Medusa (Sh2-274, detta anche Abell 21) è una nebulosa planetaria nei Gemelli: il gas soffiato via da una stella simile al Sole alla fine della sua vita.','Il Mausoleo di Teodorico è coperto da un solo blocco di pietra d’Istria largo quasi 11 metri, con dodici anse per sollevarlo. Nessuno sa con certezza come fu messo lassù.','Il 20 marzo è l’equinozio di primavera: giorno e notte durano quasi uguali.'],
 verifiche:['Sh2-274 (Abell 21) è indicata a circa 1.500 anni luce: la luce parte nel 526. Confermato: la foto è Sh2-274 (da non confondere con IC 443, a volte chiamata anch’essa «Medusa»).','Date dal Liber Pontificalis e dalle cronache: papa Giovanni I muore a Ravenna il 18 maggio 526, Teodorico il 30 agosto 526.','Il peso della cupola è stimato tra 230 e 300 tonnellate a seconda delle fonti.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 function mausoleo(k,x,y,s,col,rim){const{g}=k;

@@ -8,12 +8,12 @@ anniFa:1382,dataArrivo:'novembre 643',arrivo:'L’Editto di Rotari',etichettaArr
 dove:{tipo:'mappa',box:[7.8,44.4,10.6,46.2],punto:[9.16,45.19],etichetta:'qui: Pavia',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Ticino',8.8,45.5,'#bfe3ff'],['Po',9.6,45.05,'#bfe3ff'],['Milano',9.19,45.46,'#3b2a1a']]},
 capScena:'L’Editto di Rotari',epoca:'novembre 643 · Pavia',
 didascalie:['Pavia è la capitale del regno dei Longobardi. Il re Rotari fa mettere per iscritto, in latino, le leggi del suo popolo: 388 capitoli.','Le leggi vengono lette davanti all’assemblea dei guerrieri. Per approvarle, battono le lance sugli scudi: è il «gairethinx».','Per la prima volta chi sbaglia paga una multa, il «guidrigildo», invece di vendicarsi. La legge scritta vale per tutti, anche per il re.'],
-frase:['«Battevano le lance per dire sì?»','«Era il loro modo di votare. Rumoroso, ma funzionava.»'],pagina:'…',capitolo:'Portale 59',
+frase:['Un rumore che cancella, uno che sveglia. E questo: quello che dice sì.','«Rumoroso. Ma funzionava.»'],pagina:'567',capitolo:'Portale 59',
 personaggi:{x:.15,u:.45,forma:.72,nascosti:true,rimTop:'rgba(255,190,130,.95)',rimLow:'rgba(255,205,150,.9)'},
 suono:{vento:.05,rombo:0,rumoreScena:['bandpass',1800,1600,2,.02,3,3]},
 scienza:['La Testa di Cavallo (Barnard 33) è una nube di polvere fredda davanti alla nebulosa a emissione IC 434, in Orione. È una delle immagini più famose del cielo.','L’Editto di Rotari fu promulgato il 22 novembre 643 a Pavia. È la prima raccolta scritta delle leggi dei Longobardi.','Al posto della faida (la vendetta tra famiglie) l’Editto fissa un prezzo per ogni offesa: il guidrigildo.'],
 verifiche:['Regola delle distanze incerte: le stime per la Testa di Cavallo vanno da circa 1.300 a 1.500 anni luce. Con 1.382 anni luce la luce parte nel novembre del 643, il mese dell’Editto: nel video è indicato come «stima incerta».','Il gairethinx (approvazione con le armi) è citato nell’Editto stesso, capitolo 386.','Lux qui ha l’aspetto di un bambino longobardo (dallo storyboard): figura di luce, senza volto.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 /* Lux prende l'aspetto di un bambino longobardo: tunica corta, capelli lunghi, fatto di luce */
