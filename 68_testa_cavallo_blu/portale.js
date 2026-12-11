@@ -52,4 +52,4 @@ disegna(k,t,st,cam){const{g,W,H}=k;
   g.save();g.globalAlpha=.25;k.motes(t,st,40,'255,245,220',681,.4,.8);g.restore()},
 primoPiano(k,t,st,cam){const{W,H}=k;k.grass(0,W*.3,H*1.0,H*.06,t,'#2a2414',40,3)}
 }})();
-window.PORTALE.prec='67_albireo';window.PORTALE.succ='69_iss_deneb';
+window.PORTALE.prec='67_albireo';window.PORTALE.succ='69_luna_cinerea';

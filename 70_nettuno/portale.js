@@ -77,4 +77,4 @@ incontro(k,t,it,cam){const{g,W,H}=k;const M=9,slow=it<M?t:it<M+5?t-(it-M)*.8:t-4
   const b=k.sm(M,M+1.5,it)*(1-k.sm(M+5,M+8,it));if(b>0){const tx=GX,ty=GY-H*.48;g.save();g.globalCompositeOperation='lighter';for(let i=0;i<50;i++){const u2=((i/50)+it*.25)%1,cx=lerp2(lxp,tx,u2),cy=lerp2(lyp,ty,u2)-Math.sin(u2*Math.PI)*H*.1;g.globalAlpha=b*(1-Math.abs(u2-.5)*1.2);k.glow(cx,cy,H*.02,'255,215,130',.6)}g.restore()}
   g.save();g.globalAlpha*=.7;k.motes(slow,it,30,'255,220,160',703,.25,.8);g.restore();g.restore()}
 }})();
-window.PORTALE.prec='69_iss_deneb';window.PORTALE.succ='71_urano';
+window.PORTALE.prec='69_luna_cinerea';window.PORTALE.succ='71_urano';
