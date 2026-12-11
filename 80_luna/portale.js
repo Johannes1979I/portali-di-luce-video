@@ -1,14 +1,14 @@
-/* Portale 80 · Luna → la luce è partita 1,3 secondi fa. Il finale: dalla Luna si vede la Terra di 1,3 secondi fa,
+/* Portale 80 · Luna → la luce è partita 1,2 secondi fa. Il finale: dalla Luna si vede la Terra di 1,2 secondi fa,
    un tetto della città, un telescopio e un papà all'oculare che cerca il figlio. Il viaggio è durato poco più di un respiro. */
 window.PORTALE={
-n:'80',nome:'Luna',costellazione:'La nostra Luna',distanza:'≈ 1,3 secondi luce',scatto:'25 febbraio 2026',scattoAnno:2026,
+n:'80',nome:'Luna',costellazione:'La nostra Luna',distanza:'≈ 1,2 secondi luce',scatto:'25 febbraio 2026',scattoAnno:2026,
 asset:'../asset/80/',fuoco:[.48,.40],zoom:2.6,spegni:false,
 sottotitolo:'L’ultimo portale: la luce più vicina di tutto il libro. Da qui si torna a casa.',
 stelle:['La Luna crescente: i colori sono veri ma esaltati e raccontano le rocce. Il blu è il titanio del Mare della Tranquillità, dove nel 1969 scesero i primi uomini.','Lungo il confine tra luce e ombra i crateri si vedono meglio: le loro ombre sono lunghissime.'],
-anniFa:1.3/31557600,luce:{n:1.3,unita:'secondi',testo:'1,3 secondi',nota:'prima dello scatto',ponte:'E la storia, adesso, sei tu'},dataArrivo:'adesso',arrivo:'Si torna a casa',etichettaArrivo:'La luce della Luna parte',
+anniFa:1.2/31557600,luce:{n:1.2,unita:'secondi',testo:'1,2 secondi',nota:'prima dello scatto',ponte:'E la storia, adesso, sei tu'},dataArrivo:'adesso',arrivo:'Si torna a casa',etichettaArrivo:'La luce della Luna parte',
 dove:{tipo:'globo',lon0:12,lat0:30,punto:[12.5,42.5],etichetta:'qui: casa',titolo:'Dove siamo',nota:'Una città qualunque, piena di luci, rumori e schermi.'},
 capScena:'La Terra vista dalla Luna',epoca:'adesso · dalla Luna',
-didascalie:['La luce della Luna arriva in 1,3 secondi: è la luce più vicina di tutto il libro.','Da quassù la Terra è un globo azzurro. La luce che parte da lì ci mette lo stesso tempo ad arrivare: 1,3 secondi.','Laggiù c’è una città, un tetto, un telescopio. Il viaggio è durato poco più di un respiro.'],
+didascalie:['La luce della Luna arriva in 1,2 secondi: è la luce più vicina di tutto il libro.','Da quassù la Terra è un globo azzurro. La luce che parte da lì ci mette lo stesso tempo ad arrivare: 1,2 secondi.','Laggiù c’è una città, un tetto, un telescopio. Il viaggio è durato poco più di un respiro.'],
 incontro:{durata:34,momento:14,capitolo:'Il ritorno',epoca:'adesso · un tetto della città, all’alba',
   didascalie:[[1.4,6.6,'Laggiù, su un tetto della città, c’è un telescopio puntato sulla Luna.'],[7,12.6,'All’oculare c’è un papà. Sta cercando qualcosa nel cielo. Sta cercando te.']],
   battute:[[15.6,19.6,'lux','Io sono la prima luce. Sono in ogni foto di tuo padre, come sfondo.'],[19.9,23.2,'ragazzo','Papà… mi fai vedere come si fa?'],[23.5,27,'lux','Adesso sai leggere la luce.']],
@@ -16,8 +16,8 @@ incontro:{durata:34,momento:14,capitolo:'Il ritorno',epoca:'adesso · un tetto d
 frase:['«Quanto è durato il viaggio?»','«Un respiro. E tutta la storia del mondo.»'],pagina:'…',capitolo:'Portale 80',
 personaggi:{x:.15,u:.45,forma:.9,rimTop:'rgba(200,215,255,.9)',rimLow:'rgba(255,215,170,.85)'},
 suono:{vento:0,rombo:0,rumoreScena:['bandpass',400,300,1,.008,3,3]},
-scienza:['La Luna è in media a 384.400 km: la luce impiega circa 1,3 secondi ad arrivare. Gli astronauti dell’Apollo, parlando con la Terra, sentivano le risposte con quasi 3 secondi di ritardo.','Dalla Luna la Terra resta quasi ferma nel cielo e mostra le fasi, come la Luna vista da noi.','Sulla Luna ci sono specchi lasciati dalle missioni Apollo: puntandoci un laser e misurando quanto torna indietro la luce, si misura la distanza con una precisione di pochi millimetri.'],
-verifiche:['La Luna è a circa 384.000 km in media (da 356.000 a 407.000): la sua luce arriva in 1,2–1,4 secondi, 1,3 secondi luce.','Il tetto, la città e il papà sono il racconto del libro: la città non è precisata (decisione dell’8 dicembre 2026).'],
+scienza:['La Luna è in media a 384.400 km: la luce impiega circa 1,3 secondi ad arrivare; la sera dello scatto era più vicina, a 364.000 km, e ne bastavano 1,2. Gli astronauti dell’Apollo, parlando con la Terra, sentivano le risposte con quasi 3 secondi di ritardo.','Dalla Luna la Terra resta quasi ferma nel cielo e mostra le fasi, come la Luna vista da noi.','Sulla Luna ci sono specchi lasciati dalle missioni Apollo: puntandoci un laser e misurando quanto torna indietro la luce, si misura la distanza con una precisione di pochi millimetri.'],
+verifiche:['La sera del 25 febbraio 2026 la Luna era crescente, illuminata per circa due terzi (come nella foto), a circa 364.000 km: 1,2 secondi luce (calcolato con astropy). In media è a 384.400 km, 1,3 secondi.','Il tetto, la città e il papà sono il racconto del libro: la città non è precisata (decisione dell’8 dicembre 2026).'],
 daDecidere:['Le battute di Lux vengono dallo storyboard («Io sono la prima luce…», «Questo portale lo scrivi tu»): vanno prese dal testo definitivo del libro.','La voce di Lux nel finale: nello storyboard è la voce della nonna. Il video per ora non lo dice.','Il numero di pagina va fissato con l’impaginato.']
 };
 window.SCENA=(()=>{
@@ -37,7 +37,7 @@ return{
 disegna(k,t,st,cam){const{g,W,H}=k;g.fillStyle='#000';g.fillRect(0,0,W,H);k.stars(t,420,1,cam(.03),802,1);k.milkyWay(cam(.03),803,.08);
   /* la Terra che sorge sull'orizzonte della Luna */
   const ER=H*.13,EX=W*.64+cam(.06),EY=H*(.62-.36*k.ease(k.sm(0,12,st)));terra(k,EX,EY,ER,t,.58);
-  const lb=k.sm(8.6,9.6,st)*(1-k.sm(13.6,14.6,st));if(lb>0){g.save();g.globalAlpha=lb;g.strokeStyle='rgba(255,255,255,.7)';g.setLineDash([4,6]);g.lineWidth=1.5;g.beginPath();g.moveTo(EX,EY+ER);g.lineTo(W*.45,H*.82);g.stroke();g.setLineDash([]);g.restore();k.text('1,3 secondi',W*.56,H*.6,`600 ${H*.028}px Manrope,system-ui,sans-serif`,'#ffffff',lb,'center')}
+  const lb=k.sm(8.6,9.6,st)*(1-k.sm(13.6,14.6,st));if(lb>0){g.save();g.globalAlpha=lb;g.strokeStyle='rgba(255,255,255,.7)';g.setLineDash([4,6]);g.lineWidth=1.5;g.beginPath();g.moveTo(EX,EY+ER);g.lineTo(W*.45,H*.82);g.stroke();g.setLineDash([]);g.restore();k.text('1,2 secondi',W*.56,H*.6,`600 ${H*.028}px Manrope,system-ui,sans-serif`,'#ffffff',lb,'center')}
   /* il suolo della Luna con i crateri */
   g.fillStyle='#3a3a40';g.beginPath();g.moveTo(0,H);g.lineTo(0,H*.72);g.bezierCurveTo(W*.3,H*.66,W*.6,H*.74,W,H*.68);g.lineTo(W,H);g.fill();
   k.seed(804);for(let i=0;i<14;i++){const x=k.rnd()*W+cam(.3),y=H*(.75+.22*k.rnd()),r=H*(.01+.04*k.rnd());g.fillStyle='rgba(20,20,26,.6)';g.beginPath();g.ellipse(x,y,r,r*.3,0,0,k.TAU);g.fill();g.strokeStyle='rgba(200,200,210,.35)';g.lineWidth=1;g.beginPath();g.ellipse(x,y-r*.04,r,r*.3,0,Math.PI,k.TAU);g.stroke()}
