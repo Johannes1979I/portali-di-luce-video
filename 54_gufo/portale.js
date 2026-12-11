@@ -41,9 +41,9 @@ function magio(k,x,y,s,t,walk,col,dono){const{g}=k;const b=Math.abs(Math.sin(t*2
   g.fillStyle=dono;g.fillRect(r.mano2[0]-s*.02,r.mano2[1]-s*.03,s*.05,s*.04);return r}
 /* le tre figure sulla collina, nella nebbia, che guardano verso la casa con la lucerna (capitolo X; tornano nel XV). Una più alta ed una più bassa; la più bassa ha un lampo d'argento alla bocca. Nessun volto */
 function tre(k,t,st,cam){const{g,W,H}=k;const a=k.sm(8,13,st);if(a<=0)return;const bx=W*.27+cam(.1),gy=H*.556;
-  [[0,.105],[.035,.125],[.072,.14]].forEach(([dx,h],i)=>{k.umano(bx+W*dx,gy,H*h,t,{dir:1,a1:[.12,.15],a2:[-.08,.2],veste:.9,capelli:.5,col:`rgba(18,18,30,${.85*a})`,rim:`rgba(220,225,240,${.35*a})`})});
-  g.save();g.globalCompositeOperation='lighter';const lampo=Math.max(0,Math.sin(t*.9))**24;k.glow(bx+H*.004,gy-H*.092,H*.006,'235,240,255',.9*a*lampo);
-  for(let i=0;i<4;i++)k.glow(bx+W*(-.05+.06*i)+Math.sin(t*.2+i)*W*.01,gy+H*.005,H*.07,'200,205,220',.12*a);g.restore()}
+  [[0,.075],[.026,.088],[.052,.098]].forEach(([dx,h],i)=>{k.umano(bx+W*dx,gy,H*h,t,{dir:1,a1:[.12,.15],a2:[-.08,.2],veste:.9,capelli:.5,col:`rgba(26,27,42,${.6*a})`,rim:`rgba(200,205,225,${.12*a})`})});
+  g.save();g.globalCompositeOperation='lighter';const lampo=Math.max(0,Math.sin(t*.9))**24;k.glow(bx+H*.003,gy-H*.066,H*.005,'235,240,255',.9*a*lampo);
+  for(let i=0;i<5;i++)k.glow(bx+W*(-.04+.035*i)+Math.sin(t*.2+i)*W*.01,gy-H*(.02+.015*(i%2)),H*.06,'190,195,215',.16*a);g.restore()}
 /* la sagoma della nonna: di profilo, inginocchiata, scialle sul capo chino, mani giunte. Solo luce, senza volto */
 function donna(k,x,gy,h,a){const{g}=k;const P=new Path2D();
   P.moveTo(x-h*.2,gy);P.lineTo(x+h*.24,gy);P.quadraticCurveTo(x+h*.24,gy-h*.1,x+h*.1,gy-h*.16);P.quadraticCurveTo(x+h*.02,gy-h*.3,x+h*.03,gy-h*.42);
