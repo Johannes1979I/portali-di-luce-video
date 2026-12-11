@@ -18,7 +18,7 @@ personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,190,140,.95)',rimLow:'rgba(25
 suono:{vento:.06,rombo:.35,rumoreScena:['lowpass',140,90,.8,.08,3,3]},
 scienza:['Sh2-119 è una grande nube di idrogeno nel Cigno, accesa da una sola stella azzurra, 68 Cygni, molto più calda e massiccia del Sole.','L’eruzione del 79 d.C. seppellì Pompei, Ercolano, Stabia e Oplontis. Per secoli è stata datata al 24 agosto; un’iscrizione a carboncino trovata a Pompei nel 2018 fa pensare piuttosto al 24 ottobre.','Le due lettere di Plinio il Giovane allo storico Tacito sono la prima descrizione scientifica di un’eruzione: ancora oggi le eruzioni con la colonna «a pino» si chiamano «pliniane».'],
 verifiche:['Regola delle distanze incerte: le stime pubblicate per Sh2-119 vanno da circa 1.400 a 2.000 anni luce. Con 1.946 anni luce la luce parte nell’ottobre del 79 d.C., il mese dell’eruzione: nel video è indicato come «stima incerta».','La data di ottobre è quella oggi più accettata, ma non è certa (vedi la scheda scienza).','L’atto «Tra i fotogrammi» è il racconto del libro (Capodanno, il Rumore), non un fatto storico.'],
-daDecidere:['Le battute vengono dal capitolo XIII (bozza del 12 dicembre, da approvare).']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 const lerp=(a,b,u)=>a+(b-a)*u;
