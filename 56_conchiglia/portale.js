@@ -10,15 +10,15 @@ dove:{tipo:'mappa',box:[13.4,40.2,15.2,41.3],punto:[14.08,40.79],etichetta:'qui:
 capScena:'Il Vesuvio',epoca:'ottobre 79 d.C. · Capo Miseno',
 didascalie:['Capo Miseno, sul golfo di Napoli. All’una del pomeriggio una nube enorme si alza dal Vesuvio. Nessuno sa che è un vulcano.','Plinio il Vecchio, comandante della flotta e grande naturalista, salpa con le navi per salvare chi vive sulla costa. Non tornerà.','Suo nipote, Plinio il Giovane, ha diciassette anni. Resta a Miseno e, anni dopo, racconterà tutto in due lettere.'],
 incontro:{durata:30,momento:9,capitolo:'Tra i fotogrammi',epoca:'ottobre 79 d.C. · e poi?',rintocchi:[],
-  didascalie:[[.6,5.4,'Pompei ed Ercolano spariscono sotto la cenere. Il ragazzo non vuole vedere: gira le pagine sempre più in fretta.']],
-  battute:[[5.6,8.6,'ragazzo','Più veloce… devo arrivare alla fine!'],[14.6,17.4,'ragazzo','Lux? … Lux!']],
-  citazione:{t0:22,t1:29.4,testo:'Una nube si alzava dal monte. Nessun albero l’avrebbe disegnata meglio di un pino: saliva dritta come un tronco altissimo, e poi si allargava in rami.',fonte:'Plinio il Giovane, Lettere, VI, 16 (traduzione libera)'}},
-frase:['«Lux?»','Nessuna risposta. Solo il grigio e le notifiche.'],pagina:'…',capitolo:'Portale 56',
+  didascalie:[[.6,5.4,'Le pagine girano da sole, sempre più in fretta: il ghiaccio, il pozzo, Betlemme. Tutto grigio, nessuno ha più la faccia.']],
+  battute:[[5.6,8.6,'ragazzo','Fermati… fermati!'],[14.6,17.4,'ragazzo','Nonna?']],
+  citazione:{t0:22,t1:29.4,testo:'Una nube si alzava dal monte. Nessun albero l’avrebbe disegnata meglio di un pino: saliva dritta come un tronco altissimo e poi si allargava in rami.',fonte:'Plinio il Giovane, Lettere, VI, 16 (traduzione libera)'}},
+frase:['«Dov’eri?! Cinque giorni!»','«Anche la cenere copre. Ma conserva.»'],pagina:'490',capitolo:'Portale 56',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,190,140,.95)',rimLow:'rgba(255,205,160,.9)'},
 suono:{vento:.06,rombo:.35,rumoreScena:['lowpass',140,90,.8,.08,3,3]},
-scienza:['Sh2-119 è una grande nube di idrogeno nel Cigno, illuminata da una stella supergigante molto calda.','L’eruzione del 79 d.C. seppellì Pompei, Ercolano, Stabia e Oplontis. Per secoli è stata datata al 24 agosto; un’iscrizione a carboncino trovata a Pompei nel 2018 fa pensare piuttosto al 24 ottobre.','Le due lettere di Plinio il Giovane allo storico Tacito sono la prima descrizione scientifica di un’eruzione: ancora oggi le eruzioni con la colonna «a pino» si chiamano «pliniane».'],
+scienza:['Sh2-119 è una grande nube di idrogeno nel Cigno, accesa da una sola stella azzurra, 68 Cygni, molto più calda e massiccia del Sole.','L’eruzione del 79 d.C. seppellì Pompei, Ercolano, Stabia e Oplontis. Per secoli è stata datata al 24 agosto; un’iscrizione a carboncino trovata a Pompei nel 2018 fa pensare piuttosto al 24 ottobre.','Le due lettere di Plinio il Giovane allo storico Tacito sono la prima descrizione scientifica di un’eruzione: ancora oggi le eruzioni con la colonna «a pino» si chiamano «pliniane».'],
 verifiche:['Regola delle distanze incerte: le stime pubblicate per Sh2-119 vanno da circa 1.400 a 2.000 anni luce. Con 1.946 anni luce la luce parte nell’ottobre del 79 d.C., il mese dell’eruzione: nel video è indicato come «stima incerta».','La data di ottobre è quella oggi più accettata, ma non è certa (vedi la scheda scienza).','L’atto «Tra i fotogrammi» è il racconto del libro (Capodanno, il Rumore), non un fatto storico.'],
-daDecidere:['Le battute e la frase finale sono proposte: vanno prese dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:['Le battute vengono dal capitolo XIII (bozza del 12 dicembre, da approvare).']
 };
 window.SCENA=(()=>{
 const lerp=(a,b,u)=>a+(b-a)*u;
