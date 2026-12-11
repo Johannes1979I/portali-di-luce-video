@@ -8,17 +8,17 @@ stelle:['Le Pleiadi sono vicine: a occhio nudo se ne vedono sei o sette.','Nella
 anniFa:444,dataArrivo:'12 novembre 1581',arrivo:'Pisa: Galileo ha 17 anni',etichettaArrivo:'La luce delle Pleiadi parte',
 dove:{tipo:'mappa',box:[6.2,40.8,15.8,46.4],punto:[10.396,43.723],etichetta:'qui: Pisa, piazza del Duomo',titolo:'Dove siamo',nota:'Siamo in Toscana, nel Granducato dei Medici.',nomi:[['Tirreno',10.6,41.6,'#bfe3ff'],['Firenze',11.9,43.25,'#3b2a1a']]},
 capScena:'Pisa, 1581',epoca:'Pisa · novembre 1581',
-didascalie:['Pisa, una notte di novembre del 1581. Sulla piazza del Duomo la torre pende già da secoli.','Qui il calendario segna il 2 novembre: dieci giorni indietro rispetto al nostro. Fra un anno il papa li toglierà.','Sui gradini del Duomo c’è uno studente di medicina di 17 anni, con una lanterna e un libro. Si chiama Galileo Galilei.'],
+didascalie:['Pisa, 2 novembre 1581: nel Duomo si dice la Messa dei morti. In fondo, uno studente di 17 anni guarda una lampada che oscilla e conta i battiti del suo polso.','Per noi è il 12 novembre: in Italia il calendario è dieci giorni indietro. Fra un anno il papa li toglierà.','La sera lo stesso ragazzo è sui gradini del Duomo, con una lanterna e un libro, e guarda le Pleiadi. Si chiama Galileo Galilei.'],
 incontro:{durata:34,momento:14,capitolo:'L’incontro',epoca:'Pisa · novembre 1581 · Galileo Galilei, 17 anni',
   didascalie:[[2.4,8.4,'A occhio nudo le Pleiadi sono sei o sette stelle. Nel 1610, con il suo cannocchiale, Galileo ne disegnerà 36.'],[8.7,13.2,'Nella fotografia di questo libro sono centinaia.']],
-  battute:[[15.4,19,'personaggio','Anche tu le stai contando?'],[19.3,22.6,'ragazzo','Sette. Ma so che sono molte di più.'],[22.9,27,'personaggio','Allora impara a guardare. Il cielo è un libro aperto.']],
+  battute:[[15.4,18.4,'personaggio','Sono sette.'],[18.7,21.6,'ragazzo','Tu… tu mi vedi?'],[21.9,27,'personaggio','Bisogna guardare a lungo una cosa sola. Allora ti dice il suo segreto.']],
   citazione:{t0:27.4,t1:33.6,testo:'La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi a gli occhi (io dico l’universo), ma non si può intendere se prima non s’impara a intender la lingua, e conoscer i caratteri, ne’ quali è scritto.',fonte:'Galileo Galilei, Il Saggiatore, 1623'}},
-frase:['«Mi ha visto. Galileo mi ha visto.»','«Ti vede chi guarda il cielo.»'],pagina:'…',capitolo:'Portale 66',
+frase:['«Lux. Mi ha visto.»','«Ti vede chi guarda il cielo.»'],pagina:'605',capitolo:'Portale 66',
 personaggi:{x:.2,u:.42,forma:.75,rimTop:'rgba(170,200,255,.8)',rimLow:'rgba(255,200,130,.85)'},
 suono:{scena:[73.42,110,146.8,185,220],vento:.03,rombo:0,rumoreScena:['bandpass',2200,2000,6,.01,3,3]},
 scienza:['Le Pleiadi (M45) sono un ammasso di stelle giovani a circa 444 anni luce: la luce della foto è partita nel 1581.','Galileo si iscrive a medicina all’Università di Pisa nel settembre 1580; nel novembre 1581 ha 17 anni.','Nel Sidereus Nuncius (1610) Galileo disegna le Pleiadi con 36 stelle, viste con il cannocchiale.','A metà novembre sono attive le Tauridi: stelle cadenti che sembrano partire dal Toro, vicino alle Pleiadi, famose per i bolidi lenti e luminosi.','Con la bolla Inter gravissimas (1582) papa Gregorio XIII riforma il calendario: dopo giovedì 4 ottobre 1582 viene venerdì 15 ottobre.'],
-verifiche:['Distanza delle Pleiadi: circa 136 parsec, cioè circa 444 anni luce (misure di Gaia); con l’incertezza la data si sposta di qualche anno.','In Italia, nel 1581, si usava ancora il calendario giuliano: il nostro 12 novembre 1581 era il loro 2 novembre.','La citazione è vera ma Galileo la scrive nel 1623, a 59 anni: nel video compare come «parole che scriverà».','Le Tauridi sono attive in quei giorni; il bolido preciso del video è inventato.','L’incontro e il dialogo sono inventati (sono il racconto del libro); il ritratto di Galileo ragazzo è libero, non esistono suoi ritratti a 17 anni.'],
-daDecidere:['Il dialogo e la battuta finale sono proposte: vanno presi dal testo del libro.','Il numero di pagina va fissato con l’impaginato.','La musica: questo video è pensato per un brano suo, che sale nel momento in cui Galileo si gira.']
+verifiche:['La lampada misurata con il polso è un racconto di Vincenzo Viviani, non un fatto sicuro; la lampada di bronzo di oggi fu appesa nel 1587. La Messa dei morti cade sul 2 novembre giuliano, il giorno in cui parte la luce.','Distanza delle Pleiadi: circa 136 parsec, cioè circa 444 anni luce (misure di Gaia); con l’incertezza la data si sposta di qualche anno.','In Italia, nel 1581, si usava ancora il calendario giuliano: il nostro 12 novembre 1581 era il loro 2 novembre.','La citazione è vera ma Galileo la scrive nel 1623, a 59 anni: nel video compare come «parole che scriverà».','Le Tauridi sono attive in quei giorni; il bolido preciso del video è inventato.','L’incontro e il dialogo sono inventati (sono il racconto del libro); il ritratto di Galileo ragazzo è libero, non esistono suoi ritratti a 17 anni.'],
+daDecidere:['La musica: questo video è pensato per un brano suo, che sale nel momento in cui Galileo si gira.']
 };
 window.SCENA=(()=>{
 const P=window.PORTALE,FOTO=new Image();FOTO.src=P.asset+'foto.jpg';
@@ -62,6 +62,18 @@ function lente(k,t,it,x,y,r){const{g}=k;const a=k.sm(2.4,3.6,it)*(1-k.sm(12.6,13
   const ph=k.sm(8.4,10.4,it);if(ph>0&&FOTO.complete&&FOTO.naturalWidth){const iw=FOTO.naturalWidth,ih=FOTO.naturalHeight,sw=iw*.5;g.globalAlpha=a*ph;g.drawImage(FOTO,P.fuoco[0]*iw-sw/2,P.fuoco[1]*ih-sw/2,sw,sw,x-rr,y-rr,rr*2,rr*2);g.globalAlpha=a}
   const d=k.sm(4.6,7.2,it)*(1-ph);if(d>0){k.seed(1610);g.fillStyle=`rgba(235,240,255,${d})`;for(let i=0;i<36;i++){const an=k.rnd()*k.TAU,q=Math.sqrt(k.rnd())*.85,px=x+Math.cos(an)*q*rr,py=y+Math.sin(an)*q*rr*.8,m=k.rnd();if(i/36>k.sm(4.6,7.2,it))continue;g.beginPath();g.arc(px,py,rr*(.008+.01*m),0,k.TAU);g.fill();g.strokeStyle=`rgba(235,240,255,${d*.6})`;g.lineWidth=1;const l=rr*(.015+.012*m);g.beginPath();g.moveTo(px-l,py);g.lineTo(px+l,py);g.moveTo(px,py-l);g.lineTo(px,py+l);g.stroke()}}
   pleiadi(k,x,y,rr*.38,t,1-ph);g.restore();g.strokeStyle='rgba(255,210,122,.85)';g.lineWidth=2.5;g.beginPath();g.arc(x,y,rr,0,k.TAU);g.stroke();g.strokeStyle='rgba(255,210,122,.25)';g.lineWidth=8;g.stroke();g.restore()}
+/* la mattina: la Messa dei morti in Duomo, la lampada che oscilla ed il ragazzo che conta con il polso */
+function duomoDentro(k,t,st,cam,a){if(a<=0)return;const{g,W,H}=k;g.save();g.globalAlpha=a;
+  const bg=g.createLinearGradient(0,0,0,H);bg.addColorStop(0,'#07050a');bg.addColorStop(.6,'#1a120d');bg.addColorStop(1,'#0c0907');g.fillStyle=bg;g.fillRect(0,0,W,H);
+  for(let i=0;i<6;i++){const cx=W*(.06+i*.18)+cam(.3),cw=W*.035;for(let j=0;j<14;j++){g.fillStyle=j%2?'rgba(90,80,72,.55)':'rgba(170,160,150,.45)';g.fillRect(cx-cw/2,H*.08+j*H*.05,cw,H*.05)}}
+  k.seed(1102);for(let i=0;i<18;i++){const x=W*k.rnd()+cam(.6),y=H*(.66+.12*k.rnd()),f=.8+.2*Math.sin(t*9+i*3);k.glow(x,y,H*.035*f,'255,170,80',.35);g.fillStyle=`rgba(255,220,150,${.9*f})`;g.fillRect(x-1.5,y-H*.012,3,H*.012)}
+  for(let i=0;i<9;i++){const x=W*(.12+i*.1)+cam(.7),y=H*.93;g.fillStyle='#050405';g.beginPath();g.ellipse(x,y-H*.09,H*.045,H*.1,0,0,k.TAU);g.fill();g.beginPath();g.arc(x,y-H*.21,H*.03,0,k.TAU);g.fill()}
+  const ox=W*.52+cam(.4),oy=-H*.02,L=H*.56,T=3.4,A=.2*Math.exp(-st*.06),th=A*Math.cos(k.TAU*st/T),lx=ox+Math.sin(th)*L,ly=oy+Math.cos(th)*L;
+  g.strokeStyle='rgba(120,100,80,.9)';g.lineWidth=2;g.beginPath();g.moveTo(ox,oy);g.lineTo(lx,ly);g.stroke();
+  k.glow(lx,ly+H*.03,H*.14,'255,180,90',.45);g.fillStyle='#2a1d12';g.beginPath();g.moveTo(lx-H*.05,ly);g.lineTo(lx+H*.05,ly);g.lineTo(lx+H*.025,ly+H*.05);g.lineTo(lx-H*.025,ly+H*.05);g.fill();k.glow(lx,ly+H*.02,H*.03,'255,230,170',.9);
+  const gx=W*.2+cam(.7),gy=H*.97;galileo(k,gx,gy,H*.5,t,.6,0,lx,ly);
+  const pu=.5+.5*Math.sin(t*k.TAU*1.2);k.glow(gx+H*.04,gy-H*.22,H*.02,'255,215,130',.35*pu);
+  g.restore()}
 return{
 /* atto 5: la piazza, da lontano */
 disegna(k,t,st,cam){const{g,W,H}=k;sky(k,t,t);
@@ -69,7 +81,8 @@ disegna(k,t,st,cam){const{g,W,H}=k;sky(k,t,t);
   const yb=H*.8,COL='#121729';battistero(k,W*.1+cam(.4),yb,H*.3,COL);duomo(k,W*.3+cam(.45),yb,H*.4,COL);torre(k,W*.86+cam(.5),yb,H*.46,.07,COL);
   g.fillStyle='#0b0f1a';g.fillRect(0,yb,W,H-yb);g.fillStyle='rgba(200,212,255,.12)';g.fillRect(W*.29+cam(.45),yb-H*.012,W*.27,H*.012);
   const gx=W*.43+cam(.45);lanterna(k,gx-H*.03,yb-H*.004,H*.05,t);galileo(k,gx,yb-H*.006,H*.11,t,0,0,gx-H*.03,yb-H*.02);
-  k.motes(t,st,30,'200,215,255',661,.2,.6)},
+  k.motes(t,st,30,'200,215,255',661,.2,.6);
+  duomoDentro(k,t,st,cam,1-k.sm(7.6,9.6,st))},
 primoPiano(k,t,st,cam){const{W,H}=k;k.grass(0,W*.4,H*1.0,H*.05,t,'#05070d',40,3);k.grass(W*.7,W,H*1.0,H*.05,t,'#05070d',30,5)},
 /* atto in più: l'incontro, da vicino */
 incontro(k,t,it,cam){const{g,W,H}=k;const M=14,slow=it<M?t:it<M+5?t-(it-M)*.8:t-4;const Z=1+.08*k.ease(k.cl(it/30,0,1));g.save();g.translate(W*.55,H*.55);g.scale(Z,Z);g.translate(-W*.55,-H*.55);sky(k,t,slow);

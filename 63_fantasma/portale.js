@@ -8,12 +8,12 @@ anniFa:1150,dataArrivo:'18 ottobre 875',arrivo:'Carlo il Calvo scende in Italia'
 dove:{tipo:'mappa',box:[5.8,44.8,9.4,46.6],punto:[7.17,45.87],etichetta:'qui: il passo del Gran San Bernardo',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Aosta',7.32,45.74,'#3b2a1a'],['Monte Bianco',6.86,45.83,'#3b2a1a'],['Pavia',9.16,45.19,'#3b2a1a']]},
 capScena:'Il passo delle Alpi',epoca:'ottobre 875 · le Alpi',
 didascalie:['Muore l’imperatore Ludovico II, senza figli maschi. Suo zio, il re dei Franchi Carlo detto il Calvo, scende subito in Italia attraverso le Alpi.','Vuole la corona di imperatore. Il papa, Giovanni VIII, lo aspetta a Roma.','La notte di Natale dell’875 Carlo viene incoronato in San Pietro: 75 anni esatti dopo suo nonno, Carlo Magno.'],
-frase:['«Si chiamava davvero “il Calvo”?»','«Forse aveva tanti capelli ed il soprannome era uno scherzo. Nessuno lo sa.»'],pagina:'…',capitolo:'Portale 63',
+frase:['«Voleva la corona del nonno.»','«E l’avrà. La notte di Natale. Ma la terrà due anni.»'],pagina:'595',capitolo:'Portale 63',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,200,150,.95)',rimLow:'rgba(255,215,170,.9)'},
 suono:{vento:.16,rombo:0,rumoreScena:['highpass',2200,2600,.8,.025,3,3]},
 scienza:['Sh2-136, il «Fantasma di Cefeo», è una nube di polvere che riflette debolmente la luce delle stelle vicine. Dista circa 1.150 anni luce.','Carlo il Calvo (823–877), nipote di Carlo Magno, fu re dei Franchi occidentali e imperatore dall’875.','Ludovico II, imperatore e re d’Italia, morì il 12 agosto 875 vicino a Brescia.'],
 verifiche:['Sh2-136 è a circa 1.150 anni luce: la luce parte nell’ottobre dell’875.','Il passo seguito da Carlo non è certo; il Gran San Bernardo era la via più usata dai Franchi.','Sull’origine del soprannome «il Calvo» ci sono ipotesi diverse.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 return{

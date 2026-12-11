@@ -8,12 +8,12 @@ anniFa:1344,dataArrivo:'19 marzo 681',arrivo:'I Bulgari in Molise',etichettaArri
 dove:{tipo:'mappa',box:[13.4,40.9,15.6,42.2],punto:[14.52,41.48],etichetta:'qui: Campochiaro, tra Boiano e Sepino',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Matese',14.3,41.43,'#3b2a1a'],['Benevento',14.78,41.13,'#3b2a1a'],['Adriatico',15.3,42.05,'#bfe3ff']]},
 capScena:'I cavalieri del Molise',epoca:'marzo 681 · Molise',
 didascalie:['Tra Boiano e Sepino vivono da qualche anno cavalieri venuti da lontanissimo, dalle steppe: i Bulgari del capo Alzeco.','Il duca longobardo di Benevento ha dato loro queste terre. Allevano cavalli e, quando muoiono, vengono sepolti con il loro cavallo.','Intanto a Costantinopoli si chiude un grande concilio, e sul Danubio nasce il primo regno dei Bulgari.'],
-frase:['«Sepolti con il cavallo?»','«Era il loro compagno di tutta la vita. Li hanno ritrovati insieme, milletrecento anni dopo.»'],pagina:'…',capitolo:'Portale 61',
+frase:['Ci sono cose che si portano fino alla fine.','«Li hanno ritrovati così, milletrecento anni dopo, uno accanto all’altro.»'],pagina:'589',capitolo:'Portale 61',
 personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,205,160,.95)',rimLow:'rgba(255,215,170,.9)'},
 suono:{vento:.08,rombo:0,rumoreScena:['bandpass',600,500,1,.02,3,3]},
 scienza:['La Nebulosa di Orione (M42) è una nube enorme dove nascono stelle; al centro c’è il Trapezio, quattro stelle giovanissime che la illuminano.','Lo storico Paolo Diacono racconta che il duca Alzeco e i suoi Bulgari ebbero terre «spaziose e deserte» intorno a Sepino, Boiano e Isernia.','Nella necropoli di Vicenne, a Campochiaro, scoperta nel 1987, sono state trovate tombe di cavalieri sepolti insieme al loro cavallo.'],
 verifiche:['M42 è a circa 1.344 anni luce: la luce parte nel marzo del 681.','Il terzo Concilio di Costantinopoli si chiude nel settembre del 681; il primo regno bulgaro sul Danubio è riconosciuto da Bisanzio nello stesso anno.','L’arrivo dei Bulgari in Molise è datato intorno al 667–668.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 return{

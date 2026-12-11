@@ -8,12 +8,12 @@ anniFa:651,dataArrivo:'novembre 1373',arrivo:'Boccaccio legge Dante',etichettaAr
 dove:{tipo:'mappa',box:[10.4,43.2,12.2,44.3],punto:[11.257,43.771],etichetta:'qui: Firenze, Santo Stefano di Badia',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Arno',10.9,43.72,'#bfe3ff'],['Certaldo',11.04,43.55,'#3b2a1a'],['Toscana',11.6,43.4,'#3b2a1a']]},
 capScena:'Boccaccio legge Dante',epoca:'autunno 1373 · Firenze',
 didascalie:['Firenze, autunno 1373. Il Comune paga Giovanni Boccaccio per spiegare in pubblico la Commedia di Dante, morto da cinquant’anni.','Nella chiesa di Santo Stefano di Badia arriva gente di ogni tipo: mercanti, artigiani, ragazzi. Ascoltare un libro è una festa.','Boccaccio scrive spesso al suo amico Petrarca, che vive ad Arquà, sui Colli Euganei. Sono i padri della nostra lingua.'],
-frase:['«Tutta quella gente per sentire leggere?»','«Allora pochi sapevano leggere. Un libro letto ad alta voce era di tutti.»'],pagina:'…',capitolo:'Portale 65',
+frase:['«Perché era di tutti. Il libro.»','«Tu perché ascoltavi?»'],pagina:'601',capitolo:'Portale 65',
 personaggi:{x:.15,u:.45,forma:.78,rimTop:'rgba(255,200,140,.95)',rimLow:'rgba(255,210,160,.9)'},
 suono:{vento:0,rombo:0,rumoreScena:['bandpass',800,700,.8,.02,3,3]},
 scienza:['La Nebulosa Elica (NGC 7293) è una delle nebulose planetarie più vicine a noi, a circa 650 anni luce. Il suo anello è largo quasi tre anni luce.','Le «letture» di Boccaccio cominciarono il 23 ottobre 1373 e si interruppero all’inizio del 1374, al canto XVII dell’Inferno, perché si ammalò. Ne restano le sue Esposizioni.','Petrarca morì ad Arquà il 19 luglio 1374; Boccaccio a Certaldo il 21 dicembre 1375.'],
 verifiche:['Regola delle distanze incerte: le stime per l’Elica sono intorno a 650 anni luce (circa 640–670). Con 651 anni luce la luce parte nel novembre del 1373, durante le letture di Boccaccio: nel video è indicato come «stima incerta». Il piano diceva novembre 1374, quando le letture erano già finite.','Le parole che salgono nell’aria sono il primo verso dell’Inferno di Dante (testo di pubblico dominio).'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 const VERSO='Nel mezzo del cammin di nostra vita mi ritrovai per una selva oscura';

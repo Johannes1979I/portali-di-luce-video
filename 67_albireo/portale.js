@@ -11,14 +11,14 @@ capScena:'Padova, 1592',epoca:'dicembre 1592 · Padova',
 didascalie:['Dicembre 1592. Galileo Galilei, 28 anni, arriva a Padova: la Repubblica di Venezia gli ha dato la cattedra di matematica.','Il 7 dicembre tiene la prima lezione all’Università, nel palazzo del Bo. A Padova resterà diciotto anni.','Sulla piazza dei Signori un grande orologio mostra le ore, il Sole, la Luna e lo zodiaco: il cielo che gira, fatto di ingranaggi.'],
 incontro:{durata:34,momento:14,capitolo:'Di nuovo Galileo',epoca:'Padova · inverno 1592 · Galileo Galilei, 28 anni',
   didascalie:[[2.4,8.4,'Galileo non ha ancora un cannocchiale. Lo costruirà qui, a Padova, nel 1609, e cambierà per sempre il modo di guardare il cielo.'],[8.7,13.2,'Al telescopio Albireo si divide in due stelle: una d’oro e una azzurra.']],
-  battute:[[15.4,19,'personaggio','Tu… ti ho già visto. A Pisa, sui gradini del Duomo.'],[19.3,22.6,'ragazzo','Per te sono passati undici anni. Per me, un portale.'],[22.9,27,'personaggio','Allora resta a guardare. Qui costruirò un occhio nuovo per il cielo.']],
+  battute:[[15.4,19,'lux','Ti ha riconosciuto. Dopo undici anni.'],[19.3,22.6,'ragazzo','Il ragazzo dei gradini…'],[22.9,27,'lux','Resterà qui diciotto anni. Ed in una di queste notti punterà al cielo un occhio nuovo.']],
   citazione:{t0:27.4,t1:33.6,testo:'…in Padova, dove ho consumato li diciotto anni migliori di tutta la mia età.',fonte:'Galileo Galilei, lettera a Fortunio Liceti, 1640'}},
-frase:['«Diciotto anni a Padova…»','«Ed in una di quelle notti punterà al cielo il suo cannocchiale.»'],pagina:'…',capitolo:'Portale 67',
+frase:['Alzò il gesso verso di me, un saluto piccolo, che nessuno capì.','«Resterà qui diciotto anni. Dirà che sono stati i migliori della sua vita.»'],pagina:'612',capitolo:'Portale 67',
 personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,205,150,.95)',rimLow:'rgba(255,215,170,.9)'},
 suono:{vento:.04,rombo:0,rumoreScena:['bandpass',1200,900,1,.018,3,3]},
 scienza:['Albireo è la stella doppia più bella del cielo: una gigante arancione e una stella azzurra più piccola. Non è chiaro se girino davvero l’una intorno all’altra.','Galileo insegnò matematica a Padova dal dicembre 1592 al 1610. Qui, nel 1609, costruì il suo cannocchiale.','L’orologio astronomico della Torre dell’Orologio di Padova (1437) riprende quello di Jacopo Dondi del 1344. Nel suo quadrante manca un segno: la Bilancia.'],
 verifiche:['Regola delle distanze incerte: le stime per Albireo vanno da circa 380 a 430 anni luce. Con 430 anni luce la luce parte nel 1592, quando Galileo arriva a Padova: nel video è indicato come «stima incerta».','Galileo ottiene la cattedra il 26 settembre 1592 e tiene la prima lezione il 7 dicembre 1592.','La frase è dalla lettera a Fortunio Liceti del 23 giugno 1640: da controllare la grafia esatta sull’Edizione Nazionale.','L’incontro e il dialogo sono inventati (sono il racconto del libro); il ritratto di Galileo è libero.','Il quadrante senza Bilancia: da verificare sulla scheda del Comune di Padova.'],
-daDecidere:['Il dialogo e la battuta finale sono proposte: vanno presi dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 const P=window.PORTALE,FOTO=new Image();FOTO.src=P.asset+'foto.jpg';

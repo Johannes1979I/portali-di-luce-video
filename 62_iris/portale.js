@@ -8,12 +8,12 @@ anniFa:1300,dataArrivo:'28 aprile 726',arrivo:'La laguna e il primo doge',etiche
 dove:{tipo:'mappa',box:[11.6,44.9,13.2,45.9],punto:[12.62,45.53],etichetta:'qui: Eraclea, nella laguna',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora la laguna era più grande.',nomi:[['Adriatico',12.9,45.2,'#bfe3ff'],['Venezia',12.33,45.44,'#3b2a1a'],['Piave',12.5,45.75,'#bfe3ff']]},
 capScena:'La laguna',epoca:'726 · laguna di Venezia',
 didascalie:['Sulle isole della laguna vivono pescatori, barcaioli e salinari, scappati dalle città della terraferma. Dipendono ancora da Bisanzio.','Quando a Costantinopoli l’imperatore comincia a distruggere le immagini sacre, le genti della laguna si ribellano e scelgono un capo loro.','Lo chiamano «dux», doge: si chiama Orso. Il doge di Venezia durerà più di mille anni, fino al 1797.'],
-frase:['«Mille anni di dogi?»','«Mille e settanta. Tutto è cominciato con delle barche ed un po’ di sale.»'],pagina:'…',capitolo:'Portale 62',
+frase:['Una ragazza con un secchio di sale gridava più forte di tutti.','«Tutto quello che diventerà Venezia comincia qui. Da qualche barca ed un po’ di sale.»'],pagina:'592',capitolo:'Portale 62',
 personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,205,160,.95)',rimLow:'rgba(255,215,170,.9)'},
 suono:{vento:.05,rombo:0,rumoreScena:['bandpass',900,700,1,.02,3,3]},
 scienza:['La Nebulosa Iris (NGC 7023) è una nebulosa a riflessione: la polvere non brilla da sola, ma riflette la luce azzurra di una stella giovane.','Nel 726 l’imperatore Leone III comincia la lotta contro le immagini sacre, l’«iconoclastia», che durerà più di un secolo.','Orso Ipato è il primo doge di cui si è certi: sedeva a Eraclea, prima che la capitale passasse a Malamocco e poi a Rialto.'],
 verifiche:['NGC 7023 è a circa 1.300 anni luce: la luce parte nel 726.','Le cronache veneziane mettono prima un doge più antico, Paoluccio Anafesto (697), ma gli storici lo considerano leggendario. L’elezione di Orso è del 726 o 727.'],
-daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
+daDecidere:[]
 };
 window.SCENA=(()=>{
 function barca(k,x,y,s,t,col,ppl){const{g}=k;const b=Math.sin(t*1.3+x*.02)*s*.02;g.fillStyle=col;g.beginPath();g.moveTo(x-s*.5,y-s*.04+b);g.quadraticCurveTo(x,y+s*.05+b,x+s*.55,y-s*.08+b);g.lineTo(x+s*.5,y-s*.1+b);g.lineTo(x-s*.48,y-s*.08+b);g.fill();
