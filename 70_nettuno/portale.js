@@ -13,7 +13,7 @@ incontro:{durata:26,momento:9,capitolo:'La stellina',epoca:'gennaio 1613 · Gali
   didascalie:[[2.2,8.2,'Gennaio 1613: Galileo confronta i disegni di due notti. La stellina vicino a Giove non è più dov’era.']],
   battute:[[10.4,14,'personaggio','Questa stellina ieri era più in là. Le stelle non si muovono…'],[14.3,17.8,'ragazzo','L’aveva visto! L’aveva visto per primo!'],[18.1,22,'personaggio','Stella fissa. Scrivo così, e basta.']],
   citazione:{t0:22.4,t1:25.6,testo:'Stella fissa, scrive accanto al puntino. Era un pianeta.',fonte:'Dai quaderni di osservazione di Galileo, 1612–1613'}},
-frase:['Le avevo viste tutte, quel giorno. Non ne avevo capita nessuna.','«L’aveva visto. Ma per scoprire una cosa bisogna anche capirla.»'],pagina:'…',capitolo:'Portale 70',
+frase:['Le avevo viste tutte, quel giorno. Non ne avevo capita nessuna.','«L’aveva visto. Ma per scoprire una cosa bisogna anche capirla.»'],pagina:'646',capitolo:'Portale 70',
 personaggi:{x:.15,u:.45,forma:.82,rimTop:'rgba(170,200,255,.85)',rimLow:'rgba(255,200,140,.85)'},
 suono:{vento:.03,rombo:0,rumoreScena:['bandpass',1800,1600,4,.01,3,3]},
 scienza:['Nettuno è a circa 4,3 miliardi di km: la sua luce (cioè la luce del Sole riflessa) arriva da noi in circa 4 ore.','Fu trovato il 23 settembre 1846 da Johann Galle a Berlino, nel punto calcolato da Urbain Le Verrier studiando i disturbi nell’orbita di Urano.','Nei disegni di Giove del 28 dicembre 1612 e del gennaio 1613 Galileo segna una «stella fissa» che era Nettuno. Lo si è capito solo nel 1980.'],
