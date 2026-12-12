@@ -1,12 +1,12 @@
-/* Portale 76 · Marte → la luce è partita 6 minuti fa; la storia: Milano, settembre 1877, Schiaparelli e i «canali».
+/* Portale 76 · Marte → la luce è partita 5 minuti fa; la storia: Milano, settembre 1877, Schiaparelli e i «canali».
    Con il cameo di padre Angelo Secchi (STILE.md § 8 bis, Parte VIII): lo spettro della luce delle stelle che si apre come un arcobaleno. */
 window.PORTALE={
-n:'76',nome:'Marte',costellazione:'Costellazione del Toro',distanza:'≈ 6 minuti luce',scatto:'gennaio 2023',scattoAnno:2023,
+n:'76',nome:'Marte',costellazione:'Costellazione del Toro',distanza:'≈ 5 minuti luce',scatto:'dicembre 2022',osservatorio:'ripresa di Angelo Cempanari',scattoAnno:2022,
 clip:{file:'../asset/76/scena.mp4',audio:'../asset/76/ambiente.m4a',x:[.45,.65]},
-asset:'../asset/76/',fuoco:[.46,.455],zoom:3,spegni:false,
+asset:'../asset/76/',fuoco:[.5,.511],zoom:1.7,spegni:false,
 sottotitolo:'Il pianeta rosso. Un astronomo italiano lo disegnò con i suoi «canali», e il mondo cominciò a sognare i marziani.',
 stelle:['Marte al telescopio: un disco arancione, con macchie più scure.','Il suo colore viene dalla ruggine: le rocce e la polvere di Marte sono piene di ossido di ferro.'],
-anniFa:6/525960,luce:{n:6,unita:'minuti',testo:'6 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'settembre 1877',arrivo:'Schiaparelli disegna i «canali» di Marte',etichettaArrivo:'La luce di Marte parte',
+anniFa:5/525960,luce:{n:5,unita:'minuti',testo:'5 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'settembre 1877',arrivo:'Schiaparelli disegna i «canali» di Marte',etichettaArrivo:'La luce di Marte parte',
 dove:{tipo:'mappa',box:[9.2,40.2,16.2,43.8],punto:[12.48,41.899],etichetta:'qui: Roma, Sant’Ignazio',titolo:'Dove siamo',nota:'È l’Italia unita da pochi anni.',nomi:[['Tirreno',11.3,41.1,'#bfe3ff'],['Adriatico',15,42.8,'#bfe3ff'],['Appennini',13.6,42.3,'#3b2a1a']]},
 capScena:'L’Ave Maria sul tetto',epoca:'settembre 1877 · Roma, Sant’Ignazio',
 didascalie:['Roma, settembre 1877. Marte è vicinissimo alla Terra. Padre Angelo Secchi lo osserva dal tetto della chiesa di Sant’Ignazio, dove la cupola non fu mai costruita.','In quelle stesse notti, a Milano, Giovanni Schiaparelli disegna su Marte delle righe sottili. Le chiama «canali», una parola che Secchi aveva usato quasi vent’anni prima.','In inglese diventano «canals», canali scavati, e molti cominciano a immaginare i marziani. Poi suonano le campane della sera e padre Secchi si toglie la berretta.'],
@@ -18,7 +18,7 @@ frase:['Abbassai la testa senza deciderlo, finché le campane non si spensero.',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(255,190,150,.85)',rimLow:'rgba(255,205,160,.85)'},
 suono:{vento:.02,rombo:0,rumoreScena:['bandpass',1800,1600,4,.01,3,3]},
 scienza:['Marte gira intorno al Sole in quasi due anni. Ogni 26 mesi passa vicino alla Terra; ogni 15–17 anni c’è una «grande opposizione», come quella del 1877.','Giovanni Schiaparelli (1835–1910) diresse l’Osservatorio di Brera. I nomi che diede ai luoghi di Marte, presi dal Mediterraneo antico, sono usati ancora oggi.','Padre Angelo Secchi (1818–1878) fu tra i primi a dividere le stelle in classi secondo il loro spettro: è uno dei padri dell’astrofisica.'],
-verifiche:['Lo scatto è di gennaio 2023 (giorno non noto): Marte era a circa 0,65–0,75 unità astronomiche, cioè 5½–6 minuti luce. Il piano diceva ≈ 5.','La grande opposizione fu il 5 settembre 1877. La parola «canali» per Marte era già stata usata da Secchi nel 1858–59.','Il libro di Secchi «Le stelle. Saggio di astronomia siderale» uscì a Milano nel 1877: da confermare l’editore e il mese.','L’incontro con Secchi e il dialogo sono inventati (sono il racconto del libro); il ritratto è libero.'],
+verifiche:['Lo scatto è di dicembre 2022 (giorno non noto, file del 14 dicembre; ripresa di Angelo Cempanari, elaborazione dell’autore): Marte era a circa 0,55–0,58 unità astronomiche, cioè 4,6–4,8 minuti luce.','La grande opposizione fu il 5 settembre 1877. La parola «canali» per Marte era già stata usata da Secchi nel 1858–59.','Il libro di Secchi «Le stelle. Saggio di astronomia siderale» uscì a Milano nel 1877: da confermare l’editore e il mese.','L’incontro con Secchi e il dialogo sono inventati (sono il racconto del libro); il ritratto è libero.'],
 daDecidere:[]
 };
 window.SCENA=(()=>{
