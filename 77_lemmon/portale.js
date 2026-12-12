@@ -9,7 +9,7 @@ anniFa:5/525960,luce:{n:5,unita:'minuti',testo:'5 minuti',nota:'prima dello scat
 dove:{tipo:'mappa',box:[13.4,40.9,15.6,42.2],punto:[14.52,41.48],etichetta:'qui: Campochiaro, tra Boiano e Sepino',titolo:'Dove siamo',nota:'Lo stesso posto del portale 61.',nomi:[['Matese',14.3,41.43,'#3b2a1a'],['Benevento',14.78,41.13,'#3b2a1a'],['Adriatico',15.3,42.05,'#bfe3ff']]},
 capScena:'La cometa del Medioevo',epoca:'circa 682 · Molise',
 didascalie:['Ottobre 2025: la cometa Lemmon passa a circa 90 milioni di km dalla Terra. Si vede anche a occhio nudo.','Il suo giro intorno al Sole dura più di mille anni: l’ultima volta era passata intorno al 682 (stima incerta), nell’Alto Medioevo.','Quelle notti i cavalieri bulgari del Molise potevano vederla sopra il Matese, come l’abbiamo vista noi.'],
-frase:['Qualcuno la guardava. Ci stavamo tutti.','«È il suo cuore. Si consuma un po’. Ma è così che si vede.»'],pagina:'669',capitolo:'Portale 77',
+frase:['Qualcuno la guardava. Ci stavamo tutti.','«È il suo cuore. Si consuma un po’. Ma è così che si vede.»'],pagina:'674',capitolo:'Portale 77',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(150,240,200,.85)',rimLow:'rgba(255,210,160,.85)'},
 suono:{vento:.08,rombo:0,rumoreScena:['bandpass',600,500,1,.02,3,3]},
 scienza:['La cometa C/2025 A6 fu scoperta il 3 gennaio 2025 dal Mount Lemmon Survey, in Arizona. Passò alla minima distanza dalla Terra il 21 ottobre 2025 e al perielio l’8 novembre.','Il suo periodo, prima di questo passaggio, era stimato in circa 1.300–1.400 anni; dopo il passaggio vicino ai pianeti si è un po’ accorciato.','Il 28 ottobre 2025 era a circa 0,6 unità astronomiche: la luce impiega circa 5 minuti.'],

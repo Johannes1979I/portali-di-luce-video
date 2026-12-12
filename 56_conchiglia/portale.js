@@ -13,7 +13,7 @@ incontro:{durata:30,momento:9,capitolo:'Tra i fotogrammi',epoca:'ottobre 79 d.C.
   didascalie:[[.6,5.4,'Le pagine girano da sole, sempre più in fretta: il ghiaccio, il pozzo, Betlemme. Tutto grigio, nessuno ha più la faccia.']],
   battute:[[5.6,8.6,'ragazzo','Fermati… fermati!'],[14.6,17.4,'ragazzo','Nonna?']],
   citazione:{t0:22,t1:29.4,testo:'Una nube si alzava dal monte. Nessun albero l’avrebbe disegnata meglio di un pino: saliva dritta come un tronco altissimo e poi si allargava in rami.',fonte:'Plinio il Giovane, Lettere, VI, 16 (traduzione libera)'}},
-frase:['«Dov’eri?! Cinque giorni!»','«Anche la cenere copre. Ma conserva.»'],pagina:'490',capitolo:'Portale 56',
+frase:['«Dov’eri?! Cinque giorni!»','«Anche la cenere copre. Ma conserva.»'],pagina:'495',capitolo:'Portale 56',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,190,140,.95)',rimLow:'rgba(255,205,160,.9)'},
 suono:{vento:.06,rombo:.35,rumoreScena:['lowpass',140,90,.8,.08,3,3]},
 scienza:['Sh2-119 è una grande nube di idrogeno nel Cigno, accesa da una sola stella azzurra, 68 Cygni, molto più calda e massiccia del Sole.','L’eruzione del 79 d.C. seppellì Pompei, Ercolano, Stabia e Oplontis. Per secoli è stata datata al 24 agosto; un’iscrizione a carboncino trovata a Pompei nel 2018 fa pensare piuttosto al 24 ottobre.','Le due lettere di Plinio il Giovane allo storico Tacito sono la prima descrizione scientifica di un’eruzione: ancora oggi le eruzioni con la colonna «a pino» si chiamano «pliniane».'],

@@ -8,7 +8,7 @@ anniFa:13/525960,luce:{n:13,unita:'minuti',testo:'13 minuti',nota:'prima dello s
 dove:{tipo:'globo',lon0:-20,lat0:30,punto:[5.37,43.3],etichetta:'Marsiglia, 1812',titolo:'Dove fu scoperta',nota:'Poi fu ritrovata negli Stati Uniti nel 1883.'},
 capScena:'La messaggera',epoca:'1457 · 1812 · 1883 · 1954 · 2024',
 didascalie:['La cometa 12P torna vicino al Sole ogni 71 anni. Nel marzo 2024 l’abbiamo fotografata così.','L’ultima volta era passata nel 1954, prima ancora nel 1883; Jean-Louis Pons la scoprì a Marsiglia nel 1812. Forse la videro anche nel 1385 e nel 1457.','È una messaggera: torna sempre uguale, e ogni volta trova sotto di sé un mondo diverso.'],
-frase:['Le cose grandi non chiedono il permesso a nessuno per farsi trovare.','«In questo osservatorio è entrato come portinaio. Ha imparato guardando.»'],pagina:'661',capitolo:'Portale 75',
+frase:['Le cose grandi non chiedono il permesso a nessuno per farsi trovare.','«In questo osservatorio è entrato come portinaio. Ha imparato guardando.»'],pagina:'666',capitolo:'Portale 75',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(150,240,200,.85)',rimLow:'rgba(255,210,160,.8)'},
 suono:{vento:.03,rombo:0,rumoreScena:['bandpass',900,800,1,.015,3,3]},
 scienza:['La 12P/Pons-Brooks è larga circa 30 km. Nel 2023 ebbe delle esplosioni di gas che le diedero per qualche giorno la forma di due «corna».','Fu scoperta da Jean-Louis Pons il 12 luglio 1812 all’osservatorio di Marsiglia e ritrovata da William Brooks il 2 settembre 1883 a Phelps, negli Stati Uniti.','È passata al perielio, il punto più vicino al Sole, il 21 aprile 2024; il prossimo passaggio sarà nel 2095.'],

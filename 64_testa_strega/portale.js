@@ -8,7 +8,7 @@ anniFa:900,arrivo:'Pisa: la luce della Testa di Strega parte',etichettaArrivo:'L
 dove:{tipo:'mappa',box:[9.6,43.2,11.6,44.2],punto:[10.4,43.72],etichetta:'qui: Pisa',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora il mare era più vicino a Pisa.',nomi:[['Tirreno',9.9,43.45,'#bfe3ff'],['Arno',10.75,43.7,'#bfe3ff'],['Lucca',10.5,43.84,'#3b2a1a']]},
 capScena:'Pisa',epoca:'circa 1125 · Pisa',
 didascalie:['Dopo una lunga lotta tra il papa e l’imperatore, le città italiane cominciano a governarsi da sole, con i loro consoli: nascono i Comuni.','Pisa è una delle grandi repubbliche marinare: le sue navi arrivano in Sardegna, in Spagna, in Oriente. Con le ricchezze del mare costruisce un duomo tutto di marmo.','Manca ancora qualcosa: il campanile. Lo cominceranno nel 1173… e comincerà subito a pendere.'],
-frase:['Dove avrebbe dovuto esserci la torre c’era soltanto erba. Ed una capra.','«Ha vinto sul mare ed ha speso tutto per questa.»'],pagina:'599',capitolo:'Portale 64',
+frase:['Dove avrebbe dovuto esserci la torre c’era soltanto erba. Ed una capra.','«Ha vinto sul mare ed ha speso tutto per questa.»'],pagina:'604',capitolo:'Portale 64',
 personaggi:{x:.15,u:.45,forma:.78,rimTop:'rgba(255,225,185,.95)',rimLow:'rgba(255,225,185,.9)'},
 suono:{vento:.05,rombo:0,rumoreScena:['bandpass',2600,2200,2,.018,3,3]},
 scienza:['La Testa di Strega (IC 2118, con NGC 1909) è una nebulosa a riflessione nella costellazione di Eridano: la sua polvere riflette la luce azzurra di Rigel, una stella di Orione.','Il Duomo di Pisa fu cominciato nel 1064 e consacrato nel 1118, con le ricchezze della vittoria navale di Palermo.','Il campanile, la famosa torre pendente, fu cominciato nel 1173 e cominciò a inclinarsi già durante i lavori, perché il terreno è morbido.'],
