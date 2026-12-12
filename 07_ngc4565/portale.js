@@ -1,6 +1,7 @@
 /* Portale 07 · NGC 4565 → Eocene (≈ 40 milioni di anni fa): il Basilosaurus nel mare che copriva l'Egitto */
 window.PORTALE={
 n:'07',nome:'NGC 4565',costellazione:'Costellazione della Chioma di Berenice',distanza:'≈ 40 milioni di anni luce',scatto:'2024',scattoAnno:2024,
+clip:{file:'../asset/07/scena.mp4',audio:'../asset/07/ambiente.m4a',x:.48},
 asset:'../asset/07/',fuoco:[.49,.485],zoom:2.4,
 sottotitolo:'Dalla Galassia Ago al mare che copriva il deserto egiziano: una balena che ha ancora i piedi.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di NGC 4565, la Galassia Ago: la vediamo di taglio.'],

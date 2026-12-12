@@ -11,7 +11,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const CHAPS=[[0,'La foto'],[8.3,'Stelle spente'],...(SALTO?[]:[[15,'Indietro'],[27.2,P.dove&&P.dove.capitolo||'Dove']]),[31,P.capScena||'La scena'],...(IN?[[51,IN.capitolo||'L’incontro']]:[]),[51.4+E,'La frase']];
 app.innerHTML=`<div class="top"><h1>Portale ${esc(P.n)} · ${esc(P.nome)}</h1><nav><a href="../index.html">Tutti i portali</a>${P.prec?`<a href="../${esc(P.prec)}/index.html">← ${esc(P.prec.slice(0,2))}</a>`:''}${P.succ?`<a href="../${esc(P.succ)}/index.html">${esc(P.succ.slice(0,2))} →</a>`:''}</nav></div>
 <p class="sub">${esc(P.sottotitolo||'')}</p>
-<div class="frame" id="frame"><canvas id="cv" aria-label="Video del portale ${esc(P.n)}"></canvas><button class="start" id="start" type="button"><span><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>Guarda il video · ${Math.round(DT)} s</span></button></div>
+<div class="frame" id="frame"><canvas id="cv" aria-label="Video del portale ${esc(P.n)}"></canvas><button class="start" id="start" type="button"><span><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>Guarda il video · ${Math.round(DT)} s</span></button><button class="fs" id="fs" type="button" aria-label="Schermo intero" title="Schermo intero (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="apri" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="chiudi" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg></button></div>
 <div class="bar"><button class="b" id="play" type="button" aria-label="Riproduci">▶</button><button class="b" id="again" type="button">Dall'inizio</button><div class="track"><input id="seek" type="range" min="0" max="${DT}" step="0.01" value="0" aria-label="Posizione nel video"></div><span class="time" id="time">0:00 / ${Math.floor(DT/60)}:${String(Math.floor(DT%60)).padStart(2,"0")}</span><button class="b" id="snd" type="button" aria-pressed="true">Audio sì</button><button class="b" id="recb" type="button">Registra video</button></div>
 <div class="chap" id="chap"></div>
 <p class="rec" id="rec">«Registra video» riproduce il filmato in tempo reale e ne salva un file (MP4 o WebM, secondo il browser). Tieni la pagina in primo piano durante la registrazione.</p>
@@ -209,14 +209,28 @@ const seek=document.getElementById('seek'),tm=document.getElementById('time'),pl
 let T=0,playing=false,p0=0,t0=0,rec=null;const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 chap.innerHTML=CHAPS.map(c=>`<button type="button" data-t="${disp(c[0])}"><b>${mmss(disp(c[0]))}</b>${esc(c[1])}</button>`).join('');
 function ui(){seek.value=T;seek.style.setProperty('--p',(T/DT*100)+'%');tm.textContent=mmss(T)+' / '+mmss(DT);play.textContent=playing?'❚❚':'▶';play.setAttribute('aria-label',playing?'Pausa':'Riproduci');let j=0;CHAPS.forEach((c,i)=>{if(T>=disp(c[0])+(c[0]>SA&&SALTO?-.1:0))j=i});[...chap.children].forEach((b,i)=>b.classList.toggle('on',i===j))}
-function go(){initAudio();AC.resume&&AC.resume();if(vid&&!vid.primed){vid.primed=1;vid.play().then(()=>{vid.primed=2;if(inte(T)<CT)vid.pause()}).catch(()=>{vid.primed=2})}if(M&&!MB&&MBp&&!go.w){go.w=1;start.hidden=true;MBp.finally(()=>go());return}playing=true;start.hidden=true;p0=performance.now();t0=T>=DT?0:T;T=t0;startAudio(inte(t0));requestAnimationFrame(loop)}
-function pause(){playing=false;stopAudio();if(vid)vid.pause();ui()}
+function go(){initAudio();AC.resume&&AC.resume();if(vid&&!vid.primed){vid.primed=1;vid.play().then(()=>{vid.primed=2;if(inte(T)<CT)vid.pause()}).catch(()=>{vid.primed=2})}if(M&&!MB&&MBp&&!go.w){go.w=1;start.hidden=true;MBp.finally(()=>go());return}playing=true;start.hidden=true;sveglia();p0=performance.now();t0=T>=DT?0:T;T=t0;startAudio(inte(t0));requestAnimationFrame(loop)}
+function pause(){playing=false;sveglia();stopAudio();if(vid)vid.pause();ui()}
 function loop(now){if(!playing)return;T=t0+(now-p0)/1000;if(T>=DT){T=DT;render(T);pause();if(rec&&rec.state==='recording')setTimeout(()=>rec.stop(),300);return}render(T);ui();requestAnimationFrame(loop)}
 function jump(t){T=cl(t,0,DT);render(T);ui();if(playing){p0=performance.now();t0=T;startAudio(inte(T))}}
 start.onclick=go;play.onclick=()=>playing?pause():go();document.getElementById('again').onclick=()=>{T=0;playing?jump(0):go()};
 seek.oninput=()=>jump(+seek.value);chap.onclick=e=>{const b=e.target.closest('button');if(b){jump(+b.dataset.t);if(!playing)go()}};
 const snd=document.getElementById('snd');snd.onclick=()=>{soundOn=!soundOn;snd.setAttribute('aria-pressed',soundOn);snd.textContent=soundOn?'Audio sì':'Audio no';if(playing)startAudio(inte(T));else stopAudio()};
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'&&e.key!==' ')return;if(e.key===' '){e.preventDefault();playing?pause():go()}if(e.key==='ArrowRight')jump(T+5);if(e.key==='ArrowLeft')jump(T-5)});
+/* ---------- schermo intero: quello vero del browser; su iPhone, dove non c'è, il riquadro riempie la finestra ---------- */
+const frame=document.getElementById('frame'),fsb=document.getElementById('fs');let quieto=0;
+const fsVero=()=>document.fullscreenElement||document.webkitFullscreenElement,fsOn=()=>!!fsVero()||frame.classList.contains('pieno');
+function fsUi(){if(fsVero()&&frame.classList.contains('pieno')){frame.classList.remove('pieno');document.documentElement.classList.remove('bloccata')}const on=fsOn(),l=on?'Esci dallo schermo intero':'Schermo intero';frame.classList.toggle('aperto',on);fsb.setAttribute('aria-label',l);fsb.title=l+' (F)';sveglia()}
+function fsFinto(on){frame.classList.toggle('pieno',on);document.documentElement.classList.toggle('bloccata',on);fsUi()}
+function fsToggle(){if(fsVero()){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}if(frame.classList.contains('pieno'))return fsFinto(false);
+  const f=frame.requestFullscreen||frame.webkitRequestFullscreen;if(!f)return fsFinto(true);
+  setTimeout(()=>{if(!fsOn())fsFinto(true)},900);
+  try{const q=f.call(frame);if(q&&q.then)q.then(()=>{if(W>H&&screen.orientation&&screen.orientation.lock)screen.orientation.lock('landscape').catch(()=>{})}).catch(()=>fsFinto(true))}catch(e){fsFinto(true)}}
+function sveglia(){frame.classList.remove('quieto');clearTimeout(quieto);quieto=setTimeout(()=>{if(playing)frame.classList.add('quieto')},2500)}
+fsb.onclick=e=>{e.stopPropagation();fsToggle()};['pointermove','pointerdown'].forEach(n=>frame.addEventListener(n,sveglia));
+cv.onclick=()=>playing?pause():go();
+['fullscreenchange','webkitfullscreenchange'].forEach(n=>document.addEventListener(n,fsUi));
+document.addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==='f'||e.key==='F')fsToggle();if(e.key==='Escape'&&frame.classList.contains('pieno'))fsFinto(false)});
 const recb=document.getElementById('recb'),recp=document.getElementById('rec');
 recb.onclick=()=>{if(!window.MediaRecorder||!cv.captureStream){recp.textContent='Questo browser non può registrare il video.';return}initAudio();if(M&&MBp&&!MB&&!recb.w){recb.w=1;recp.textContent='Carico la musica…';MBp.finally(()=>recb.onclick());return}recb.w=0;const types=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm'],mt=types.find(x=>MediaRecorder.isTypeSupported(x))||'';
   const st=new MediaStream([...cv.captureStream(30).getVideoTracks(),...recDest.stream.getAudioTracks()]);rec=new MediaRecorder(st,{mimeType:mt,videoBitsPerSecond:12e6});const parts=[];rec.ondataavailable=e=>e.data.size&&parts.push(e.data);
