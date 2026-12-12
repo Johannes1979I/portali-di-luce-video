@@ -13,7 +13,7 @@ incontro:{durata:28,momento:10,capitolo:'Il pianeta triplo',epoca:'Padova · est
   didascalie:[[2.2,8.6,'Nel cannocchiale di Galileo l’anello appare come due «orecchie». Con un telescopio più grande diventa quello che è: un anello sottile, fatto di ghiaccio e polvere.']],
   battute:[[11.4,15,'personaggio','Tre corpi. Uno grande in mezzo e due piccoli che quasi lo toccano…'],[15.3,18.8,'ragazzo','Non sono tre. È un anello.'],[19.1,22.4,'lux','Lo capirà un olandese, tra cinquant’anni.']],
   citazione:{t0:22.8,t1:27.6,testo:'La stella di Saturno non è una sola, ma un composto di 3, le quali quasi si toccano.',fonte:'Galileo Galilei, lettera a Belisario Vinta, 30 luglio 1610'}},
-frase:['Un codice segreto. Un trucco da giocatore.','«Lui intanto ha visto. Ed ha scritto, perché qualcuno capisse dopo.»'],pagina:'655',capitolo:'Portale 72',
+frase:['Un codice segreto. Un trucco da giocatore.','«Lui intanto ha visto. Ed ha scritto, perché qualcuno capisse dopo.»'],pagina:'656',capitolo:'Portale 72',
 personaggi:{x:.15,u:.45,forma:.82,rimTop:'rgba(255,215,160,.9)',rimLow:'rgba(255,200,140,.85)'},
 suono:{vento:.02,rombo:0,rumoreScena:['bandpass',2600,2400,5,.012,3,3]},
 scienza:['Saturno è a circa 1,3 miliardi di km: la sua luce arriva in poco più di un’ora. I suoi anelli sono larghi 270.000 km ma spessi spesso meno di un chilometro.','L’anagramma di Galileo era SMAISMRMILMEPOETALEUMIBUNENUGTTAUIRAS: «Altissimum planetam tergeminum observavi», ho osservato il pianeta più alto triplo.','Nel 1612 le «orecchie» sparirono: la Terra vedeva gli anelli di taglio. Christiaan Huygens spiegò l’anello nel 1659; Giovanni Domenico Cassini, ligure, trovò la divisione nel 1675.'],
