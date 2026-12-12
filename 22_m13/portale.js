@@ -1,6 +1,7 @@
 /* Portale 22 · M13 → Ultimo massimo glaciale (≈ 20.200 a.C.): l'Adriatico del nord è una pianura asciutta. Lo specchio di Arecibo (1974) */
 window.PORTALE={
 n:'22',nome:'M13',costellazione:'Costellazione di Ercole',distanza:'≈ 22.200 anni luce',scatto:'2 ottobre 2025',scattoAnno:2025,
+clip:{file:'../asset/22/scena.mp4',audio:'../asset/22/ambiente.m4a',x:.42},
 asset:'../asset/22/',fuoco:[.5,.504],zoom:2.4,spegni:false,
 sottotitolo:'Dal grande ammasso di Ercole alla pianura dove oggi c’è l’Adriatico: è il momento più freddo dell’ultima glaciazione.',
 stelle:['M13 è il grande ammasso di Ercole: centinaia di migliaia di stelle strette insieme.','Teniamole accese: la loro luce è partita più di 22.000 anni fa.'],

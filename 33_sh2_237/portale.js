@@ -1,6 +1,7 @@
 /* Portale 33 · Sh2-237 → Neolitico (≈ 5.000 a.C.): il cerchio di Goseck e l'alba del solstizio d'inverno */
 window.PORTALE={
 n:'33',nome:'Sh2-237',costellazione:'Costellazione dell’Auriga',distanza:'≈ 7.000 anni luce (stima incerta)',scatto:'2024',scattoAnno:2024,
+clip:{file:'../asset/33/scena.mp4',audio:'../asset/33/ambiente.m4a',x:.5},
 asset:'../asset/33/',fuoco:[.5,.5],zoom:2.2,
 sottotitolo:'Da Sh2-237 a un cerchio di pali in Germania, dove il Sole del giorno più corto sorge dentro una porta.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta Sh2-237: una piccola nube di gas acceso da stelle giovani.'],

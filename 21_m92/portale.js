@@ -1,6 +1,7 @@
 /* Portale 21 · M92 → Gravettiano (≈ 24.700 a.C.): la Grotta Paglicci sul Gargano, i cavalli dipinti e le mani */
 window.PORTALE={
 n:'21',nome:'M92',costellazione:'Costellazione di Ercole',distanza:'≈ 26.700 anni luce',scatto:'5 giugno 2024',scattoAnno:2024,
+clip:{file:'../asset/21/scena.mp4',audio:'../asset/21/ambiente.m4a',x:.6},
 asset:'../asset/21/',fuoco:[.49,.46],zoom:2.6,spegni:false,
 sottotitolo:'Da un ammasso di stelle antichissime a una grotta del Gargano, dove qualcuno dipinge cavalli alla luce del fuoco.',
 stelle:['M92 è un ammasso globulare: centinaia di migliaia di stelle, tra le più vecchie della nostra galassia.','Teniamole accese: qui la protagonista è proprio la loro luce, partita quasi 27.000 anni fa.'],

@@ -1,6 +1,7 @@
 /* Portale 23 · NGC 1893 e IC 410 (Girini) → fine dell'era glaciale (≈ 10.000 a.C.): Göbekli Tepe, e le incisioni dell'Addaura */
 window.PORTALE={
 n:'23',nome:'NGC 1893 e IC 410',costellazione:'Costellazione dell’Auriga',distanza:'≈ 12.000 anni luce',scatto:'7 dicembre 2026',scattoAnno:2026,
+clip:{file:'../asset/23/scena.mp4',audio:'../asset/23/ambiente.m4a',x:.6},
 asset:'../asset/23/',fuoco:[.41,.606],zoom:2.2,
 sottotitolo:'Dalla nebulosa dei Girini a una collina della Turchia, dove qualcuno alza pilastri di pietra in cerchio.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la nebulosa dei Girini: gas che brilla attorno a stelle giovanissime.'],

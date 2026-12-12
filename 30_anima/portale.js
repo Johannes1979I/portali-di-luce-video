@@ -1,6 +1,7 @@
 /* Portale 30 · IC 1848 Nebulosa Anima → Neolitico (≈ 5.475 a.C.): la ceramica lineare e le case lunghe in Europa centrale */
 window.PORTALE={
 n:'30',nome:'IC 1848 Nebulosa Anima',costellazione:'Costellazione di Cassiopea',distanza:'≈ 7.500 anni luce',scatto:'26 febbraio 2026',scattoAnno:2026,
+clip:{file:'../asset/30/scena.mp4',audio:'../asset/30/ambiente.m4a',x:.5},
 asset:'../asset/30/',fuoco:[.5,.46],zoom:2,
 sottotitolo:'Dalla nebulosa Anima a una radura nel cuore dell’Europa, dove sorgono le prime case lunghe.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la nebulosa Anima: una grande nube di gas dove nascono stelle.'],

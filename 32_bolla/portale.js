@@ -1,6 +1,7 @@
 /* Portale 32 · NGC 7635 Nebulosa Bolla → Eneolitico (≈ 5.075 a.C.): la prima fusione del rame a Belovode (Serbia) */
 window.PORTALE={
 n:'32',nome:'NGC 7635 Nebulosa Bolla',costellazione:'Costellazione di Cassiopea',distanza:'≈ 7.100 anni luce',scatto:'1 ottobre 2025',scattoAnno:2025,
+clip:{file:'../asset/32/scena.mp4',audio:'../asset/32/ambiente.m4a',x:[.5,.64]},
 asset:'../asset/32/',fuoco:[.5,.5],zoom:2.2,
 sottotitolo:'Dalla Nebulosa Bolla a un villaggio della Serbia, dove da una pietra verde esce per la prima volta il metallo.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Nebulosa Bolla: una stella enorme soffia un vento così forte da gonfiare il gas come una bolla.'],

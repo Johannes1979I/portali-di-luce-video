@@ -92,6 +92,20 @@ function clipSync(t){if(!vid)return;if(t<CT-.2||t>53.2){clipOn=null;if(!vid.paus
 function drawClip(t){const vw=vid.videoWidth,vh=vid.videoHeight,ar=W/H,q=cl((t-CT)/21),z=1+.05*ease(q),fx=Array.isArray(CL.x)?lerp(CL.x[0],CL.x[1],ease(q)):(CL.x==null?.5:CL.x);let sw=vw,sh=vw/ar;if(sh>vh){sh=vh;sw=vh*ar}sw/=z;sh/=z;
   g.drawImage(vid,cl(fx*vw-sw/2,0,vw-sw),cl((CL.y==null?.5:CL.y)*vh-sh/2,0,vh-sh),sw,sh,0,0,W,H)}
 
+/* ---------- clip successive ----------
+   P.clip.poi=[{file,audio,x,da}]        altre clip dentro la scena; «da» = secondi dall'inizio della scena (0–21)
+   P.incontro.clip={…} o [{…,da}]        clip dell'incontro; «da» = secondi dall'inizio dell'incontro (la prima parte da 0)
+   Ognuna entra in dissolvenza e, quando finisce, resta sull'ultimo fotogramma finché non arriva la successiva. */
+const lista=v=>v?[].concat(v):[],CX=[];
+lista(CL&&CL.poi).forEach((c,i,a)=>CX.push({...c,atto:0,da:31+c.da,a:a[i+1]?32.6+a[i+1].da:(IN?52.6:53.2)}));
+lista(CL&&IN&&IN.clip).forEach((c,i,a)=>CX.push({...c,atto:1,da:i?51+(c.da||0):50.4,a:a[i+1]?52.8+a[i+1].da:53.4+E}));
+const XIN=CX.filter(c=>c.atto);let xIn=null;
+CX.forEach(c=>{const v=c.v=document.createElement('video');v.muted=v.defaultMuted=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.src=c.file;const r=()=>{if(!playing&&inte(T)>c.da-.5)render(T)};v.addEventListener('seeked',r);v.addEventListener('loadeddata',r)});
+function syncX(t){for(const c of CX){const v=c.v;if(t<c.da-.2||t>c.a+.2){if(!v.paused&&v.primed!==1)v.pause();if(t<c.da-.2&&v.readyState>1&&v.currentTime>.05&&v.primed!==1)v.currentTime=0;continue}
+  const D=v.duration||21,vt=cl(t-c.da,0,Math.max(0,D-.06));if(playing){if(v.paused&&!v.ended&&vt<D-.1)v.play().catch(()=>{});if(Math.abs(v.currentTime-vt)>.3)v.currentTime=vt}else{v.pause();if(Math.abs(v.currentTime-vt)>.05&&!v.seeking)v.currentTime=vt}}}
+function drawX(t,atto){for(const c of CX){if(c.atto!==atto||t<c.da||t>c.a||c.v.readyState<2)continue;const v=c.v,vw=v.videoWidth,vh=v.videoHeight,ar=W/H,q=cl((t-c.da)/(c.a-c.da)),z=1+.07*ease(q),fx=Array.isArray(c.x)?lerp(c.x[0],c.x[1],ease(q)):(c.x==null?.5:c.x);let sw=vw,sh=vw/ar;if(sh>vh){sh=vh;sw=vh*ar}sw/=z;sh/=z;
+  g.save();g.globalAlpha=sm(c.da,c.da+1.6,t);g.drawImage(v,cl(fx*vw-sw/2,0,vw-sw),cl((c.y==null?.5:c.y)*vh-sh/2,0,vh-sh),sw,sh,0,0,W,H);g.restore()}}
+
 /* ---------- 5: scena ---------- */
 const C=Object.assign({x:.4,u:.5,y:1.03,lux:.33,forma:0},P.personaggi||{});
 function scene(t){clipSync(t);const a=sm(30.7,31.6,t);if(a<=0)return;if(clipOn===null)clipOn=!!(vid&&vid.readyState>1);if(!playing&&vid&&vid.readyState>1)clipOn=true;if(clipOn)return sceneClip(t,a);const st=t-31,cam=f=>lerp(.02,-.02,cl(st/26))*W*f;g.save();g.globalAlpha=a;
@@ -100,7 +114,7 @@ function scene(t){clipSync(t);const a=sm(30.7,31.6,t);if(a<=0)return;if(clipOn==
   if(S.primoPiano)S.primoPiano(k,t,st,cam);g.restore();
   const capA=win(t,32.6,51.4,.8,.8);if(capA>0){k.scrim(0,0,W*.6,H*.34,.65*capA);k.text(P.epoca,W*.05,H*.09,`600 ${H*.026}px ${SANS}`,'#8fd3ff',capA)}
   const fs=Math.min(H*.036,W*.04),cw=W<H?W*.88:W*.5;(P.didascalie||[]).forEach((c,i)=>{const t0=33+i*6.2,al=win(t,t0,t0+5.8,.7,.7);if(al<=0)return;g.font=`400 ${fs}px ${SANS}`;k.wrap(c,cw).forEach((l,j)=>k.text(l,W*.05,H*.15+j*fs*1.45,`400 ${fs}px ${SANS}`,'#f4f1ea',al))})}
-function sceneClip(t,a){g.save();g.globalAlpha=a;drawClip(t);g.restore();
+function sceneClip(t,a){g.save();g.globalAlpha=a;drawClip(t);g.restore();drawX(t,0);
   const al0=win(t,32.6,51.2,.8,.8),fs=Math.min(H*.036,W*.04);if(al0>0){g.save();g.globalAlpha=al0*.8;const gr=g.createLinearGradient(0,H*.66,0,H);gr.addColorStop(0,'rgba(3,3,10,0)');gr.addColorStop(.55,'rgba(3,3,10,.6)');gr.addColorStop(1,'rgba(3,3,10,.88)');g.fillStyle=gr;g.fillRect(0,H*.66,W,H*.34);g.restore()}
   (P.didascalie||[]).forEach((c,i)=>{const t0=33+i*6.1,al=win(t,t0,t0+5.8,.7,.7);if(al<=0)return;g.font=`400 ${fs}px ${SANS}`;const ls=k.wrap(c,W*.86),y0=H*.935-(ls.length-1)*fs*1.4;k.text(P.epoca,W/2,y0-fs*1.65,`600 ${H*.025}px ${SANS}`,'#8fd3ff',al,'center');ls.forEach((l,j)=>k.text(l,W/2,y0+j*fs*1.4,`400 ${fs}px ${SANS}`,'#f4f1ea',al,'center'))})}
 function ending(t){const d=sm(51.3,53,t)*.62+sm(56.2,57.6,t)*.38;if(d>0){g.fillStyle=`rgba(3,3,10,${d})`;g.fillRect(0,0,W,H)}
@@ -111,14 +125,20 @@ function ending(t){const d=sm(51.3,53,t)*.62+sm(56.2,57.6,t)*.38;if(d>0){g.fillS
 function flash(t){const f=sm(30.3,31,t)*(1-sm(31,32.2,t));if(f>0){g.save();g.globalCompositeOperation='lighter';const gr=g.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.max(W,H)*.7);gr.addColorStop(0,`rgba(255,240,205,${f})`);gr.addColorStop(1,`rgba(255,200,120,${f*.6})`);g.fillStyle=gr;g.fillRect(0,0,W,H);g.restore()}}
 /* ---------- 5 bis: l'incontro (solo nei portali con P.incontro, vedi STILE.md) ---------- */
 const VOCI={personaggio:'#ffe7b8',ragazzo:'#cfe6ff',lux:'#ffd27a'};
-function incontro(t){const a=sm(50.6,52.4,t);if(a<=0||!S.incontro)return;const it=t-51,cam=f=>lerp(.015,-.015,cl(it/E))*W*f;g.save();g.globalAlpha=a;S.incontro(k,t,it,cam);g.restore();
+function incontro(t){if(t<50.3)xIn=null;else if(xIn===null||(!playing&&!xIn))xIn=XIN.length>0&&XIN.every(c=>c.v.readyState>1);if(xIn)return incontroClip(t);const a=sm(50.6,52.4,t);if(a<=0||!S.incontro)return;const it=t-51,cam=f=>lerp(.015,-.015,cl(it/E))*W*f;g.save();g.globalAlpha=a;S.incontro(k,t,it,cam);g.restore();
   const fs=Math.min(H*.036,W*.04),cw=W<H?W*.88:W*.5;let top=0;(IN.didascalie||[]).forEach(([t0,t1,c])=>{const al=win(it,t0,t1,.7,.7);if(al<=0)return;top=Math.max(top,al);g.font=`400 ${fs}px ${SANS}`;k.wrap(c,cw).forEach((l,j)=>k.text(l,W*.05,H*.15+j*fs*1.45,`400 ${fs}px ${SANS}`,'#f4f1ea',al))});
   if(top>0){k.text(IN.epoca||P.epoca,W*.05,H*.09,`600 ${H*.026}px ${SANS}`,'#8fd3ff',top)}
-  const bs=Math.min(H*.044,W*.034);(IN.battute||[]).forEach(([t0,t1,chi,c])=>{const al=win(it,t0,t1,.5,.6);if(al<=0)return;g.save();g.globalAlpha=al*.7;const gr=g.createLinearGradient(0,H*.72,0,H);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,.8)');g.fillStyle=gr;g.fillRect(0,H*.72,W,H*.28);g.restore();
+  parole(it)}
+function parole(it){const bs=Math.min(H*.044,W*.034);(IN.battute||[]).forEach(([t0,t1,chi,c])=>{const al=win(it,t0,t1,.5,.6);if(al<=0)return;g.save();g.globalAlpha=al*.7;const gr=g.createLinearGradient(0,H*.72,0,H);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,.8)');g.fillStyle=gr;g.fillRect(0,H*.72,W,H*.28);g.restore();
     g.font=`italic 400 ${bs}px ${SERIF}`;const ls=k.wrap('«'+c+'»',W*.8);ls.forEach((l,j)=>k.text(l,W/2,H*.9-(ls.length-1-j)*bs*1.25,`italic 400 ${bs}px ${SERIF}`,VOCI[chi]||'#f4f1ea',al,'center'))});
   const Q=IN.citazione;if(Q){const al=win(it,Q.t0,Q.t1,1.2,1.2);if(al>0){g.fillStyle=`rgba(3,3,10,${.72*al})`;g.fillRect(0,0,W,H);const qs=Math.min(H*.05,W*.04);g.font=`italic 400 ${qs}px ${SERIF}`;const ls=k.wrap('«'+Q.testo+'»',W*.78);const y0=H*.46-(ls.length-1)*qs*.62;
     ls.forEach((l,j)=>k.text(l,W/2,y0+j*qs*1.25,`italic 400 ${qs}px ${SERIF}`,'#f4f1ea',al,'center'));k.text(Q.fonte,W/2,y0+ls.length*qs*1.25+H*.04,`600 ${H*.028}px ${SANS}`,'#ffd27a',al,'center')}}}
-function render(T){const t=inte(T);g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle='#000';g.fillRect(0,0,W,H);photo(t);counter(t);dove(t);if(!IN||t<52.6)scene(t);if(IN)incontro(t);flash(t);ending(t-E)}
+/* l'incontro con le clip: le didascalie stanno in basso, al centro, come nella scena */
+function incontroClip(t){const it=t-51;drawX(t,1);const fs=Math.min(H*.036,W*.04);
+  (IN.didascalie||[]).forEach(([t0,t1,c])=>{const al=win(it,t0,t1,.7,.7);if(al<=0)return;g.save();g.globalAlpha=al*.8;const gr=g.createLinearGradient(0,H*.66,0,H);gr.addColorStop(0,'rgba(3,3,10,0)');gr.addColorStop(.55,'rgba(3,3,10,.6)');gr.addColorStop(1,'rgba(3,3,10,.88)');g.fillStyle=gr;g.fillRect(0,H*.66,W,H*.34);g.restore();
+    g.font=`400 ${fs}px ${SANS}`;const ls=k.wrap(c,W*.86),y0=H*.935-(ls.length-1)*fs*1.4;k.text(IN.epoca||P.epoca,W/2,y0-fs*1.65,`600 ${H*.025}px ${SANS}`,'#8fd3ff',al,'center');ls.forEach((l,j)=>k.text(l,W/2,y0+j*fs*1.4,`400 ${fs}px ${SANS}`,'#f4f1ea',al,'center'))});
+  parole(it)}
+function render(T){const t=inte(T);g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle='#000';g.fillRect(0,0,W,H);photo(t);counter(t);dove(t);syncX(t);if(!IN||t<52.6)scene(t);if(IN)incontro(t);flash(t);ending(t-E)}
 
 /* ---------- audio generato (nessun file esterno) ---------- */
 let AC=null,master=null,fx=null,mus=null,recDest=null,live=[],soundOn=true,NB=null;
@@ -129,10 +149,12 @@ const MCLIP={file:'../asset/musica/luminous_deep_space.m4a',volume:.55,effetti:.
 const M=typeof P.musica==='string'?{file:P.musica}:(P.musica||(CL&&P.musica!==false?MCLIP:null));const MV=Object.assign({volume:.85,effetti:.35,inizio:0},M||{});let MB=null,MBp=null;
 function loadMusic(){if(!M||MBp)return MBp;MBp=fetch(M.file).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>AC.decodeAudioData(b)).then(b=>{MB=b;fx.gain.value=MV.effetti;return b}).catch(()=>{MB=null;fx.gain.value=1});return MBp}
 function initAudio(){if(AC)return;AC=new (window.AudioContext||window.webkitAudioContext)();master=AC.createGain();master.gain.value=.8;const comp=AC.createDynamicsCompressor();master.connect(comp);comp.connect(AC.destination);recDest=AC.createMediaStreamDestination();comp.connect(recDest);
-  fx=AC.createGain();fx.gain.value=M?MV.effetti:1;fx.connect(master);mus=AC.createGain();mus.connect(master);loadMusic();loadAmb()}
+  fx=AC.createGain();fx.gain.value=M?MV.effetti:1;fx.connect(master);mus=AC.createGain();mus.connect(master);loadMusic();loadAmb();loadAmbX()}
 /* il suono d'ambiente della clip (vento, acqua, passi…), 21 s da CT */
 let AB=null;function loadAmb(){if(!CL||!CL.audio)return;fetch(CL.audio).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>AC.decodeAudioData(b)).then(b=>{AB=b;if(playing&&soundOn)startAmb(inte(T))}).catch(()=>{AB=null})}
-function startAmb(off){if(!AB)return;const a=CT,b=CT+AB.duration;if(off>=b-.1)return;const s=Math.max(AC.currentTime+.05,AC.currentTime+.05+disp(a)-disp(off)),src=AC.createBufferSource(),gn=AC.createGain(),pos=Math.max(0,off-a),v=CL.volume==null?(MB?.9:.6):CL.volume;src.buffer=AB;src.connect(gn);gn.connect(master);gn.gain.setValueAtTime(0,s);gn.gain.linearRampToValueAtTime(v,s+(pos>0?.3:1.2));const e=s+AB.duration-pos;gn.gain.setValueAtTime(v,Math.max(s+1.2,e-2));gn.gain.linearRampToValueAtTime(0,Math.max(s+1.3,e));src.start(s,pos);live.push(src)}
+function startAmb(off){if(!AB)return;const p1=lista(CL.poi)[0],a=CT,b=Math.min(CT+AB.duration,p1?33+p1.da:1e9);if(off>=b-.1)return;const s=Math.max(AC.currentTime+.05,AC.currentTime+.05+disp(a)-disp(off)),src=AC.createBufferSource(),gn=AC.createGain(),pos=Math.max(0,off-a),v=CL.volume==null?(MB?.9:.6):CL.volume;src.buffer=AB;src.connect(gn);gn.connect(master);gn.gain.setValueAtTime(0,s);gn.gain.linearRampToValueAtTime(v,s+(pos>0?.3:1.2));const e=s+b-a-pos;gn.gain.setValueAtTime(v,Math.max(s+1.2,e-2));gn.gain.linearRampToValueAtTime(0,Math.max(s+1.3,e));src.start(s,pos);src.stop(Math.max(s+1.4,e+.1));live.push(src)}
+function loadAmbX(){CX.forEach(c=>{if(c.audio)fetch(c.audio).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>AC.decodeAudioData(b)).then(b=>{c.b=b;if(playing&&soundOn)startAmbX(inte(T),c)}).catch(()=>{})})}
+function startAmbX(off,solo){for(const c of CX){if(!c.b||(solo&&solo!==c))continue;const fine=Math.min(c.a,c.da+c.b.duration);if(off>=fine-.2)continue;const n0=AC.currentTime+.05,s=Math.max(n0,n0+disp(c.da)-disp(off)),pos=Math.max(0,off-c.da),e=s+fine-c.da-pos,v=c.volume==null?(MB?.9:.6):c.volume,src=AC.createBufferSource(),gn=AC.createGain();src.buffer=c.b;src.connect(gn);gn.connect(master);gn.gain.setValueAtTime(0,s);gn.gain.linearRampToValueAtTime(v,Math.min(e-.1,s+(pos>0?.3:1.4)));gn.gain.setValueAtTime(v,Math.max(s+1.4,e-2));gn.gain.linearRampToValueAtTime(0,Math.max(s+1.5,e));src.start(s,pos);src.stop(Math.max(s+1.6,e+.1));live.push(src)}}
 function startMusic(off){if(!MB)return;const s=AC.currentTime+.05,src=AC.createBufferSource(),gn=AC.createGain();src.buffer=MB;src.connect(gn);gn.connect(mus);const pos=MV.inizio+disp(off);if(pos>=MB.duration)return;
   const fin=s+(DUR-off-(off<SA?SALTO:0));gn.gain.setValueAtTime(0,s);gn.gain.linearRampToValueAtTime(MV.volume,s+(off<.5?1.5:.4));gn.gain.setValueAtTime(MV.volume,Math.max(s+.5,fin-2.5));gn.gain.linearRampToValueAtTime(0,fin);src.start(s,pos);src.stop(fin+.1);live.push(src)}
 /* ---------- la colonna sonora segue l'arco del libro ----------
@@ -174,7 +196,7 @@ const ARCO=n=>n<=13?'meraviglia':n==14?'inquietudine':n==15?'meraviglia':n<=19?'
 function umore(k){const n=+P.n||1;k=k||(P.suono&&P.suono.umore)||ARCO(n);const u=Object.assign({nome:k,ott:1},UMORI[k]||UMORI.meraviglia);
   if(k==='crescendo')u.arp=.46-(n-35)*.022;if(k==='climax'){u.arp=.42-(n-70)*.014;u.pv=.058+(n-70)*.0015}return u}
 function noise(){if(NB)return NB;NB=AC.createBuffer(1,AC.sampleRate*2,AC.sampleRate);const d=NB.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return NB}
-function startAudio(off){stopAudio();if(!soundOn||!AC)return;const SOLO=!!(CL&&MB);startMusic(off);startAmb(off);const T0=AC.currentTime+.05-disp(off),at=v=>Math.max(AC.currentTime+.05,T0+disp(v));
+function startAudio(off){stopAudio();if(!soundOn||!AC)return;const SOLO=!!(CL&&MB);startMusic(off);startAmb(off);startAmbX(off);const T0=AC.currentTime+.05-disp(off),at=v=>Math.max(AC.currentTime+.05,T0+disp(v));
   const env=(node,a,b,peak,fi=2,fo=2)=>{const gn=AC.createGain();node.connect(gn);gn.connect(fx);const s=at(a),e=at(b);gn.gain.setValueAtTime(0,s);gn.gain.linearRampToValueAtTime(peak,Math.min(e,s+fi));gn.gain.setValueAtTime(peak,Math.max(s+fi,e-fo));gn.gain.linearRampToValueAtTime(0,e);return{s,e}};
   const pad=(a,b,fr,peak)=>{if(SOLO||b<=off)return;const lp=AC.createBiquadFilter();lp.type='lowpass';lp.frequency.value=700;const lfo=AC.createOscillator(),lg=AC.createGain();lfo.frequency.value=.07;lg.gain.value=350;lfo.connect(lg);lg.connect(lp.frequency);const{s,e}=env(lp,a,b,peak,2.5,2.5);fr.forEach((f,i)=>{for(const dt of[-4,4]){const o=AC.createOscillator();o.type=i%2?'triangle':'sine';o.frequency.value=f;o.detune.value=dt;o.connect(lp);o.start(s);o.stop(e+.1);live.push(o)}});lfo.start(s);lfo.stop(e+.1);live.push(lfo)};
   const nz=(a,b,type,f0,f1,q,peak,fi=1.5,fo=1.5)=>{if(b<=off)return;const src=AC.createBufferSource();src.buffer=noise();src.loop=true;const bp=AC.createBiquadFilter();bp.type=type;bp.Q.value=q;src.connect(bp);const{s,e}=env(bp,a,b,peak,fi,fo);bp.frequency.setValueAtTime(f0,s);bp.frequency.exponentialRampToValueAtTime(f1,e);src.start(s);src.stop(e+.1);live.push(src)};
@@ -187,7 +209,7 @@ function startAudio(off){stopAudio();if(!soundOn||!AC)return;const SOLO=!!(CL&&M
   const U=umore(),U2=U.dopo?umore(U.dopo):null,F=U2||U,hz=(u,x)=>u.r*Math.pow(2,x/12),deg=(u,d)=>{const sc=SC[u.sc],L=sc.length,o=Math.floor(d/L);return sc[((d%L)+L)%L]+12*o};
   const tappeto=(a,b,u,fi,fo)=>{if(SOLO||b<=off)return;const lp=AC.createBiquadFilter();lp.type='lowpass';lp.frequency.value=u.lp;const lfo=AC.createOscillator(),lg=AC.createGain();lfo.frequency.value=.07;lg.gain.value=u.lp*.35;lfo.connect(lg);lg.connect(lp.frequency);const{s,e}=env(lp,a,b,u.pv,fi,fo);
     const fr=[-12,0,deg(u,4),deg(u,2)+12,deg(u,1)+12].map(x=>hz(u,x));if(u.dis)fr.push(hz(u,1));fr.forEach((f,i)=>{for(const dt of[-4,4]){const o=AC.createOscillator();o.type=i%2?'triangle':'sine';o.frequency.value=f;o.detune.value=dt;o.connect(lp);o.start(s);o.stop(e+.1);live.push(o)}});lfo.start(s);lfo.stop(e+.1);live.push(lfo)};
-  const nota=(v,f,peak,dec,lpf)=>{if(SOLO||v<off||peak<=0)return;const s=at(v),o=AC.createOscillator(),gn=AC.createGain(),lp=AC.createBiquadFilter();lp.type='lowpass';lp.frequency.value=lpf;o.type='triangle';o.frequency.value=f;o.connect(lp);lp.connect(gn);gn.connect(fx);gn.gain.setValueAtTime(0,s);gn.gain.linearRampToValueAtTime(peak,s+.015);gn.gain.exponentialRampToValueAtTime(.0001,s+dec);o.start(s);o.stop(s+dec+.05);live.push(o)};
+  const nota=(v,f,peak,dec,lpf,vera)=>{if((SOLO&&!vera)||v<off||peak<=0)return;const s=at(v),o=AC.createOscillator(),gn=AC.createGain(),lp=AC.createBiquadFilter();lp.type='lowpass';lp.frequency.value=lpf;o.type='triangle';o.frequency.value=f;o.connect(lp);lp.connect(gn);gn.connect(fx);gn.gain.setValueAtTime(0,s);gn.gain.linearRampToValueAtTime(peak,s+.015);gn.gain.exponentialRampToValueAtTime(.0001,s+dec);o.start(s);o.stop(s+dec+.05);live.push(o)};
   const arpeggio=(a,b,u)=>{if(!u.arp||b<=a)return;let v=a,d=4,i=0,sd=(+P.n||1)*977+u.nome.length;const rn=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};
     while(v<b){if(v>=off){const dd=u.motivo?u.motivo[i%u.motivo.length]:d,f=hz(u,deg(u,dd)+12)*u.ott,pk=u.av*sm(a,a+3,v)*(1-sm(b-3,b,v));nota(v,f,pk,Math.max(.7,u.arp*3),u.lp*2.2);if(i%8==0)nota(v,f*2,pk*.4,Math.max(.7,u.arp*3),u.lp*3)}
       if(!u.motivo){const st=[-2,-1,1,1,2][Math.floor(rn()*5)];d=Math.max(0,Math.min(11,d+st))}i++;v+=u.arp*(1+(u.irr?(rn()-.5)*u.irr:0))}};
@@ -199,7 +221,7 @@ function startAudio(off){stopAudio();if(!soundOn||!AC)return;const SOLO=!!(CL&&M
   if(IN){nz(m-3,m+2,'bandpass',400,3000,1.5,.08,2.5,1.5);const V=F;if(U.silenzio)chime(m+.05,[hz(U,-12)],.05,4);else{chime(m,[0,2,4,7,9].map(x=>hz(V,deg(V,x)+24)),.06,6);chime(m+.6,[hz(V,deg(V,7)+24),hz(V,deg(V,9)+24)],.03,4)}
     (IN.rintocchi||[]).forEach(v=>chime(51+v,[hz(V,deg(V,4)+24),hz(V,deg(V,6)+24)],.03,2.5));
     /* note precise dell'incontro (es. il monocordo di Pitagora): [tempo, Hz, volume, durata] */
-    (IN.note||[]).forEach(([v,f,pk,dc])=>{nota(51+v,f,pk||.07,dc||2.6,4200);nota(51+v,f*2,(pk||.07)*.25,(dc||2.6)*.6,5000)})}
+    (IN.note||[]).forEach(([v,f,pk,dc])=>{nota(51+v,f,pk||.07,dc||2.6,4200,1);nota(51+v,f*2,(pk||.07)*.25,(dc||2.6)*.6,5000,1)})}
   chime(37,[hz(U,deg(U,4)+24),hz(U,deg(U,6)+24)],.03,2.5);chime(44,[hz(U,deg(U,5)+24),hz(U,deg(U,2)+24)],.03,2.5);
   const fv=Math.min(1,4/F.fine.length);chime(51.8+E,[hz(F,F.fine[0]+12),hz(F,F.fine[1]+12)],.04,3);chime(53.4+E,F.fine.slice(1,4).map(x=>hz(F,x+12)),.05,4);chime(57.2+E,F.fine.map(x=>hz(F,x)),.05*fv,5)}
 function stopAudio(){for(const n of live){try{n.stop()}catch(e){}}live=[]}
@@ -209,8 +231,8 @@ const seek=document.getElementById('seek'),tm=document.getElementById('time'),pl
 let T=0,playing=false,p0=0,t0=0,rec=null;const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 chap.innerHTML=CHAPS.map(c=>`<button type="button" data-t="${disp(c[0])}"><b>${mmss(disp(c[0]))}</b>${esc(c[1])}</button>`).join('');
 function ui(){seek.value=T;seek.style.setProperty('--p',(T/DT*100)+'%');tm.textContent=mmss(T)+' / '+mmss(DT);play.textContent=playing?'❚❚':'▶';play.setAttribute('aria-label',playing?'Pausa':'Riproduci');let j=0;CHAPS.forEach((c,i)=>{if(T>=disp(c[0])+(c[0]>SA&&SALTO?-.1:0))j=i});[...chap.children].forEach((b,i)=>b.classList.toggle('on',i===j))}
-function go(){initAudio();AC.resume&&AC.resume();if(vid&&!vid.primed){vid.primed=1;vid.play().then(()=>{vid.primed=2;if(inte(T)<CT)vid.pause()}).catch(()=>{vid.primed=2})}if(M&&!MB&&MBp&&!go.w){go.w=1;start.hidden=true;MBp.finally(()=>go());return}playing=true;start.hidden=true;sveglia();p0=performance.now();t0=T>=DT?0:T;T=t0;startAudio(inte(t0));requestAnimationFrame(loop)}
-function pause(){playing=false;sveglia();stopAudio();if(vid)vid.pause();ui()}
+function go(){initAudio();AC.resume&&AC.resume();if(vid&&!vid.primed){vid.primed=1;vid.play().then(()=>{vid.primed=2;if(inte(T)<CT)vid.pause()}).catch(()=>{vid.primed=2})}for(const c of CX){const v=c.v;if(!v.primed){v.primed=1;v.play().then(()=>{v.primed=2;if(inte(T)<c.da)v.pause()}).catch(()=>{v.primed=2})}}if(M&&!MB&&MBp&&!go.w){go.w=1;start.hidden=true;MBp.finally(()=>go());return}playing=true;start.hidden=true;sveglia();p0=performance.now();t0=T>=DT?0:T;T=t0;startAudio(inte(t0));requestAnimationFrame(loop)}
+function pause(){playing=false;sveglia();stopAudio();if(vid)vid.pause();CX.forEach(c=>c.v.pause());ui()}
 function loop(now){if(!playing)return;T=t0+(now-p0)/1000;if(T>=DT){T=DT;render(T);pause();if(rec&&rec.state==='recording')setTimeout(()=>rec.stop(),300);return}render(T);ui();requestAnimationFrame(loop)}
 function jump(t){T=cl(t,0,DT);render(T);ui();if(playing){p0=performance.now();t0=T;startAudio(inte(T))}}
 start.onclick=go;play.onclick=()=>playing?pause():go();document.getElementById('again').onclick=()=>{T=0;playing?jump(0):go()};

@@ -1,6 +1,7 @@
 /* Portale 19 · M33 Triangolo → Pliocene (≈ 2,7 milioni di anni fa): Panama si chiude, in Etiopia c'è uno dei primi Homo */
 window.PORTALE={
 n:'19',nome:'M33 Triangolo',costellazione:'Costellazione del Triangolo',distanza:'≈ 2,73 milioni di anni luce',scatto:'18 ottobre 2025',scattoAnno:2025,
+clip:{file:'../asset/19/scena.mp4',audio:'../asset/19/ambiente.m4a',x:.47},
 asset:'../asset/19/',fuoco:[.5,.5],zoom:1.9,
 sottotitolo:'Dalla galassia del Triangolo all’Etiopia, dove cammina uno dei primi esseri umani.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta M33, la galassia del Triangolo: la sua luce viaggia da quasi 3 milioni di anni.'],

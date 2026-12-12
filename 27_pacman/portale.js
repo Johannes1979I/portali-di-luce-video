@@ -1,6 +1,7 @@
 /* Portale 27 · NGC 281 Pacman → Neolitico (≈ 7.500 a.C.): Çatalhöyük, le case senza porte */
 window.PORTALE={
 n:'27',nome:'NGC 281 Pacman',costellazione:'Costellazione di Cassiopea',distanza:'≈ 9.500 anni luce',scatto:'22 maggio 2024',scattoAnno:2024,
+clip:{file:'../asset/27/scena.mp4',audio:'../asset/27/ambiente.m4a',x:.5},
 asset:'../asset/27/',fuoco:[.425,.522],zoom:2.2,
 sottotitolo:'Dalla nebulosa Pacman a Çatalhöyük, un villaggio senza strade dove si entra in casa dal tetto.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la nebulosa Pacman: una nube di gas che brilla attorno a un ammasso di stelle giovani.'],

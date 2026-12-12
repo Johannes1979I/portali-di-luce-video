@@ -1,6 +1,7 @@
 /* Portale 29 · Melotte 15 (Nebulosa Cuore) → Neolitico (≈ 5.500 a.C.): l'ipotesi del «diluvio» del Mar Nero */
 window.PORTALE={
 n:'29',nome:'Melotte 15 · Nebulosa Cuore',costellazione:'Costellazione di Cassiopea',distanza:'≈ 7.500 anni luce',scatto:'5 novembre 2025',scattoAnno:2025,
+clip:{file:'../asset/29/scena.mp4',audio:'../asset/29/ambiente.m4a',x:.6},
 asset:'../asset/29/',fuoco:[.455,.406],zoom:2,
 sottotitolo:'Dalla nebulosa Cuore al Bosforo, dove forse il mare sta per riempire un grande lago.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la nebulosa Cuore, con al centro Melotte 15: stelle giovani che fanno brillare il gas.'],

@@ -1,6 +1,7 @@
 /* Portale 18 · NGC 2403 → Miocene (≈ 8 milioni di anni fa): l'Oreopithecus, la scimmia dell'isola tosco-sarda */
 window.PORTALE={
 n:'18',nome:'NGC 2403',costellazione:'Costellazione della Giraffa',distanza:'≈ 8 milioni di anni luce',scatto:'2025',scattoAnno:2025,
+clip:{file:'../asset/18/scena.mp4',audio:'../asset/18/ambiente.m4a',x:.42},
 asset:'../asset/18/',fuoco:[.5,.496],zoom:2.6,
 sottotitolo:'Dalla foto alla Toscana quando era un’isola: paludi, foreste e la «scimmia di Monte Bamboli».',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta NGC 2403: la sua luce viaggia da 8 milioni di anni.'],
