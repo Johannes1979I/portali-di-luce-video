@@ -13,17 +13,18 @@
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink)}
 body{font:16px/1.55 Manrope,system-ui,sans-serif;display:grid;place-items:center;padding:24px;
   background:radial-gradient(ellipse at 50% 38%,rgba(255,210,122,.10),transparent 60%),var(--bg)}
-main{max-width:520px;width:100%;text-align:center}
+main{max-width:960px;width:100%;text-align:center}
 .libro{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0 0 28px}
 h1{font:600 clamp(30px,8vw,46px)/1.05 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0 0 10px}
-.sotto{font:italic 400 18px/1.4 Fraunces,Georgia,serif;color:var(--dim);margin:0 0 40px}
-button{width:112px;height:112px;border-radius:50%;border:0;cursor:pointer;background:rgba(10,10,22,.8);
-  box-shadow:0 0 0 1px rgba(255,210,122,.55),0 0 40px rgba(255,210,122,.18);display:grid;place-items:center;margin:0 auto}
-button svg{width:40px;height:40px;fill:var(--lux)}
-button:focus-visible{outline:2px solid var(--lux);outline-offset:4px}
-.barra{height:3px;background:var(--line);border-radius:2px;margin:40px 0 8px;overflow:hidden}
-.barra i{display:block;height:100%;width:0;background:var(--lux)}
-.tempo{font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+.sotto{font:italic 400 18px/1.4 Fraunces,Georgia,serif;color:var(--dim);margin:0 0 28px}
+.video{position:relative;aspect-ratio:16/9;background:#000;border-radius:6px;overflow:hidden;box-shadow:0 0 60px rgba(255,210,122,.14)}
+video{width:100%;height:100%;display:block;background:#000}
+button{position:absolute;inset:0;width:100%;height:100%;border:0;cursor:pointer;background:rgba(5,6,13,.12);display:grid;place-items:center}
+button span{width:88px;height:88px;border-radius:50%;background:rgba(10,10,22,.8);display:grid;place-items:center;
+  box-shadow:0 0 0 1px rgba(255,210,122,.55),0 0 40px rgba(255,210,122,.18)}
+button svg{width:34px;height:34px;fill:var(--lux)}
+button:focus-visible{outline:2px solid var(--lux);outline-offset:-4px}
+button[hidden]{display:none}
 .nota{margin-top:36px;font:italic 15px/1.5 Fraunces,Georgia,serif;color:var(--dim)}
 </style>
 </head>
@@ -32,21 +33,17 @@ button:focus-visible{outline:2px solid var(--lux);outline-offset:4px}
 <p class="libro">Portali di luce</p>
 <h1>Time will keep us</h1>
 <p class="sotto">La canzone della sera dell’Epifania</p>
-<button id="b" aria-label="Ascolta"><svg viewBox="0 0 24 24" id="ic"><path d="M8 5v14l11-7z"/></svg></button>
-<div class="barra"><i id="p"></i></div>
-<div class="tempo" id="t">0:00</div>
+<div class="video">
+<video id="v" src="time-will-keep-us.mp4" poster="time-will-keep-us.jpg" preload="metadata" playsinline aria-label="Il video della canzone Time will keep us"></video>
+<button id="b" aria-label="Guarda il video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+</div>
 <p class="nota">Quello che il tempo non cancella.</p>
-<audio id="a" src="time-will-keep-us.m4a" preload="auto"></audio>
 </main>
 <script>
-const a=document.getElementById('a'),b=document.getElementById('b'),ic=document.getElementById('ic'),p=document.getElementById('p'),t=document.getElementById('t');
-const PLAY='<path d="M8 5v14l11-7z"/>',PAUSA='<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>';
-const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
-b.onclick=()=>a.paused?a.play():a.pause();
-a.onplay=()=>{ic.innerHTML=PAUSA;b.setAttribute('aria-label','Pausa')};
-a.onpause=()=>{ic.innerHTML=PLAY;b.setAttribute('aria-label','Ascolta')};
-a.ontimeupdate=()=>{p.style.width=(a.currentTime/(a.duration||1)*100)+'%';t.textContent=mmss(a.currentTime)+(a.duration?' / '+mmss(a.duration):'')};
-a.play().catch(()=>{});
+const v=document.getElementById('v'),b=document.getElementById('b');
+b.onclick=()=>{v.play();v.focus()};
+v.onplay=()=>{b.hidden=true;v.controls=true};
+v.onended=()=>{v.controls=false;v.load();b.hidden=false};
 </script>
 </body>
 </html>
