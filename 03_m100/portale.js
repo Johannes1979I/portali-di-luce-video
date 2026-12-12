@@ -1,6 +1,7 @@
 /* Portale 03 · M100 → inizio dell'Eocene (≈ 55 milioni di anni fa): l'Artico senza ghiaccio */
 window.PORTALE={
 n:'03',nome:'M100',costellazione:'Costellazione della Chioma di Berenice',distanza:'≈ 55 milioni di anni luce',scatto:'2024',scattoAnno:2024,
+clip:{file:'../asset/03/scena.mp4',audio:'../asset/03/ambiente.m4a',x:.4},
 asset:'../asset/03/',fuoco:[.465,.483],zoom:2.6,
 sottotitolo:'Dalla foto alla Terra più calda degli ultimi 60 milioni di anni: foreste e alligatori vicino al Polo Nord.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di M100: è in viaggio da 55 milioni di anni.'],

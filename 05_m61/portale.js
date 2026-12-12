@@ -1,6 +1,7 @@
 /* Portale 05 · M61 → Eocene (≈ 52 milioni di anni fa): la foresta tropicale dove oggi c'è Londra */
 window.PORTALE={
 n:'05',nome:'M61',costellazione:'Costellazione della Vergine',distanza:'≈ 52 milioni di anni luce (stima incerta)',scatto:'2024',scattoAnno:2024,
+clip:{file:'../asset/05/scena.mp4',audio:'../asset/05/ambiente.m4a',x:.6},
 asset:'../asset/05/',fuoco:[.49,.474],zoom:2.8,
 sottotitolo:'Dalla foto a una foresta tropicale dove oggi c’è Londra: i primi cavalli e i primi primati.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di M61: è in viaggio da 52 milioni di anni.'],

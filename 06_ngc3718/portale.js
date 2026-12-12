@@ -1,6 +1,7 @@
 /* Portale 06 · NGC 3718 → Eocene (≈ 52 milioni di anni fa): Pakicetus, l'antenato delle balene che camminava */
 window.PORTALE={
 n:'06',nome:'NGC 3718',costellazione:'Costellazione dell’Orsa Maggiore',distanza:'≈ 52 milioni di anni luce (stima incerta)',scatto:'2024',scattoAnno:2024,
+clip:{file:'../asset/06/scena.mp4',audio:'../asset/06/ambiente.m4a',x:.4},
 asset:'../asset/06/',fuoco:[.505,.496],zoom:3.2,
 sottotitolo:'Dalla foto alla riva della Tetide, dove l’antenato delle balene cammina ancora sulle zampe.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di NGC 3718: è in viaggio da 52 milioni di anni.'],

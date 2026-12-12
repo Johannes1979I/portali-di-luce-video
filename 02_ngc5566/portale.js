@@ -1,6 +1,7 @@
 /* Portale 02 · NGC 5566 → Cretaceo superiore (≈ 80 milioni di anni fa, stima incerta): "Antonio" a Trieste */
 window.PORTALE={
 n:'02',nome:'NGC 5566',costellazione:'Costellazione della Vergine',distanza:'≈ 80 milioni di anni luce (stima incerta)',scatto:'2024',scattoAnno:2024,
+clip:{file:'../asset/02/scena.mp4',audio:'../asset/02/ambiente.m4a',x:.5},
 asset:'../asset/02/',fuoco:[.495,.496],zoom:3.6,
 sottotitolo:'Dalla foto al Cretaceo: dove oggi c’è Trieste, un arcipelago tropicale e il dinosauro Antonio.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di NGC 5566: è in viaggio da circa 80 milioni di anni.'],

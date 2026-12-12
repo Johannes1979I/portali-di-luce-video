@@ -1,6 +1,7 @@
 /* Portale 04 · M87 e l'Ammasso della Vergine → Eocene (≈ 53 milioni di anni fa): il mare tropicale del Veneto */
 window.PORTALE={
 n:'04',nome:'M87 e Ammasso della Vergine',costellazione:'Costellazione della Vergine',distanza:'≈ 53 milioni di anni luce',scatto:'2026',scattoAnno:2026,
+clip:{file:'../asset/04/scena.mp4',audio:'../asset/04/ambiente.m4a',x:.4},
 asset:'../asset/04/',fuoco:[.495,.504],zoom:3,
 sottotitolo:'Dalla foto al mare tropicale che copriva il Veneto, dove nasceranno i pesci fossili di Bolca.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di M87: al suo centro c’è il buco nero fotografato per la prima volta nel 2019.'],
