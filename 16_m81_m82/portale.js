@@ -1,6 +1,7 @@
 /* Portale 16 · M81 e M82 → Miocene (≈ 12 milioni di anni fa): Danuvius, la scimmia che camminava eretta sui rami */
 window.PORTALE={
 n:'16',nome:'M81 e M82',costellazione:'Costellazione dell’Orsa Maggiore',distanza:'≈ 12 milioni di anni luce',scatto:'18 febbraio 2026',scattoAnno:2026,
+clip:{file:'../asset/16/scena.mp4',audio:'../asset/16/ambiente.m4a',x:.5},
 asset:'../asset/16/',fuoco:[.5,.512],zoom:2,
 sottotitolo:'Dalla foto a una foresta della Baviera, dove una scimmia cammina in piedi sui rami.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Restano due galassie vicine: M81, la spirale, e M82, piena di stelle che nascono.'],
