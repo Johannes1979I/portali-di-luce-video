@@ -1,19 +1,19 @@
-/* Portale 55 · M25 → circa 26 d.C.: il lago di Galilea al tempo di Tiberio */
+/* Portale 55 · Jones-Emberson 1, la Nebulosa Cuffie → circa 25 d.C.: il lago di Galilea al tempo di Tiberio */
 window.PORTALE={
-n:'55',nome:'M25',costellazione:'Costellazione del Sagittario',distanza:'≈ 2.000 anni luce',scatto:'1 luglio 2025',scattoAnno:2025,
+n:'55',nome:'Nebulosa Cuffie (Jones-Emberson 1)',costellazione:'Costellazione della Lince',distanza:'≈ 2.000 anni luce (stima incerta)',scatto:'febbraio 2025',scattoAnno:2025,
 clip:{file:'../asset/55/scena.mp4',audio:'../asset/55/ambiente.m4a',x:[.3,.72]},
-asset:'../asset/55/',fuoco:[.505,.482],zoom:1.8,
-sottotitolo:'Dall’ammasso M25 al lago di Galilea, all’alba, mentre i pescatori tirano su le reti.',
-stelle:['Spegniamo le stelle in primo piano: sono vicine, la loro luce è partita da poco.','Resta M25: un ammasso aperto, un gruppo di stelle nate insieme, nel Sagittario, verso il centro della nostra galassia.'],
-anniFa:2000,arrivo:'Galilea: la luce di M25 parte',etichettaArrivo:'La luce di M25 parte',
+asset:'../asset/55/',fuoco:[.5,.5],zoom:2.4,
+sottotitolo:'Dalla Nebulosa Cuffie al lago di Galilea, all’alba, mentre i pescatori tirano su le reti.',
+stelle:['Spegniamo le stelle in primo piano: sono vicine, la loro luce è partita da poco.','Resta la Nebulosa Cuffie: il guscio di gas soffiato via da una stella alla fine della sua vita. Ai lati, due macchie chiare: i padiglioni.'],
+anniFa:2000,arrivo:'Galilea: la luce delle Cuffie parte',etichettaArrivo:'La luce delle Cuffie parte',
 dove:{tipo:'mappa',box:[34.4,31.6,36.6,33.6],punto:[35.55,32.8],etichetta:'qui: il lago di Galilea',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Mediterraneo',34.8,32.6,'#bfe3ff'],['Giordano',35.58,32.3,'#bfe3ff'],['Galilea',35.3,33.05,'#3b2a1a']]},
-capScena:'Il lago di Galilea',epoca:'circa 26 d.C. · Galilea',
+capScena:'Il lago di Galilea',epoca:'circa 25 d.C. · Galilea',
 didascalie:['L’impero romano è nelle mani di Tiberio, che governa da Capri. In Galilea il re Erode Antipa ha costruito una città nuova in suo onore: Tiberiade.','Sul lago i pescatori lavorano di notte e tirano su le reti all’alba. Le barche sono di legno, lunghe circa otto metri.','In questi anni, secondo i Vangeli, Gesù comincia a predicare proprio qui, tra i pescatori del lago.'],
 frase:['«Pescatori qualsiasi?»','«Così sembrava. Alcuni di loro hanno cambiato la storia.»'],pagina:'451',capitolo:'Portale 55',
 personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,210,160,.95)',rimLow:'rgba(255,220,180,.9)'},
 suono:{vento:.05,rombo:0,rumoreScena:['bandpass',700,500,.8,.02,3,3]},
-scienza:['M25 è un ammasso aperto nel Sagittario, a circa 2.000 anni luce: qualche centinaio di stelle nate dalla stessa nube circa 90 milioni di anni fa.','Nel 1986, durante una siccità, nel fango del lago di Galilea è riemersa una barca di legno del I secolo, lunga 8,2 metri: oggi è in un museo a Ginosar.','Tiberiade fu fondata intorno al 20 d.C. ed esiste ancora: è una città di Israele.'],
-verifiche:['M25 è a circa 2.000 anni luce: la luce parte intorno al 26 d.C.','La barca è disegnata sul modello della «barca di Galilea» ritrovata nel 1986.','Scena rispettosa: Gesù non è mostrato; la didascalia dice «secondo i Vangeli».'],
+scienza:['Jones-Emberson 1 è una nebulosa planetaria nella Lince: il gas lasciato da una stella simile al Sole alla fine della sua vita. La scoprirono nel 1939 Rebecca Jones e Richard Emberson, sulle lastre fotografiche di Harvard.','Nel 1986, durante una siccità, nel fango del lago di Galilea è riemersa una barca di legno del I secolo, lunga 8,2 metri: oggi è in un museo a Ginosar.','Tiberiade fu fondata intorno al 20 d.C. ed esiste ancora: è una città di Israele.'],
+verifiche:['Distanza: stima incerta. Le misure vanno da circa 1.600 a circa 3.200 anni luce (Gaia EDR3: 0,97 kpc); il libro usa 2.000, quindi la luce parte intorno al 25 d.C.','La barca è disegnata sul modello della «barca di Galilea» ritrovata nel 1986.','Scena rispettosa: Gesù non è mostrato; la didascalia dice «secondo i Vangeli».'],
 daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
 };
 window.SCENA=(()=>{

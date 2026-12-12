@@ -92,4 +92,4 @@ incontro(k,t,it,cam){const{g,W,H}=k;const M=9,slow=t-Math.max(0,it-M)*.5;
   const volta=k.sm(16.6,17.6,it);if(volta>0){g.save();g.globalCompositeOperation='lighter';k.glow(ox+u*.07,H*1.03-u*.86,u*.13,'255,215,160',.35*volta);g.restore()}
   g.restore();g.save();g.globalAlpha=.4;g.globalCompositeOperation='lighter';k.motes(slow,it,60,'255,230,180',544,.25,.8);g.restore()}
 }})();
-window.PORTALE.prec='53_proboscide';window.PORTALE.succ='55_m25';
+window.PORTALE.prec='53_proboscide';window.PORTALE.succ='55_cuffie';

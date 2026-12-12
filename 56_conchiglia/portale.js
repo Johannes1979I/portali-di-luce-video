@@ -89,4 +89,4 @@ incontro(k,t,it,cam){const{g,W,H}=k;const M=9;
     g.save();g.globalAlpha=.5;g.fillStyle='rgba(30,30,36,.5)';g.fillRect(0,0,W,H*.06);g.restore()}
 }
 }})();
-window.PORTALE.prec='55_m25';window.PORTALE.succ='57_stella_fiammeggiante';
+window.PORTALE.prec='55_cuffie';window.PORTALE.succ='57_stella_fiammeggiante';
