@@ -1,6 +1,7 @@
 /* Portale 61 · M42 Nebulosa di Orione → 19 marzo 681: i Bulgari di Alzeco in Molise */
 window.PORTALE={
 n:'61',nome:'M42 Nebulosa di Orione',costellazione:'Costellazione di Orione',distanza:'≈ 1.344 anni luce',scatto:'19 marzo 2025',scattoAnno:2025,
+clip:{file:'../asset/61/scena.mp4',audio:'../asset/61/ambiente.m4a',x:[.4,.6]},
 asset:'../asset/61/',fuoco:[.495,.5],zoom:2,
 sottotitolo:'Dalla grande nebulosa di Orione alle colline del Molise, dove vivono cavalieri arrivati dalle steppe.',
 stelle:['Spegniamo le stelle in primo piano: sono vicine, la loro luce è partita da poco.','Resta la Nebulosa di Orione: la fabbrica di stelle più vicina a noi. Si vede anche a occhio nudo, nella spada di Orione.'],

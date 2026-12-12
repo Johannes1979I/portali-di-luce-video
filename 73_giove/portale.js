@@ -2,6 +2,7 @@
    Video «spettacolare» (personaggio guida: Rømer, STILE.md § 8 bis): Io esce dall'ombra di Giove in ritardo. È il «trucco» del libro. */
 window.PORTALE={
 n:'73',nome:'Giove',costellazione:'Costellazione dei Gemelli',distanza:'≈ 38 minuti luce',scatto:'26 febbraio 2026',scattoAnno:2026,
+clip:{file:'../asset/73/scena.mp4',audio:'../asset/73/ambiente.m4a',x:[.3,.65]},
 asset:'../asset/73/',fuoco:[.53,.49],zoom:2.4,spegni:false,
 sottotitolo:'Giove e una delle sue lune. Guardandole, nel 1676, si è scoperto che la luce viaggia: è il segreto di tutti i portali.',
 stelle:['Giove con le sue bande di nuvole e, in basso a sinistra, un puntino: una delle sue lune.','Le lune di Giove passano nell’ombra del pianeta e spariscono, come in un’eclissi. Sono un orologio nel cielo.'],
@@ -9,7 +10,7 @@ anniFa:38/525960,luce:{n:38,unita:'minuti',testo:'38 minuti',nota:'prima dello s
 dove:{tipo:'mappa',box:[-2.0,47.6,5.4,50.6],punto:[2.336,48.836],etichetta:'qui: Parigi, l’Osservatorio',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Parigi',2.35,49.05,'#3b2a1a'],['Manica',-.6,50.1,'#bfe3ff'],['Senna',1.3,49.35,'#bfe3ff']]},
 capScena:'L’orologio di Giove',epoca:'1676 · Osservatorio di Parigi',
 didascalie:['Parigi, 1676. All’Osservatorio il giovane danese Ole Rømer cronometra le eclissi di Io, la luna di Giove che sparisce nell’ombra del pianeta.','Quando la Terra è lontana da Giove, Io esce dall’ombra in ritardo. Rømer capisce perché: la luce non arriva subito, ci mette tempo.','Annuncia che il 9 novembre Io uscirà dall’ombra con dieci minuti di ritardo sui calcoli. Ed è così.'],
-incontro:{durata:36,momento:16,capitolo:'La luce viaggia',epoca:'Parigi · 9 novembre 1676 · Ole Rømer, 32 anni',
+incontro:{clip:[{file:'../asset/73/scena3.mp4',audio:'../asset/73/ambiente3.m4a',x:[.35,.55],da:16.6}],durata:36,momento:16,capitolo:'La luce viaggia',epoca:'Parigi · 9 novembre 1676 · Ole Rømer, 32 anni',
   didascalie:[[1.8,7.4,'Secondo i calcoli Io dovrebbe uscire dall’ombra di Giove alle 5 e 25. Rømer guarda l’orologio a pendolo.'],[7.6,13.4,'Le 5 e 25. Niente. La luce di Io deve ancora attraversare lo spazio fino alla Terra…'],[13.6,15.8,'Le 5 e 35.']],
   battute:[[17.6,21.4,'lux','Non ci crederà mai. Ma alla luce non serve che le si creda.'],[21.7,25.6,'ragazzo','Dieci minuti. La luce non arriva subito: viaggia.'],[25.9,29.4,'ragazzo','Quindi è vero. È tutto vero.']],
   note:[[13.6,523.25,.09,3.4],[13.6,783.99,.06,3.4],[13.75,1046.5,.04,3]],

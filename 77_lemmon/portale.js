@@ -2,6 +2,7 @@
    cade nell'Alto Medioevo: sopra i cavalieri bulgari del Molise (portale 61). Il ragazzo la riconosce. */
 window.PORTALE={
 n:'77',nome:'Cometa C/2025 A6 (Lemmon)',costellazione:'Costellazione del Serpente',distanza:'≈ 5 minuti luce',scatto:'28 ottobre 2025',scattoAnno:2025,
+clip:{file:'../asset/77/scena.mp4',audio:'../asset/77/ambiente.m4a',x:[.3,.72]},
 asset:'../asset/77/',fuoco:[.455,.353],zoom:1.9,spegni:false,
 sottotitolo:'Una cometa che torna dopo più di mille anni: l’ultima volta passò sopra il Medioevo che abbiamo già visto.',
 stelle:['La cometa Lemmon: la testa verde in alto e una lunga coda di gas, sottile e mossa dal vento del Sole.','Nei riquadri, la stessa cometa elaborata per mostrare i filamenti della coda.'],

@@ -1,6 +1,7 @@
 /* Portale 09 · Tripletto del Leone → fine dell'Eocene (≈ 35 milioni di anni fa): il Fayum, in Egitto */
 window.PORTALE={
 n:'09',nome:'Tripletto del Leone',costellazione:'Costellazione del Leone',distanza:'≈ 35 milioni di anni luce',scatto:'2022',scattoAnno:2022,
+clip:{file:'../asset/09/scena.mp4',audio:'../asset/09/ambiente.m4a',x:[.36,.72]},
 asset:'../asset/09/',fuoco:[.39,.37],zoom:2.6,
 sottotitolo:'La galassia del portale 08 torna qui: stesso momento, dall’altra parte del mondo, tra le paludi d’Egitto.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Restano tre galassie. Quella grande in alto la conosci già: è NGC 3628, il portale di prima.'],

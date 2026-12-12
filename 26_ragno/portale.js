@@ -1,6 +1,7 @@
 /* Portale 26 · Sh2-234 IC 417 Ragno → Neolitico (≈ 8.000 a.C.): le prime mura e la torre di Gerico, al tramonto del solstizio */
 window.PORTALE={
 n:'26',nome:'Sh2-234 IC 417 Ragno',costellazione:'Costellazione dell’Auriga',distanza:'≈ 10.000 anni luce (stima incerta)',scatto:'2 dicembre 2024',scattoAnno:2024,
+clip:{file:'../asset/26/scena.mp4',audio:'../asset/26/ambiente.m4a',x:[.35,.5]},
 asset:'../asset/26/',fuoco:[.555,.515],zoom:2.2,
 sottotitolo:'Dalla nebulosa del Ragno a Gerico, dove si alza la prima torre di pietra, al tramonto del giorno più lungo.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la nebulosa del Ragno: gas acceso da un gruppo di stelle giovani.'],

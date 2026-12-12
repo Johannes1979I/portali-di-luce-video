@@ -1,6 +1,7 @@
 /* Portale 48 · Sh2-171 → 879 a.C.: Assurnasirpal II inaugura il palazzo di Nimrud */
 window.PORTALE={
 n:'48',nome:'Sh2-171',costellazione:'Costellazione di Cefeo',distanza:'≈ 2.900 anni luce (stima incerta)',scatto:'11 novembre 2024',scattoAnno:2024,
+clip:{file:'../asset/48/scena.mp4',audio:'../asset/48/ambiente.m4a',x:.5},
 asset:'../asset/48/',fuoco:[.495,.489],zoom:2,
 sottotitolo:'Da una nube di Cefeo alla capitale degli Assiri, dove un re apre il suo palazzo con una festa enorme.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta Sh2-171: una grande nube di gas intorno a un giovane ammasso di stelle, Berkeley 59.'],

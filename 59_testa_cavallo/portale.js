@@ -1,6 +1,7 @@
 /* Portale 59 · IC 434 Testa di Cavallo → novembre 643: l'Editto di Rotari, la prima legge scritta dei Longobardi (Pavia) */
 window.PORTALE={
 n:'59',nome:'IC 434 Testa di Cavallo',costellazione:'Costellazione di Orione',distanza:'≈ 1.382 anni luce (stima incerta)',scatto:'30 novembre 2025',scattoAnno:2025,
+clip:{file:'../asset/59/scena.mp4',audio:'../asset/59/ambiente.m4a',x:.52},
 asset:'../asset/59/',fuoco:[.505,.49],zoom:2.4,
 sottotitolo:'Dalla Testa di Cavallo a Pavia, dove un re longobardo fa scrivere le leggi del suo popolo.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Testa di Cavallo: una nube di polvere scura, davanti a una cortina di gas rosso. Ha davvero la forma di un cavallo.'],

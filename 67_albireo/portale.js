@@ -2,6 +2,7 @@
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): Galileo, 28 anni, rivede il ragazzo undici anni dopo Pisa. */
 window.PORTALE={
 n:'67',nome:'Albireo',costellazione:'Costellazione del Cigno',distanza:'≈ 430 anni luce (stima incerta)',scatto:'2 maggio 2022',scattoAnno:2022,
+clip:{file:'../asset/67/scena.mp4',audio:'../asset/67/ambiente.m4a',x:[.4,.65]},
 asset:'../asset/67/',fuoco:[.495,.504],zoom:2.4,
 sottotitolo:'Dalla stella doppia Albireo a Padova, dove un professore di 28 anni comincia a insegnare matematica.',
 stelle:['Spegniamo le altre stelle: sono più vicine, la loro luce è partita più tardi.','Resta Albireo, il becco del Cigno. A occhio nudo è una stella sola; al telescopio sono due: una d’oro e una azzurra.'],
@@ -9,7 +10,7 @@ anniFa:430,dataArrivo:'dicembre 1592',arrivo:'Galileo arriva a Padova',etichetta
 dove:{tipo:'mappa',box:[10.6,44.7,13.2,46.0],punto:[11.876,45.408],etichetta:'qui: Padova, piazza dei Signori',titolo:'Dove siamo',nota:'Padova fa parte della Repubblica di Venezia.',nomi:[['Venezia',12.34,45.44,'#3b2a1a'],['Adriatico',12.75,45.05,'#bfe3ff'],['Colli Euganei',11.68,45.3,'#3b2a1a']]},
 capScena:'Padova, 1592',epoca:'dicembre 1592 · Padova',
 didascalie:['Dicembre 1592. Galileo Galilei, 28 anni, arriva a Padova: la Repubblica di Venezia gli ha dato la cattedra di matematica.','Il 7 dicembre tiene la prima lezione all’Università, nel palazzo del Bo. A Padova resterà diciotto anni.','Sulla piazza dei Signori un grande orologio mostra le ore, il Sole, la Luna e lo zodiaco: il cielo che gira, fatto di ingranaggi.'],
-incontro:{durata:34,momento:14,capitolo:'Di nuovo Galileo',epoca:'Padova · inverno 1592 · Galileo Galilei, 28 anni',
+incontro:{clip:[{file:'../asset/67/scena2.mp4',audio:'../asset/67/ambiente2.m4a',x:[.45,.6]}],durata:34,momento:14,capitolo:'Di nuovo Galileo',epoca:'Padova · inverno 1592 · Galileo Galilei, 28 anni',
   didascalie:[[2.4,8.4,'Galileo non ha ancora un cannocchiale. Lo costruirà qui, a Padova, nel 1609, e cambierà per sempre il modo di guardare il cielo.'],[8.7,13.2,'Al telescopio Albireo si divide in due stelle: una d’oro e una azzurra.']],
   battute:[[15.4,19,'lux','Ti ha riconosciuto. Dopo undici anni.'],[19.3,22.6,'ragazzo','Il ragazzo dei gradini…'],[22.9,27,'lux','Resterà qui diciotto anni. Ed in una di queste notti punterà al cielo un occhio nuovo.']],
   citazione:{t0:27.4,t1:33.6,testo:'…in Padova, dove ho consumato li diciotto anni migliori di tutta la mia età.',fonte:'Galileo Galilei, lettera a Fortunio Liceti, 1640'}},

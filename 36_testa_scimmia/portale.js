@@ -1,6 +1,7 @@
 /* Portale 36 · NGC 2174 Testa di Scimmia → Eneolitico (≈ 4.400 a.C.): Varna e il primo oro lavorato della storia */
 window.PORTALE={
 n:'36',nome:'NGC 2174 Testa di Scimmia',costellazione:'Costellazione di Orione',distanza:'≈ 6.400 anni luce',scatto:'12 gennaio 2026',scattoAnno:2026,
+clip:{file:'../asset/36/scena.mp4',audio:'../asset/36/ambiente.m4a',x:[.6,.75],poi:[{file:'../asset/36/scena2.mp4',audio:'../asset/36/ambiente2.m4a',x:[.35,.7],da:13}]},
 asset:'../asset/36/',fuoco:[.505,.508],zoom:2.2,
 sottotitolo:'Dalla nebulosa Testa di Scimmia alle rive del Mar Nero, dove qualcuno batte l’oro per la prima volta.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Testa di Scimmia: una nube di gas e polvere che stelle giovanissime scolpiscono con la loro luce.'],

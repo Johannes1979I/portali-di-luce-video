@@ -1,6 +1,7 @@
 /* Portale 31 · NGC 7380 Nebulosa Mago → Neolitico (≈ 5.175 a.C.): l'ossidiana di Lipari, il vetro nero che viaggia per il Mediterraneo */
 window.PORTALE={
 n:'31',nome:'NGC 7380 Nebulosa Mago',costellazione:'Costellazione di Cefeo',distanza:'≈ 7.200 anni luce',scatto:'17 luglio 2024',scattoAnno:2024,
+clip:{file:'../asset/31/scena.mp4',audio:'../asset/31/ambiente.m4a',x:[.3,.62]},
 asset:'../asset/31/',fuoco:[.46,.522],zoom:2,
 sottotitolo:'Dalla Nebulosa del Mago alle isole Eolie, dove si raccoglie un vetro nero fatto dal vulcano.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Nebulosa del Mago: un ammasso di stelle giovani dentro una nube di gas.'],

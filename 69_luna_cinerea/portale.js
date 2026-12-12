@@ -3,6 +3,7 @@
    È la soglia del ritorno: la nostra luce che torna indietro. */
 window.PORTALE={
 n:'69',nome:'Luna cinerea',costellazione:'La nostra Luna',distanza:'≈ 1,3 secondi luce',scatto:'maggio 2023',scattoAnno:2023,
+clip:{file:'../asset/69/scena.mp4',audio:'../asset/69/ambiente.m4a',x:[.35,.65]},
 asset:'../asset/69/',fuoco:[.42,.5],zoom:1.7,spegni:false,
 sottotitolo:'Una Luna sottile, e accanto la parte buia che brilla appena: è la luce della Terra che torna indietro. Il viaggio sta tornando a casa.',
 stelle:['Questa è la Luna di pochi giorni: una falce accesa dal Sole e, accanto, il resto del disco, grigio, che si vede lo stesso.','Quella parte grigia è illuminata dalla Terra: la luce del Sole rimbalza sui nostri mari e sulle nostre nuvole, va fino alla Luna e torna.'],

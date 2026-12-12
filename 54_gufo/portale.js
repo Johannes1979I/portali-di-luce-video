@@ -1,6 +1,7 @@
 /* Portale 54 · M97 Nebulosa Gufo → circa 7 a.C.: Betlemme. Centro spirituale del libro: trattato con delicatezza, senza ritratti. */
 window.PORTALE={
 n:'54',nome:'M97 Nebulosa Gufo',costellazione:'Costellazione dell’Orsa Maggiore',distanza:'≈ 2.030 anni luce',scatto:'2023',scattoAnno:2023,
+clip:{file:'../asset/54/scena.mp4',audio:'../asset/54/ambiente.m4a',x:[.3,.45]},
 asset:'../asset/54/',fuoco:[.475,.496],zoom:2.4,
 sottotitolo:'Dalla nebulosa Gufo a una notte sulle colline di Betlemme, dove alcuni uomini hanno seguito una luce.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta il Gufo: il guscio di gas di una stella morente, con due «occhi» scuri. È nell’Orsa Maggiore, vicino al Gran Carro.'],
@@ -8,7 +9,7 @@ anniFa:2029,arrivo:'Betlemme: la luce del Gufo parte',etichettaArrivo:'La luce d
 dove:{tipo:'mappa',box:[33.6,30.4,37.2,33.6],punto:[35.2,31.7],etichetta:'qui: Betlemme',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Mediterraneo',34.1,32.4,'#bfe3ff'],['Mar Morto',35.55,31.45,'#bfe3ff'],['Gerusalemme',35.6,31.95,'#3b2a1a']]},
 capScena:'Betlemme',epoca:'circa 7 a.C. · Betlemme',
 didascalie:['La Giudea è sotto l’impero di Augusto. Per un censimento, racconta il Vangelo di Luca, le famiglie si mettono in viaggio verso il paese d’origine.','A Betlemme non c’è posto nell’alloggio. Un bambino nasce in una stalla, mentre i pastori vegliano nei campi.','Il Vangelo di Matteo racconta di Magi venuti da oriente seguendo una stella. Keplero pensò all’incontro di Giove e Saturno del 7 a.C.'],
-incontro:{durata:26,momento:9,capitolo:'La prima pace',epoca:'circa 7 a.C. · Betlemme',rintocchi:[16.5],
+incontro:{clip:[{file:'../asset/54/scena2.mp4',audio:'../asset/54/ambiente2.m4a',x:[.3,.75]}],durata:26,momento:9,capitolo:'La prima pace',epoca:'circa 7 a.C. · Betlemme',rintocchi:[16.5],
   didascalie:[[.8,7.8,'I Magi erano uomini che studiavano il cielo. Hanno fatto un lungo viaggio, seguendo una luce.'],[13.6,18.6,'Per la prima volta, il Rumore tace del tutto. Non c’è niente da fare, niente da capire. Solo restare.']],
   battute:[[9.4,12.8,'ragazzo','È strano… il rumore non c’è più.']],
   citazione:{t0:19.2,t1:25.4,testo:'Al vedere la stella, provarono una gioia grandissima.',fonte:'Vangelo di Matteo, 2, 10 (traduzione libera)'}},

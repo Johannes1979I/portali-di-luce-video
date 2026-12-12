@@ -1,6 +1,7 @@
 /* Portale 68 · IC 4592 Testa di Cavallo Blu → maggio 1605: Roma elegge Paolo V */
 window.PORTALE={
 n:'68',nome:'IC 4592 Testa di Cavallo Blu',costellazione:'Costellazione dello Scorpione',distanza:'≈ 420 anni luce (stima incerta)',scatto:'29 maggio 2025',scattoAnno:2025,
+clip:{file:'../asset/68/scena.mp4',audio:'../asset/68/ambiente.m4a',x:[.35,.6]},
 asset:'../asset/68/',fuoco:[.495,.496],zoom:1.7,
 sottotitolo:'Dalla Testa di Cavallo Blu a Roma, nel giorno in cui la città festeggia un nuovo papa.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Testa di Cavallo Blu: una nube di polvere che riflette la luce azzurra di una stella dello Scorpione. Ha la forma di una testa di cavallo che guarda verso destra.'],

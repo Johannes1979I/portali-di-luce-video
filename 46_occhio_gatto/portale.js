@@ -1,6 +1,7 @@
 /* Portale 46 · NGC 6543 Occhio di Gatto → 1274 a.C.: Qadesh, poi il primo trattato di pace. E Thuban, la stella polare degli Egizi, nel Drago */
 window.PORTALE={
 n:'46',nome:'NGC 6543 Occhio di Gatto',costellazione:'Costellazione del Drago',distanza:'≈ 3.300 anni luce',scatto:'25 settembre 2026',scattoAnno:2026,
+clip:{file:'../asset/46/scena.mp4',audio:'../asset/46/ambiente.m4a',x:.5},
 asset:'../asset/46/',fuoco:[.49,.496],zoom:2.8,spegni:false,
 sottotitolo:'Dall’Occhio di Gatto, nel Drago, al campo di Ramses II a Qadesh. Dopo la battaglia verrà il primo trattato di pace della storia.',
 stelle:['Questa volta lasciamo accese le stelle: guardiamo il Drago.','L’Occhio di Gatto è una stella come il Sole alla fine della vita: ha soffiato via i suoi gusci, uno dopo l’altro.'],

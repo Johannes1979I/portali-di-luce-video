@@ -1,6 +1,7 @@
 /* Portale 64 · NGC 1909 Testa di Strega → circa 1125: Pisa repubblica marinara, il Duomo di marmo (e niente torre, ancora) */
 window.PORTALE={
 n:'64',nome:'NGC 1909 Testa di Strega',costellazione:'Costellazione di Eridano',distanza:'≈ 900 anni luce (stima incerta)',scatto:'4 febbraio 2025',scattoAnno:2025,
+clip:{file:'../asset/64/scena.mp4',audio:'../asset/64/ambiente.m4a',x:[.35,.8]},
 asset:'../asset/64/',fuoco:[.595,.421],zoom:1.6,
 sottotitolo:'Dalla Testa di Strega a Pisa, una città di mercanti e marinai che si governa da sola.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Testa di Strega: una nube di polvere azzurra che riflette la luce di Rigel, in Orione. Sembra il profilo di una strega con il naso lungo.'],

@@ -1,6 +1,7 @@
 /* Portale 43 · Sh2-308 Testa di Delfino → circa 3.100 a.C.: Narmer riunisce l'Alto e il Basso Egitto */
 window.PORTALE={
 n:'43',nome:'Sh2-308 Testa di Delfino',costellazione:'Costellazione del Cane Maggiore',distanza:'≈ 5.200 anni luce',scatto:'22 febbraio 2026',scattoAnno:2026,
+clip:{file:'../asset/43/scena.mp4',audio:'../asset/43/ambiente.m4a',x:[.45,.7]},
 asset:'../asset/43/',fuoco:[.5,.5],zoom:2.2,
 sottotitolo:'Dalla bolla della Testa di Delfino alle rive del Nilo, dove un re mette insieme due corone.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Testa di Delfino: una bolla di gas soffiata dal vento di una stella caldissima.'],

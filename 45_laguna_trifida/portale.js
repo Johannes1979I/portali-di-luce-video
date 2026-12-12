@@ -1,6 +1,7 @@
 /* Portale 45 · M8 Laguna e M20 Trifida → circa 2.100 a.C.: Ur-Nammu, la ziggurat di Ur e la prima legge scritta */
 window.PORTALE={
 n:'45',nome:'M8 Laguna e M20 Trifida',costellazione:'Costellazione del Sagittario',distanza:'≈ 4.100 anni luce',scatto:'12 giugno 2025',scattoAnno:2025,
+clip:{file:'../asset/45/scena.mp4',audio:'../asset/45/ambiente.m4a',x:[.4,.6]},
 asset:'../asset/45/',fuoco:[.665,.714],zoom:2,
 sottotitolo:'Da due nebulose vicine nel Sagittario alla città di Ur, dove un re fa scrivere le prime leggi sull’argilla.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Restano la Laguna, grande e rossa, e la Trifida, divisa in tre da strisce di polvere scura.'],

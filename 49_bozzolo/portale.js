@@ -2,6 +2,7 @@
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): l'eclissi totale in diretta; Talete vede il ragazzo. */
 window.PORTALE={
 n:'49',nome:'IC 5146 Nebulosa Bozzolo',costellazione:'Costellazione del Cigno',distanza:'≈ 2.600 anni luce (stima incerta)',scatto:'31 maggio 2024',scattoAnno:2024,
+clip:{file:'../asset/49/scena3.mp4',audio:'../asset/49/ambiente3.m4a',x:[.45,.75]},
 asset:'../asset/49/',fuoco:[.555,.481],zoom:2,
 sottotitolo:'Dalla nebulosa Bozzolo a Mileto, il giorno in cui il Sole si spense. Talete lo aveva previsto.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta il Bozzolo: una piccola nube rossa e azzurra in fondo a un lungo fiume di polvere scura.'],
@@ -9,7 +10,7 @@ anniFa:2608,dataArrivo:'28 maggio 585 a.C.',arrivo:'Il giorno dell’eclissi di 
 dove:{tipo:'mappa',box:[25.6,35.8,36.4,42.4],punto:[27.28,37.53],etichetta:'qui: Mileto (Turchia)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora Mileto era sul mare.',nomi:[['Egeo',26.2,38.9,'#bfe3ff'],['fiume Halys',34.4,40.6,'#bfe3ff'],['Anatolia',31.4,39,'#3b2a1a']]},
 capScena:'Mileto',epoca:'28 maggio 585 a.C. · Mileto',
 didascalie:['Mileto, sulla costa dell’Asia Minore. Qui vive Talete, il primo che prova a spiegare il mondo senza raccontare miti.','Secondo lo storico Erodoto, Talete aveva annunciato agli Ioni che quell’anno il giorno si sarebbe fatto notte.','È il 28 maggio 585 a.C. Lontano, sul fiume Halys, Lidi e Medi combattono da sei anni.'],
-incontro:{durata:38,momento:15,capitolo:'L’eclissi',epoca:'28 maggio 585 a.C. · Talete di Mileto',rintocchi:[13,25.2],
+incontro:{clip:[{file:'../asset/49/scena.mp4',audio:'../asset/49/ambiente.m4a',x:[.5,.55]},{file:'../asset/49/scena4.mp4',audio:'../asset/49/ambiente4.m4a',x:[.3,.55],da:26.4},{file:'../asset/49/scena2.mp4',audio:'../asset/49/ambiente2.m4a',x:.5,da:31.2}],durata:38,momento:15,capitolo:'L’eclissi',epoca:'28 maggio 585 a.C. · Talete di Mileto',rintocchi:[13,25.2],
   didascalie:[[1,6.6,'Nel pomeriggio la Luna comincia a coprire il Sole. Sotto l’albero le macchie di luce diventano tante piccole falci.'],[7,12.2,'La luce si fa fredda e strana. Il vento cala, gli uccelli tacciono.'],[27,31.4,'Sul fiume Halys i soldati vedono il giorno farsi notte. Lasciano le armi, e fanno la pace.']],
   battute:[[16,19.4,'personaggio','Non avere paura. Il cielo non è arrabbiato: segue le sue regole.'],[19.7,22.4,'ragazzo','E lei… le sa leggere?'],[22.7,25.6,'personaggio','Si possono imparare. Basta guardare, e contare.']],
   citazione:{t0:31.7,t1:37.6,testo:'Mentre combattevano, il giorno all’improvviso divenne notte. Questo cambiamento del giorno Talete di Mileto lo aveva annunciato agli Ioni, fissandone il termine proprio nell’anno in cui avvenne.',fonte:'Erodoto, Storie, I, 74 (traduzione libera)'}},

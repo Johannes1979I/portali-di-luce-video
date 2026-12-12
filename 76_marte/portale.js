@@ -2,13 +2,14 @@
    Con il cameo di padre Angelo Secchi (STILE.md § 8 bis, Parte VIII): lo spettro della luce delle stelle che si apre come un arcobaleno. */
 window.PORTALE={
 n:'76',nome:'Marte',costellazione:'Costellazione del Toro',distanza:'≈ 6 minuti luce',scatto:'gennaio 2023',scattoAnno:2023,
+clip:{file:'../asset/76/scena.mp4',audio:'../asset/76/ambiente.m4a',x:[.45,.65]},
 asset:'../asset/76/',fuoco:[.46,.455],zoom:3,spegni:false,
 sottotitolo:'Il pianeta rosso. Un astronomo italiano lo disegnò con i suoi «canali», e il mondo cominciò a sognare i marziani.',
 stelle:['Marte al telescopio: un disco arancione, con macchie più scure.','Il suo colore viene dalla ruggine: le rocce e la polvere di Marte sono piene di ossido di ferro.'],
 anniFa:6/525960,luce:{n:6,unita:'minuti',testo:'6 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'settembre 1877',arrivo:'Schiaparelli disegna i «canali» di Marte',etichettaArrivo:'La luce di Marte parte',
-dove:{tipo:'mappa',box:[6.6,44.0,13.6,47.0],punto:[9.188,45.472],etichetta:'qui: Milano, la Specola di Brera',titolo:'Dove siamo',nota:'È l’Italia unita da pochi anni.',nomi:[['Torino',7.68,45.07,'#3b2a1a'],['Venezia',12.34,45.44,'#3b2a1a'],['Alpi',9.4,46.5,'#3b2a1a']]},
-capScena:'I canali di Marte',epoca:'settembre 1877 · Milano, Brera',
-didascalie:['Milano, settembre 1877. Marte è vicinissimo alla Terra. Dalla Specola di Brera Giovanni Schiaparelli lo disegna notte dopo notte.','Sulla sua mappa dà i nomi a mari e terre, e segna delle righe sottili che chiama «canali».','In inglese diventano «canals», canali scavati: molti cominciano a immaginare i marziani. Erano illusioni dell’occhio, ma i nomi di Schiaparelli si usano ancora.'],
+dove:{tipo:'mappa',box:[9.2,40.2,16.2,43.8],punto:[12.48,41.899],etichetta:'qui: Roma, Sant’Ignazio',titolo:'Dove siamo',nota:'È l’Italia unita da pochi anni.',nomi:[['Tirreno',11.3,41.1,'#bfe3ff'],['Adriatico',15,42.8,'#bfe3ff'],['Appennini',13.6,42.3,'#3b2a1a']]},
+capScena:'L’Ave Maria sul tetto',epoca:'settembre 1877 · Roma, Sant’Ignazio',
+didascalie:['Roma, settembre 1877. Marte è vicinissimo alla Terra. Padre Angelo Secchi lo osserva dal tetto della chiesa di Sant’Ignazio, dove la cupola non fu mai costruita.','In quelle stesse notti, a Milano, Giovanni Schiaparelli disegna su Marte delle righe sottili. Le chiama «canali», una parola che Secchi aveva usato quasi vent’anni prima.','In inglese diventano «canals», canali scavati, e molti cominciano a immaginare i marziani. Poi suonano le campane della sera e padre Secchi si toglie la berretta.'],
 incontro:{durata:28,momento:10,capitolo:'Leggere la luce',epoca:'Roma · 1877 · padre Angelo Secchi, 59 anni',
   didascalie:[[1.8,8.6,'A Roma, sul tetto della chiesa di Sant’Ignazio, il gesuita Angelo Secchi fa passare la luce delle stelle in un prisma. La luce si apre come un arcobaleno, con tante righe scure.']],
   battute:[[11.2,14.8,'personaggio','Ogni riga è una lettera. La luce ci dice di che cosa sono fatte le stelle.'],[15.1,18.6,'ragazzo','Allora anche la luce si legge. È un libro.'],[18.9,22.4,'personaggio','Sì. Ma piano: una riga alla volta.']],

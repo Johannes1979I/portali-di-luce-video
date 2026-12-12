@@ -2,6 +2,7 @@
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): la cella, il cielo che si apre, la Filosofia; Lux torna. */
 window.PORTALE={
 n:'57',nome:'IC 405 Stella Fiammeggiante',costellazione:'Costellazione dell’Auriga',distanza:'≈ 1.500 anni luce',scatto:'25 maggio 2024',scattoAnno:2024,
+clip:{file:'../asset/57/scena.mp4',audio:'../asset/57/ambiente.m4a',x:[.4,.72]},
 asset:'../asset/57/',fuoco:[.57,.419],zoom:2,
 sottotitolo:'Dalla Stella Fiammeggiante a una prigione di Pavia, dove un uomo che ha perso tutto scrive guardando le stelle.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Stella Fiammeggiante: una stella velocissima, fuggita da Orione, che accende la nube di gas che attraversa.'],
@@ -9,7 +10,7 @@ anniFa:1500,arrivo:'Pavia: la luce della Stella Fiammeggiante parte',etichettaAr
 dove:{tipo:'mappa',box:[7.8,44.4,10.6,46.2],punto:[9.16,45.19],etichetta:'qui: Pavia',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Ticino',8.8,45.5,'#bfe3ff'],['Po',9.6,45.05,'#bfe3ff'],['Milano',9.19,45.46,'#3b2a1a']]},
 capScena:'Pavia',epoca:'524 · Pavia',
 didascalie:['Pavia, anno 524. L’Italia è un regno dei Goti, e il re è Teodorico. Severino Boezio è stato il suo uomo più importante.','Accusato di tradimento, Boezio ha perso tutto: la carica, la casa, la libertà. In prigione aspetta la condanna.','In cella scrive un libro: la Consolazione della Filosofia. Sarà uno dei libri più letti di tutto il Medioevo.'],
-incontro:{durata:46,momento:14,capitolo:'La consolazione',epoca:'524 · Boezio in prigione',rintocchi:[9,27.5],
+incontro:{clip:[{file:'../asset/57/scena2.mp4',audio:'../asset/57/ambiente2.m4a',x:[.5,.6]},{file:'../asset/57/scena3.mp4',audio:'../asset/57/ambiente3.m4a',x:[.4,.55],da:25.2}],durata:46,momento:14,capitolo:'La consolazione',epoca:'524 · Boezio in prigione',rintocchi:[9,27.5],
   didascalie:[[.6,6.4,'Nel libro, a Boezio che piange appare una donna luminosa: la Filosofia. Sulla sua veste ci sono due lettere, Π e Θ, unite da una scala.'],[7,12.6,'Lei non apre la porta della prigione. Apre il cielo.'],[26,30.8,'Lux è vicina. Non spiega: questa volta fa una domanda.']],
   battute:[[14.6,17.8,'lux','Secondo te, che cosa lo tiene libero?'],[18.1,21.8,'ragazzo','Quello che guarda. Non glielo possono togliere.'],[22.1,25.6,'ragazzo','E scrive, perché qualcuno lo ricordi. Dopo.'],[42.4,45.6,'lux','Lo scriveva qui. Senza sapere se qualcuno l’avrebbe mai letto.']],
   citazione:{t0:35.4,t1:41.2,testo:'O creatore del cielo pieno di stelle, che dal tuo trono eterno fai girare il cielo veloce e dai agli astri la loro legge…',fonte:'Boezio, La consolazione della filosofia, I, 5 (traduzione libera)'}},

@@ -93,12 +93,12 @@ function drawClip(t){const vw=vid.videoWidth,vh=vid.videoHeight,ar=W/H,q=cl((t-C
   g.drawImage(vid,cl(fx*vw-sw/2,0,vw-sw),cl((CL.y==null?.5:CL.y)*vh-sh/2,0,vh-sh),sw,sh,0,0,W,H)}
 
 /* ---------- clip successive ----------
-   P.clip.poi=[{file,audio,x,da}]        altre clip dentro la scena; «da» = secondi dall'inizio della scena (0–21)
-   P.incontro.clip={…} o [{…,da}]        clip dell'incontro; «da» = secondi dall'inizio dell'incontro (la prima parte da 0)
+   P.clip.poi=[{file,audio,x,da,epoca}]  altre clip dentro la scena («epoca» cambia la data scritta sotto); «da» = secondi dall'inizio della scena (0–21)
+   P.incontro.clip={…} o [{…,da}]        clip dell'incontro; «da» = secondi dall'inizio dell'incontro (la prima di solito parte da 0: se ha «da», prima si vede l'incontro disegnato)
    Ognuna entra in dissolvenza e, quando finisce, resta sull'ultimo fotogramma finché non arriva la successiva. */
 const lista=v=>v?[].concat(v):[],CX=[];
-lista(CL&&CL.poi).forEach((c,i,a)=>CX.push({...c,atto:0,da:31+c.da,a:a[i+1]?32.6+a[i+1].da:(IN?52.6:53.2)}));
-lista(CL&&IN&&IN.clip).forEach((c,i,a)=>CX.push({...c,atto:1,da:i?51+(c.da||0):50.4,a:a[i+1]?52.8+a[i+1].da:53.4+E}));
+lista(CL&&CL.poi).forEach((c,i,a)=>CX.push({...c,atto:0,da:31+c.da,a:a[i+1]?32.6+a[i+1].da:(IN?52.6:999)}));
+lista(CL&&IN&&IN.clip).forEach((c,i,a)=>CX.push({...c,atto:1,da:i||c.da?51+(c.da||0):50.4,a:a[i+1]?52.8+a[i+1].da:53.4+E}));
 const XIN=CX.filter(c=>c.atto);let xIn=null;
 CX.forEach(c=>{const v=c.v=document.createElement('video');v.muted=v.defaultMuted=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.src=c.file;const r=()=>{if(!playing&&inte(T)>c.da-.5)render(T)};v.addEventListener('seeked',r);v.addEventListener('loadeddata',r)});
 function syncX(t){for(const c of CX){const v=c.v;if(t<c.da-.2||t>c.a+.2){if(!v.paused&&v.primed!==1)v.pause();if(t<c.da-.2&&v.readyState>1&&v.currentTime>.05&&v.primed!==1)v.currentTime=0;continue}
@@ -116,7 +116,7 @@ function scene(t){clipSync(t);const a=sm(30.7,31.6,t);if(a<=0)return;if(clipOn==
   const fs=Math.min(H*.036,W*.04),cw=W<H?W*.88:W*.5;(P.didascalie||[]).forEach((c,i)=>{const t0=33+i*6.2,al=win(t,t0,t0+5.8,.7,.7);if(al<=0)return;g.font=`400 ${fs}px ${SANS}`;k.wrap(c,cw).forEach((l,j)=>k.text(l,W*.05,H*.15+j*fs*1.45,`400 ${fs}px ${SANS}`,'#f4f1ea',al))})}
 function sceneClip(t,a){g.save();g.globalAlpha=a;drawClip(t);g.restore();drawX(t,0);
   const al0=win(t,32.6,51.2,.8,.8),fs=Math.min(H*.036,W*.04);if(al0>0){g.save();g.globalAlpha=al0*.8;const gr=g.createLinearGradient(0,H*.66,0,H);gr.addColorStop(0,'rgba(3,3,10,0)');gr.addColorStop(.55,'rgba(3,3,10,.6)');gr.addColorStop(1,'rgba(3,3,10,.88)');g.fillStyle=gr;g.fillRect(0,H*.66,W,H*.34);g.restore()}
-  (P.didascalie||[]).forEach((c,i)=>{const t0=33+i*6.1,al=win(t,t0,t0+5.8,.7,.7);if(al<=0)return;g.font=`400 ${fs}px ${SANS}`;const ls=k.wrap(c,W*.86),y0=H*.935-(ls.length-1)*fs*1.4;k.text(P.epoca,W/2,y0-fs*1.65,`600 ${H*.025}px ${SANS}`,'#8fd3ff',al,'center');ls.forEach((l,j)=>k.text(l,W/2,y0+j*fs*1.4,`400 ${fs}px ${SANS}`,'#f4f1ea',al,'center'))})}
+  const ep=CX.reduce((v,c)=>!c.atto&&c.epoca&&t>=c.da?c.epoca:v,P.epoca);(P.didascalie||[]).forEach((c,i)=>{const t0=33+i*6.1,al=win(t,t0,t0+5.8,.7,.7);if(al<=0)return;g.font=`400 ${fs}px ${SANS}`;const ls=k.wrap(c,W*.86),y0=H*.935-(ls.length-1)*fs*1.4;k.text(ep,W/2,y0-fs*1.65,`600 ${H*.025}px ${SANS}`,'#8fd3ff',al,'center');ls.forEach((l,j)=>k.text(l,W/2,y0+j*fs*1.4,`400 ${fs}px ${SANS}`,'#f4f1ea',al,'center'))})}
 function ending(t){const d=sm(51.3,53,t)*.62+sm(56.2,57.6,t)*.38;if(d>0){g.fillStyle=`rgba(3,3,10,${d})`;g.fillRect(0,0,W,H)}
   const q1=win(t,51.8,56.6,.8,.7),q2=win(t,53.4,56.6,.8,.7),fs=Math.min(H*.058,W*.042);
   const line=(s,y,col,al)=>{g.font=`italic 400 ${fs}px ${SERIF}`;k.wrap(s,W*.9).forEach((l,i,arr)=>k.text(l,W/2,y+(i-(arr.length-1)/2)*fs*1.15,`italic 400 ${fs}px ${SERIF}`,col,al,'center'))};
@@ -134,7 +134,10 @@ function parole(it){const bs=Math.min(H*.044,W*.034);(IN.battute||[]).forEach(([
   const Q=IN.citazione;if(Q){const al=win(it,Q.t0,Q.t1,1.2,1.2);if(al>0){g.fillStyle=`rgba(3,3,10,${.72*al})`;g.fillRect(0,0,W,H);const qs=Math.min(H*.05,W*.04);g.font=`italic 400 ${qs}px ${SERIF}`;const ls=k.wrap('«'+Q.testo+'»',W*.78);const y0=H*.46-(ls.length-1)*qs*.62;
     ls.forEach((l,j)=>k.text(l,W/2,y0+j*qs*1.25,`italic 400 ${qs}px ${SERIF}`,'#f4f1ea',al,'center'));k.text(Q.fonte,W/2,y0+ls.length*qs*1.25+H*.04,`600 ${H*.028}px ${SANS}`,'#ffd27a',al,'center')}}}
 /* l'incontro con le clip: le didascalie stanno in basso, al centro, come nella scena */
-function incontroClip(t){const it=t-51;drawX(t,1);const fs=Math.min(H*.036,W*.04);
+function incontroClip(t){const it=t-51;
+  /* se la prima clip non parte da 0, fino ad allora si vede l'incontro disegnato */
+  if(S.incontro&&XIN[0].da>51&&t<XIN[0].da+1.8){g.save();g.globalAlpha=sm(50.6,52.4,t);S.incontro(k,t,it,f=>lerp(.015,-.015,cl(it/E))*W*f);g.restore()}
+  drawX(t,1);const fs=Math.min(H*.036,W*.04);
   (IN.didascalie||[]).forEach(([t0,t1,c])=>{const al=win(it,t0,t1,.7,.7);if(al<=0)return;g.save();g.globalAlpha=al*.8;const gr=g.createLinearGradient(0,H*.66,0,H);gr.addColorStop(0,'rgba(3,3,10,0)');gr.addColorStop(.55,'rgba(3,3,10,.6)');gr.addColorStop(1,'rgba(3,3,10,.88)');g.fillStyle=gr;g.fillRect(0,H*.66,W,H*.34);g.restore();
     g.font=`400 ${fs}px ${SANS}`;const ls=k.wrap(c,W*.86),y0=H*.935-(ls.length-1)*fs*1.4;k.text(IN.epoca||P.epoca,W/2,y0-fs*1.65,`600 ${H*.025}px ${SANS}`,'#8fd3ff',al,'center');ls.forEach((l,j)=>k.text(l,W/2,y0+j*fs*1.4,`400 ${fs}px ${SANS}`,'#f4f1ea',al,'center'))});
   parole(it)}

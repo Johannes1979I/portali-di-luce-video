@@ -2,6 +2,7 @@
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): c'è l'atto in più, l'incontro. */
 window.PORTALE={
 n:'66',nome:'M45 Pleiadi',costellazione:'Costellazione del Toro',distanza:'≈ 444 anni luce',scatto:'12 novembre 2025',scattoAnno:2025,
+clip:{file:'../asset/66/scena.mp4',audio:'../asset/66/ambiente.m4a',x:[.45,.65]},
 asset:'../asset/66/',fuoco:[.5,.493],zoom:1.9,spegni:false,
 sottotitolo:'La luce delle Pleiadi parte da Pisa nel novembre 1581. Sui gradini del Duomo c’è un ragazzo di 17 anni: Galileo.',
 stelle:['Le Pleiadi sono vicine: a occhio nudo se ne vedono sei o sette.','Nella foto sono centinaia, avvolte da una nube di polvere che riflette la loro luce azzurra.'],
@@ -9,7 +10,7 @@ anniFa:444,dataArrivo:'12 novembre 1581',arrivo:'Pisa: Galileo ha 17 anni',etich
 dove:{tipo:'mappa',box:[6.2,40.8,15.8,46.4],punto:[10.396,43.723],etichetta:'qui: Pisa, piazza del Duomo',titolo:'Dove siamo',nota:'Siamo in Toscana, nel Granducato dei Medici.',nomi:[['Tirreno',10.6,41.6,'#bfe3ff'],['Firenze',11.9,43.25,'#3b2a1a']]},
 capScena:'Pisa, 1581',epoca:'Pisa · novembre 1581',
 didascalie:['Pisa, 2 novembre 1581: nel Duomo si dice la Messa dei morti. In fondo, uno studente di 17 anni guarda una lampada che oscilla e conta i battiti del suo polso.','Per noi è il 12 novembre: in Italia il calendario è dieci giorni indietro. Fra un anno il papa li toglierà.','La sera lo stesso ragazzo è sui gradini del Duomo, con una lanterna e un libro, e guarda le Pleiadi. Si chiama Galileo Galilei.'],
-incontro:{durata:34,momento:14,capitolo:'L’incontro',epoca:'Pisa · novembre 1581 · Galileo Galilei, 17 anni',
+incontro:{clip:[{file:'../asset/66/scena2.mp4',audio:'../asset/66/ambiente2.m4a',x:.55},{file:'../asset/66/scena3.mp4',audio:'../asset/66/ambiente3.m4a',x:[.5,.6],da:17.6}],durata:34,momento:14,capitolo:'L’incontro',epoca:'Pisa · novembre 1581 · Galileo Galilei, 17 anni',
   didascalie:[[2.4,8.4,'A occhio nudo le Pleiadi sono sei o sette stelle. Nel 1610, con il suo cannocchiale, Galileo ne disegnerà 36.'],[8.7,13.2,'Nella fotografia di questo libro sono centinaia.']],
   battute:[[15.4,18.4,'personaggio','Sono sette.'],[18.7,21.6,'ragazzo','Tu… tu mi vedi?'],[21.9,27,'personaggio','Bisogna guardare a lungo una cosa sola. Allora ti dice il suo segreto.']],
   citazione:{t0:27.4,t1:33.6,testo:'La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi a gli occhi (io dico l’universo), ma non si può intendere se prima non s’impara a intender la lingua, e conoscer i caratteri, ne’ quali è scritto.',fonte:'Galileo Galilei, Il Saggiatore, 1623'}},

@@ -3,6 +3,7 @@
    la freccia arriva, il tempo si ferma un attimo prima del peggio, poi cinquemila anni di neve e il ritrovamento del 1991. */
 window.PORTALE={
 n:'42',nome:'NGC 2237 Nebulosa Rosetta',costellazione:'Costellazione dell’Unicorno',distanza:'≈ 5.200 anni luce',scatto:'12 gennaio 2026',scattoAnno:2026,
+clip:{file:'../asset/42/scena.mp4',audio:'../asset/42/ambiente.m4a',x:[.3,.7]},
 asset:'../asset/42/',fuoco:[.535,.474],zoom:2,
 sottotitolo:'Dalla Nebulosa Rosetta a un valico delle Alpi, a più di tremila metri. Un uomo sale verso il ghiacciaio. Lo conosceremo come Ötzi.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Rosetta: un fiore di gas acceso, con al centro un ammasso di stelle giovani che lo svuota con il suo vento.'],
@@ -10,7 +11,7 @@ anniFa:5200,arrivo:'Sulle Alpi: è il tempo di Ötzi',etichettaArrivo:'La luce d
 dove:{tipo:'mappa',box:[9.4,45.7,12.8,47.7],punto:[10.84,46.78],etichetta:'qui: Giogo di Tisa, Similaun (3.210 m)',titolo:'Dove siamo',nota:'Oggi qui passa il confine tra Italia e Austria.',nomi:[['Bolzano',11.35,46.42,'#3b2a1a'],['Austria',11.6,47.35,'#3b2a1a'],['Italia',10.3,46.15,'#3b2a1a']]},
 capScena:'Il valico',epoca:'circa 3.200 a.C. · Similaun',
 didascalie:['Primavera, circa 5.200 anni fa. Un uomo sale verso un valico delle Alpi, a più di tremila metri. Ha circa 45 anni.','Ha un’ascia di rame, un arco più alto di lui, una faretra con le frecce e l’occorrente per il fuoco. Le scarpe sono imbottite di fieno.','Il suo nome non lo sappiamo. Noi lo chiamiamo Ötzi. È una persona, non una data.'],
-incontro:{durata:36,momento:10.3,capitolo:'Il silenzio',epoca:'circa 3.200 a.C. · Similaun',
+incontro:{clip:[{file:'../asset/42/scena4.mp4',audio:'../asset/42/ambiente4.m4a',x:[.35,.6]},{file:'../asset/42/scena2.mp4',audio:'../asset/42/ambiente2.m4a',x:.45,da:8.6},{file:'../asset/42/scena3.mp4',audio:'../asset/42/ambiente3.m4a',x:[.3,.7],da:26.4}],durata:36,momento:10.3,capitolo:'Il silenzio',epoca:'circa 3.200 a.C. · Similaun',
   didascalie:[[1,7,'Si ferma tra le rocce, al riparo dal vento, a mangiare. Non si accorge di nessuno.'],[17.8,23.6,'La neve lo copre. Poi il ghiaccio. Per più di cinquemila anni nessuno sa che è lì.'],[27.4,34,'19 settembre 1991: due escursionisti lo trovano nel ghiaccio che si scioglie. Oggi riposa a Bolzano, nel Museo archeologico dell’Alto Adige.']],
   battute:[[9.3,11.6,'ragazzo','No! Attento!'],[12.2,15.6,'ragazzo','Se c’è qualcuno… perché non lo salva?']]},
 frase:['«Non è un gioco. Non c’è il respawn.»','Lux non risponde. Gli resta accanto, in silenzio.'],pagina:'340',capitolo:'Portale 42',

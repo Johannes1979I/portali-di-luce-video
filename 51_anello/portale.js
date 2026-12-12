@@ -2,6 +2,7 @@
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): il monocordo e la musica delle sfere, con note vere. */
 window.PORTALE={
 n:'51',nome:'M57 Nebulosa Anello',costellazione:'Costellazione della Lira',distanza:'≈ 2.560 anni luce (stima incerta)',scatto:'8 agosto 2026',scattoAnno:2026,
+clip:{file:'../asset/51/scena.mp4',audio:'../asset/51/ambiente.m4a',x:[.45,.5]},
 asset:'../asset/51/',fuoco:[.495,.496],zoom:2.4,
 sottotitolo:'Dalla nebulosa Anello, nella Lira, alla costa del Cilento, dove arrivano navi greche. E poco più a sud, Pitagora fa suonare il cielo.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta l’Anello: il guscio di gas soffiato via da una stella alla fine della sua vita. Sta nella Lira, la costellazione di uno strumento musicale.'],
@@ -9,7 +10,7 @@ anniFa:2560,arrivo:'Velia: la luce dell’Anello parte',etichettaArrivo:'La luce
 dove:{tipo:'mappa',box:[13.6,38.3,18.4,41.4],punto:[15.15,40.16],etichetta:'qui: Velia (Cilento)',titolo:'Dove siamo',nota:'Sono le coste di oggi. Più a sud c’è Crotone, la città di Pitagora.',nomi:[['Tirreno',14.2,39.2,'#bfe3ff'],['Crotone',17.12,39.08,'#3b2a1a'],['Ionio',17.6,38.6,'#bfe3ff']]},
 capScena:'Le navi dei Focei',epoca:'circa 545 a.C. · Cilento',
 didascalie:['I Persiani conquistano la Ionia. Gli abitanti di Focea caricano tutto sulle navi e partono verso occidente.','Dopo anni di viaggio approdano sulla costa del Cilento e fondano una città: Elea, che i Romani chiameranno Velia.','A Elea nascerà Parmenide, uno dei più grandi filosofi greci. E pochi anni dopo, più a sud, a Crotone, arriva Pitagora.'],
-incontro:{durata:38,momento:17,capitolo:'La musica delle sfere',epoca:'circa 530 a.C. · Pitagora a Crotone',rintocchi:[],
+incontro:{clip:[{file:'../asset/51/scena2.mp4',audio:'../asset/51/ambiente2.m4a',x:[.6,.65]},{file:'../asset/51/scena3.mp4',audio:'../asset/51/ambiente3.m4a',x:.5,da:16.8}],durata:38,momento:17,capitolo:'La musica delle sfere',epoca:'circa 530 a.C. · Pitagora a Crotone',rintocchi:[],
   note:[[2,196],[4.2,392],[6.4,294],[8.6,261.6],[10.8,196,.06],[11.7,220.5,.06],[12.6,248,.06],[13.5,261.6,.06],[14.4,294,.06],[15.3,330.8,.06],[16.2,372.1,.06],[27,98,.05,6],[27.05,196,.05,6],[27.1,294,.05,6],[27.15,392,.05,6]],
   didascalie:[[.6,5.4,'Qualche anno dopo, a Crotone. Pitagora tende una corda su una cassa di legno: è il monocordo.'],[5.6,10.3,'Metà corda: l’ottava. Due terzi: la quinta. Tre quarti: la quarta. Le note belle nascono da numeri semplici.'],[10.5,16.4,'Allora, pensa, anche i pianeti che girano nel cielo devono suonare. È la «musica delle sfere».'],[27.8,31.8,'Per Pitagora e i suoi allievi il mondo è ordine e numero. Lo chiamano «cosmo»: ordine, e bellezza.']],
   battute:[[17.6,20.4,'personaggio','La senti? Tutto il cielo suona.'],[20.7,23,'ragazzo','Io sento solo il vento.'],[23.3,26.6,'personaggio','Perché ascolti con le orecchie. Prova con i numeri.']],

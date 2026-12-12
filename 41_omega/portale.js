@@ -1,6 +1,7 @@
 /* Portale 41 · M17 Nebulosa Omega → Età del rame (≈ 3.500 a.C.): la ruota */
 window.PORTALE={
 n:'41',nome:'M17 Nebulosa Omega',costellazione:'Costellazione del Sagittario',distanza:'≈ 5.500 anni luce',scatto:'data da verificare',scattoAnno:2025,
+clip:{file:'../asset/41/scena.mp4',audio:'../asset/41/ambiente.m4a',x:[.35,.72]},
 asset:'../asset/41/',fuoco:[.47,.481],zoom:2,
 sottotitolo:'Dalla Nebulosa Omega a una pianura d’Europa, dove passa un carro su ruote di legno. Una delle invenzioni più importanti di sempre.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Nebulosa Omega, detta anche Cigno: una delle nubi più luminose dove nascono stelle nella nostra galassia.'],

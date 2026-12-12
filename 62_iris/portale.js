@@ -1,6 +1,7 @@
 /* Portale 62 · NGC 7023 Nebulosa Iris → 28 aprile 726: la laguna veneta e il primo doge */
 window.PORTALE={
 n:'62',nome:'NGC 7023 Nebulosa Iris',costellazione:'Costellazione di Cefeo',distanza:'≈ 1.300 anni luce',scatto:'28 aprile 2026',scattoAnno:2026,
+clip:{file:'../asset/62/scena.mp4',audio:'../asset/62/ambiente.m4a',x:[.45,.7]},
 asset:'../asset/62/',fuoco:[.505,.526],zoom:2,
 sottotitolo:'Dalla nebulosa Iris alla laguna di Venezia, dove la gente delle isole sceglie il suo primo capo.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta l’Iris: una nube di polvere azzurra che riflette la luce di una stella vicina, come un fiore che si apre.'],

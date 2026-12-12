@@ -2,6 +2,7 @@
    La bambina indica la cometa. Poi la tempesta del Rumore; Rigel si mette accanto a lei, alza il braccio e dice «Adesso.» (capitolo XIX). */
 window.PORTALE={
 n:'79',nome:'Cometa C/2022 E3 (ZTF)',costellazione:'Costellazione della Giraffa',distanza:'≈ 2,5 minuti luce',scatto:'25 gennaio 2023',scattoAnno:2023,
+clip:{file:'../asset/79/scena.mp4',audio:'../asset/79/ambiente.m4a',x:[.3,.5]},
 asset:'../asset/79/',fuoco:[.455,.437],zoom:2,spegni:false,
 sottotitolo:'La cometa verde del 2023. L’ultima volta che era passata, sulla Terra c’erano i Neanderthal.',
 stelle:['La cometa ZTF: una chioma verde smeraldo e una coda sottile verso sinistra.','Per fotografarla bisogna inseguirla: si muove tra le stelle anche in pochi minuti.'],
@@ -9,7 +10,7 @@ anniFa:2.5/525960,luce:{n:2.5,unita:'minuti',testo:'2,5 minuti',nota:'prima dell
 dove:{tipo:'mappa',box:[11.6,40.8,14.2,42.2],punto:[13.08,41.23],etichetta:'qui: il Circeo, la grotta sul mare',titolo:'Dove siamo',nota:'Allora il mare era più basso e la costa più lontana.',nomi:[['Tirreno',12.6,41.05,'#bfe3ff'],['Roma',12.5,41.9,'#3b2a1a']]},
 capScena:'La cometa dei Neanderthal',epoca:'circa 50.000 anni fa · Italia',
 didascalie:['Gennaio 2023: la cometa ZTF passa vicino alla Terra, verde come uno smeraldo.','L’ultima volta che era passata, circa 50.000 anni fa, in Italia vivevano i Neanderthal.','Davanti al fuoco, una bambina di quattro anni alza gli occhi ed indica il cielo.'],
-incontro:{durata:30,momento:16,capitolo:'La tempesta',epoca:'circa 50.000 anni fa · adesso',
+incontro:{clip:[{file:'../asset/79/scena2.mp4',audio:'../asset/79/ambiente2.m4a',x:[.4,.5]},{file:'../asset/79/scena3.mp4',audio:'../asset/79/ambiente3.m4a',x:[.6,.5],da:15.6}],durata:30,momento:16,capitolo:'La tempesta',epoca:'circa 50.000 anni fa · adesso',
   didascalie:[[.8,6,'Il Rumore sale dal mare, alto quanto il cielo. Si mangia le stelle, il fuoco, i volti.'],[6.4,11.2,'La bambina è rimasta con il braccio alzato, ad indicare un punto dove non c’è più niente.'],[11.5,15.8,'Rigel si mette accanto a lei ed alza il braccio anche lui.']],
   battute:[[16.2,19.4,'ragazzo','Adesso.'],[20.6,23.6,'ragazzo','Che cosa ho fatto?'],[24,28.6,'lux','Hai guardato dove guardava lei.']]},
 frase:['«L’hanno vista anche loro.»','«Ed adesso l’avete vista voi. È lo stesso cielo.»'],pagina:'718',capitolo:'Portale 79',

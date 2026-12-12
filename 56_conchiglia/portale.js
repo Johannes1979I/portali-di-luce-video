@@ -2,6 +2,7 @@
    Poi l'atto del Rumore: il ragazzo scorre le pagine troppo in fretta e resta intrappolato tra i fotogrammi. Lux sparisce. */
 window.PORTALE={
 n:'56',nome:'Sh2-119 Conchiglia',costellazione:'Costellazione del Cigno',distanza:'≈ 1.946 anni luce (stima incerta)',scatto:'16 ottobre 2025',scattoAnno:2025,
+clip:{file:'../asset/56/scena.mp4',audio:'../asset/56/ambiente.m4a',x:[.3,.7]},
 asset:'../asset/56/',fuoco:[.5,.489],zoom:2,
 sottotitolo:'Dalla nebulosa Conchiglia al golfo di Napoli, il giorno in cui il Vesuvio si risveglia.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta Sh2-119: una grande nube di gas rosso nel Cigno, accesa da una sola stella caldissima.'],
@@ -9,7 +10,7 @@ anniFa:1946,dataArrivo:'ottobre 79 d.C.',arrivo:'L’eruzione del Vesuvio',etich
 dove:{tipo:'mappa',box:[13.4,40.2,15.2,41.3],punto:[14.08,40.79],etichetta:'qui: Capo Miseno',titolo:'Dove siamo',nota:'Sono le coste di oggi. Di fronte, il Vesuvio; ai suoi piedi Pompei ed Ercolano.',nomi:[['Vesuvio',14.43,40.82,'#3b2a1a'],['Pompei',14.49,40.75,'#3b2a1a'],['golfo di Napoli',14.2,40.66,'#bfe3ff']]},
 capScena:'Il Vesuvio',epoca:'ottobre 79 d.C. · Capo Miseno',
 didascalie:['Capo Miseno, sul golfo di Napoli. All’una del pomeriggio una nube enorme si alza dal Vesuvio. Nessuno sa che è un vulcano.','Plinio il Vecchio, comandante della flotta e grande naturalista, salpa con le navi per salvare chi vive sulla costa. Non tornerà.','Suo nipote, Plinio il Giovane, ha diciassette anni. Resta a Miseno e, anni dopo, racconterà tutto in due lettere.'],
-incontro:{durata:30,momento:9,capitolo:'Tra i fotogrammi',epoca:'ottobre 79 d.C. · e poi?',rintocchi:[],
+incontro:{clip:[{file:'../asset/56/scena2.mp4',audio:'../asset/56/ambiente2.m4a',x:.5},{file:'../asset/56/scena3.mp4',audio:'../asset/56/ambiente3.m4a',x:.5,da:14}],durata:30,momento:9,capitolo:'Tra i fotogrammi',epoca:'ottobre 79 d.C. · e poi?',rintocchi:[],
   didascalie:[[.6,5.4,'Le pagine girano da sole, sempre più in fretta: il ghiaccio, il pozzo, Betlemme. Tutto grigio, nessuno ha più la faccia.']],
   battute:[[5.6,8.6,'ragazzo','Fermati… fermati!'],[14.6,17.4,'ragazzo','Nonna?']],
   citazione:{t0:22,t1:29.4,testo:'Una nube si alzava dal monte. Nessun albero l’avrebbe disegnata meglio di un pino: saliva dritta come un tronco altissimo e poi si allargava in rami.',fonte:'Plinio il Giovane, Lettere, VI, 16 (traduzione libera)'}},

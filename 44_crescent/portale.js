@@ -1,6 +1,7 @@
 /* Portale 44 · NGC 6888 Crescent → circa 3.000 a.C.: il primo cerchio di Stonehenge */
 window.PORTALE={
 n:'44',nome:'NGC 6888 Nebulosa Crescent',costellazione:'Costellazione del Cigno',distanza:'≈ 5.000 anni luce',scatto:'26 luglio 2026',scattoAnno:2026,
+clip:{file:'../asset/44/scena.mp4',audio:'../asset/44/ambiente.m4a',x:.48},
 asset:'../asset/44/',fuoco:[.5,.5],zoom:2.2,
 sottotitolo:'Dalla Nebulosa Crescent a una pianura dell’Inghilterra, dove si scava il primo cerchio di Stonehenge.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Crescent: un guscio di gas soffiato da una stella gigante che sta per esplodere.'],

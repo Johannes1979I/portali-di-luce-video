@@ -2,6 +2,7 @@
    Video «spettacolare» (Galileo, STILE.md § 8 bis): le «orecchie» di Saturno che diventano l'anello, poi la divisione di Cassini. */
 window.PORTALE={
 n:'72',nome:'Saturno',costellazione:'Costellazione del Capricorno',distanza:'≈ 74 minuti luce',scatto:'settembre 2022',scattoAnno:2022,
+clip:{file:'../asset/72/scena.mp4',audio:'../asset/72/ambiente.m4a',x:[.4,.55]},
 asset:'../asset/72/',fuoco:[.54,.547],zoom:3.2,spegni:false,
 sottotitolo:'Il pianeta con l’anello. Il primo a vederlo, Galileo, non capì che cosa fosse.',
 stelle:['Saturno con il suo anello, fotografato con il telescopio: un disco giallo e un anello sottile intorno.','Quattrocento anni fa, con un cannocchiale piccolo, l’anello sembrava un’altra cosa.'],
@@ -9,7 +10,7 @@ anniFa:74/525960,luce:{n:74,unita:'minuti',testo:'74 minuti',nota:'prima dello s
 dove:{tipo:'mappa',box:[10.6,44.7,13.2,46.0],punto:[11.873,45.4],etichetta:'qui: Padova, la casa di Galileo',titolo:'Dove siamo',nota:'Padova fa parte della Repubblica di Venezia.',nomi:[['Venezia',12.34,45.44,'#3b2a1a'],['Adriatico',12.75,45.05,'#bfe3ff'],['Colli Euganei',11.68,45.3,'#3b2a1a']]},
 capScena:'Le orecchie di Saturno',epoca:'luglio 1610 · Padova',
 didascalie:['Luglio 1610, Padova. Galileo punta il cannocchiale su Saturno e vede una cosa strana: tre stelle attaccate, una grande e due piccole ai lati.','Per non farsi rubare la scoperta la scrive in un anagramma, una frase con le lettere mescolate. Poi la svela: «Ho osservato il pianeta più alto triplo».','Nel 1659 Huygens capisce che è un anello. Nel 1675 l’italiano Cassini, a Parigi, vede che l’anello ha una riga scura: la «divisione di Cassini».'],
-incontro:{durata:28,momento:10,capitolo:'Il pianeta triplo',epoca:'Padova · estate 1610 · Galileo Galilei, 46 anni',
+incontro:{clip:[{file:'../asset/72/scena2.mp4',audio:'../asset/72/ambiente2.m4a',x:[.6,.65]}],durata:28,momento:10,capitolo:'Il pianeta triplo',epoca:'Padova · estate 1610 · Galileo Galilei, 46 anni',
   didascalie:[[2.2,8.6,'Nel cannocchiale di Galileo l’anello appare come due «orecchie». Con un telescopio più grande diventa quello che è: un anello sottile, fatto di ghiaccio e polvere.']],
   battute:[[11.4,15,'personaggio','Tre corpi. Uno grande in mezzo e due piccoli che quasi lo toccano…'],[15.3,18.8,'ragazzo','Non sono tre. È un anello.'],[19.1,22.4,'lux','Lo capirà un olandese, tra cinquant’anni.']],
   citazione:{t0:22.8,t1:27.6,testo:'La stella di Saturno non è una sola, ma un composto di 3, le quali quasi si toccano.',fonte:'Galileo Galilei, lettera a Belisario Vinta, 30 luglio 1610'}},

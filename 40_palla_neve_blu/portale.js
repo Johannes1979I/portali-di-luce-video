@@ -1,6 +1,7 @@
 /* Portale 40 · NGC 7662 Palla di Neve Blu → Neolitico (≈ 3.800 a.C.): le palafitte dei laghi prealpini (Isolino Virginia, lago di Varese) */
 window.PORTALE={
 n:'40',nome:'NGC 7662 Palla di Neve Blu',costellazione:'Costellazione di Andromeda',distanza:'≈ 5.800 anni luce',scatto:'11 agosto 2024',scattoAnno:2024,
+clip:{file:'../asset/40/scena.mp4',audio:'../asset/40/ambiente.m4a',x:[.45,.75]},
 asset:'../asset/40/',fuoco:[.49,.504],zoom:2.6,
 sottotitolo:'Da una stella che muore come morirà il Sole a un lago ai piedi delle Alpi, dove le case stanno sull’acqua.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Palla di Neve Blu: una stella come il Sole, alla fine della vita, ha soffiato via i suoi strati. Fra miliardi di anni anche il Sole farà così.'],

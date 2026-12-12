@@ -1,6 +1,7 @@
 /* Portale 65 · NGC 7293 Nebulosa Elica → autunno 1373: Boccaccio legge Dante in pubblico a Firenze */
 window.PORTALE={
 n:'65',nome:'NGC 7293 Nebulosa Elica',costellazione:'Costellazione dell’Aquario',distanza:'≈ 651 anni luce (stima incerta)',scatto:'8 novembre 2024',scattoAnno:2024,
+clip:{file:'../asset/65/scena.mp4',audio:'../asset/65/ambiente.m4a',x:[.5,.7]},
 asset:'../asset/65/',fuoco:[.505,.409],zoom:1.8,
 sottotitolo:'Dalla nebulosa Elica a una chiesa di Firenze, dove la gente si siede ad ascoltare Dante.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta l’Elica: il gas soffiato via da una stella morente. È così grande e rotonda che la chiamano «l’occhio di Dio».'],

@@ -1,6 +1,7 @@
 /* Portale 20 · M31 Andromeda → Pleistocene (≈ 2,5 milioni di anni fa): le pietre scheggiate di Gona, e Andromeda nel cielo */
 window.PORTALE={
 n:'20',nome:'M31 Andromeda',costellazione:'Costellazione di Andromeda',distanza:'≈ 2,5 milioni di anni luce',scatto:'12 novembre 2025',scattoAnno:2025,
+clip:{file:'../asset/20/scena.mp4',audio:'../asset/20/ambiente.m4a',x:[.3,.66]},
 asset:'../asset/20/',fuoco:[.495,.5],zoom:1.5,
 sottotitolo:'Dalla galassia di Andromeda a un fiume dell’Etiopia, dove qualcuno scheggia pietre e poi alza gli occhi.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta Andromeda, la galassia più vicina alla nostra tra quelle grandi.'],

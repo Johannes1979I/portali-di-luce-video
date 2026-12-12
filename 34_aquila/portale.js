@@ -1,6 +1,7 @@
 /* Portale 34 · M16 Nebulosa Aquila → Neolitico (≈ 5.000 a.C.): Passo di Corvo (Foggia). Il pastore che vede il ragazzo: scena muta */
 window.PORTALE={
 n:'34',nome:'M16 Nebulosa Aquila',costellazione:'Costellazione del Serpente',distanza:'≈ 7.000 anni luce',scatto:'7 giugno 2024',scattoAnno:2024,
+clip:{file:'../asset/34/scena.mp4',audio:'../asset/34/ambiente.m4a',x:[.3,.7]},
 asset:'../asset/34/',fuoco:[.5,.5],zoom:2.2,
 sottotitolo:'Dalla Nebulosa Aquila al Tavoliere delle Puglie, dove un pastore alza gli occhi al cielo. E vede qualcuno.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Nebulosa Aquila, con i «Pilastri della Creazione»: colonne di gas dove nascono nuove stelle.'],
@@ -8,7 +9,7 @@ anniFa:7000,arrivo:'Neolitico: la luce della Nebulosa Aquila parte',etichettaArr
 dove:{tipo:'mappa',box:[12.6,39.6,18.8,43.4],punto:[15.62,41.57],etichetta:'qui: Passo di Corvo (Foggia)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Adriatico',16.6,42.6,'#bfe3ff'],['Gargano',16.05,41.95,'#3b2a1a'],['Tavoliere',15.3,41.3,'#3b2a1a']]},
 capScena:'Neolitico',epoca:'circa 5.000 a.C. · Passo di Corvo',
 didascalie:['Nella grande pianura del Tavoliere c’è uno dei villaggi neolitici più grandi d’Europa: Passo di Corvo.','Le capanne stanno dentro recinti scavati a forma di C. Intorno, campi di grano e greggi di pecore e capre.','Viene la sera. Ai margini del villaggio un pastore riporta il gregge, e si ferma a guardare il cielo.'],
-incontro:{durata:20,momento:8,capitolo:'Lo sguardo',epoca:'circa 5.000 a.C. · Passo di Corvo',
+incontro:{clip:[{file:'../asset/34/scena2.mp4',audio:'../asset/34/ambiente2.m4a',x:[.5,.6]}],durata:20,momento:8,capitolo:'Lo sguardo',epoca:'circa 5.000 a.C. · Passo di Corvo',
   didascalie:[[1.2,6.6,'Un pastore guarda il cielo, come ogni sera.'],[12.4,18.6,'Per la prima volta, qualcuno del passato si accorge di lui.']]},
 frase:['«Mi ha visto e mi ha salutato!»','«Chi guarda il cielo, a volte, vede anche chi viaggia nella luce.»'],pagina:'310',capitolo:'Portale 34',
 personaggi:{x:.17,u:.47,forma:.74,rimTop:'rgba(190,205,255,.85)',rimLow:'rgba(255,205,150,.85)'},

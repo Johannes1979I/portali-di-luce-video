@@ -2,6 +2,7 @@
    Video «spettacolare» (Galileo, STILE.md § 8 bis), con l'incontro breve. */
 window.PORTALE={
 n:'70',nome:'Nettuno',costellazione:'Costellazione dell’Aquario',distanza:'≈ 4 ore luce',scatto:'settembre 2022',scattoAnno:2022,
+clip:{file:'../asset/70/scena.mp4',audio:'../asset/70/ambiente.m4a',x:[.3,.6]},
 asset:'../asset/70/',fuoco:[.5,.496],zoom:3,spegni:false,
 sottotitolo:'Il pianeta più lontano: la sua luce ha viaggiato solo quattro ore. Ma Galileo l’aveva già visto, senza saperlo.',
 stelle:['In questa foto Nettuno è un puntino azzurro in mezzo alle stelle: sembra una stella anche lui.','Per riconoscerlo bisogna guardare per più notti: le stelle restano ferme, il pianeta si sposta.'],
@@ -9,7 +10,7 @@ anniFa:4/8766,luce:{n:4,unita:'ore',testo:'4 ore',nota:'prima dello scatto',pont
 dove:{tipo:'mappa',box:[10.4,43.2,12.2,44.3],punto:[11.1,43.76],etichetta:'qui: vicino a Firenze',titolo:'Dove siamo',nota:'Siamo in Toscana, nel Granducato dei Medici.',nomi:[['Arno',10.75,43.68,'#bfe3ff'],['Firenze',11.36,43.8,'#3b2a1a'],['Pisa',10.5,43.7,'#3b2a1a']]},
 capScena:'Galileo e la stellina',epoca:'dicembre 1612 · vicino a Firenze',
 didascalie:['Dicembre 1612. Galileo, 48 anni, guarda Giove ogni notte con il cannocchiale e disegna le sue quattro lune.','Il 28 dicembre, accanto a Giove, disegna anche una stellina. Un mese dopo nota che si è spostata… e non ci pensa più.','Era Nettuno. Sarà scoperto 234 anni dopo, il 23 settembre 1846: quasi lo stesso giorno di calendario di questa foto.'],
-incontro:{durata:26,momento:9,capitolo:'La stellina',epoca:'gennaio 1613 · Galileo Galilei, 48 anni',
+incontro:{clip:[{file:'../asset/70/scena2.mp4',audio:'../asset/70/ambiente2.m4a',x:[.35,.55]}],durata:26,momento:9,capitolo:'La stellina',epoca:'gennaio 1613 · Galileo Galilei, 48 anni',
   didascalie:[[2.2,8.2,'Gennaio 1613: Galileo confronta i disegni di due notti. La stellina vicino a Giove non è più dov’era.']],
   battute:[[10.4,14,'personaggio','Questa stellina ieri era più in là. Le stelle non si muovono…'],[14.3,17.8,'ragazzo','L’aveva visto! L’aveva visto per primo!'],[18.1,22,'personaggio','Stella fissa. Scrivo così, e basta.']],
   citazione:{t0:22.4,t1:25.6,testo:'Stella fissa, scrive accanto al puntino. Era un pianeta.',fonte:'Dai quaderni di osservazione di Galileo, 1612–1613'}},

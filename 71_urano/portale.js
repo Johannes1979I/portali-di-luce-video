@@ -1,6 +1,7 @@
 /* Portale 71 · Urano → la luce è partita meno di 3 ore fa; la storia: Bath, 13 marzo 1781, William Herschel trova un pianeta nuovo */
 window.PORTALE={
 n:'71',nome:'Urano',costellazione:'Costellazione dell’Ariete',distanza:'≈ 2,6 ore luce',scatto:'novembre 2022',scattoAnno:2022,
+clip:{file:'../asset/71/scena.mp4',audio:'../asset/71/ambiente.m4a',x:[.4,.7]},
 asset:'../asset/71/',fuoco:[.505,.504],zoom:2.6,spegni:false,
 sottotitolo:'Un pianeta che nessuno, dalla preistoria, aveva mai visto: lo trova un musicista dal giardino di casa.',
 stelle:['Al telescopio Urano non è un puntino: è un piccolo disco verde-azzurro.','È questo che lo tradisce. Le stelle, anche ingrandite, restano punti.'],

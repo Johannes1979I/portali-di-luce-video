@@ -1,6 +1,7 @@
 /* Portale 55 · M25 → circa 26 d.C.: il lago di Galilea al tempo di Tiberio */
 window.PORTALE={
 n:'55',nome:'M25',costellazione:'Costellazione del Sagittario',distanza:'≈ 2.000 anni luce',scatto:'1 luglio 2025',scattoAnno:2025,
+clip:{file:'../asset/55/scena.mp4',audio:'../asset/55/ambiente.m4a',x:[.3,.72]},
 asset:'../asset/55/',fuoco:[.505,.482],zoom:1.8,
 sottotitolo:'Dall’ammasso M25 al lago di Galilea, all’alba, mentre i pescatori tirano su le reti.',
 stelle:['Spegniamo le stelle in primo piano: sono vicine, la loro luce è partita da poco.','Resta M25: un ammasso aperto, un gruppo di stelle nate insieme, nel Sagittario, verso il centro della nostra galassia.'],

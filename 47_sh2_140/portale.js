@@ -1,6 +1,7 @@
 /* Portale 47 · Sh2-140 → circa 900 a.C.: l'Italia villanoviana, da cui nasceranno gli Etruschi */
 window.PORTALE={
 n:'47',nome:'Sh2-140',costellazione:'Costellazione di Cefeo',distanza:'≈ 3.000 anni luce (stima incerta)',scatto:'6 agosto 2024',scattoAnno:2024,
+clip:{file:'../asset/47/scena.mp4',audio:'../asset/47/ambiente.m4a',x:[.4,.72]},
 asset:'../asset/47/',fuoco:[.5,.481],zoom:2,
 sottotitolo:'Da una nube di Cefeo a un’altura di tufo in Etruria, dove vivono i nonni degli Etruschi.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta Sh2-140: il bordo di una nube scura, acceso da stelle che stanno nascendo al suo interno.'],

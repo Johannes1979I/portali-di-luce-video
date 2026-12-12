@@ -1,6 +1,7 @@
 /* Portale 39 · IC 1795 Testa di Pesce → (≈ 4.000–3.600 a.C.): i templi megalitici di Malta, Ġgantija a Gozo */
 window.PORTALE={
 n:'39',nome:'IC 1795 Testa di Pesce',costellazione:'Costellazione di Cassiopea',distanza:'≈ 6.000 anni luce',scatto:'22 maggio 2024',scattoAnno:2024,
+clip:{file:'../asset/39/scena.mp4',audio:'../asset/39/ambiente.m4a',x:[.3,.65]},
 asset:'../asset/39/',fuoco:[.56,.533],zoom:2,
 sottotitolo:'Dalla nebulosa Testa di Pesce a un’isola del Mediterraneo, dove si alzano templi di pietre così grandi che li chiameranno «dei giganti».',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Testa di Pesce: una nube di gas acceso, vicina alla grande nebulosa Cuore.'],

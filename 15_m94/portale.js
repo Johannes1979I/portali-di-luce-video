@@ -1,6 +1,7 @@
 /* Portale 15 · M94 → Miocene (≈ 16 milioni di anni fa): i mastodonti Gomphotherium arrivano in Europa */
 window.PORTALE={
 n:'15',nome:'M94',costellazione:'Costellazione dei Cani da Caccia',distanza:'≈ 16 milioni di anni luce',scatto:'11 giugno 2024',scattoAnno:2024,
+clip:{file:'../asset/15/scena.mp4',audio:'../asset/15/ambiente.m4a',x:[.4,.76]},
 asset:'../asset/15/',fuoco:[.5,.5],zoom:3.2,
 sottotitolo:'Dalla foto ai boschi d’Europa, dove arrivano dall’Africa i mastodonti con quattro zanne.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta M94, con il suo anello luminoso di stelle giovani.'],

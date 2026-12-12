@@ -1,6 +1,7 @@
 /* Portale 25 · Sh2-157 Chela d'Aragosta → Neolitico (≈ 9.000 a.C.): i primi cereali coltivati nella Mezzaluna fertile */
 window.PORTALE={
 n:'25',nome:'Sh2-157 Chela d’Aragosta',costellazione:'Costellazione di Cassiopea',distanza:'≈ 11.000 anni luce (stima incerta)',scatto:'2024',scattoAnno:2024,
+clip:{file:'../asset/25/scena.mp4',audio:'../asset/25/ambiente.m4a',x:[.3,.85]},
 asset:'../asset/25/',fuoco:[.495,.496],zoom:2,
 sottotitolo:'Dalla Chela d’Aragosta a un mattino d’estate nella Mezzaluna fertile, dove qualcuno miete il primo grano seminato.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Chela d’Aragosta: una nube di gas illuminata da stelle calde e giovani.'],

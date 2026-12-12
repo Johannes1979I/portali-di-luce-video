@@ -1,6 +1,7 @@
 /* Portale 74 · Cometa C/2017 K2 → la luce è partita 15 minuti fa; il viaggio della cometa è cominciato milioni di anni fa, nella Nube di Oort */
 window.PORTALE={
 n:'74',nome:'Cometa C/2017 K2 (PanSTARRS)',costellazione:'Costellazione dell’Ofiuco',distanza:'≈ 15 minuti luce',scatto:'luglio 2022',scattoAnno:2022,
+clip:{file:'../asset/74/scena.mp4',audio:'../asset/74/ambiente.m4a',x:[.35,.62]},
 asset:'../asset/74/',fuoco:[.515,.478],zoom:2.6,spegni:false,
 sottotitolo:'Una cometa arrivata dai confini del sistema solare, dopo un viaggio di milioni di anni.',
 stelle:['La cometa K2 è il batuffolo azzurro al centro, con una coda debole verso il basso.','È una palla di ghiaccio e polvere larga qualche chilometro: scaldandosi vicino al Sole, si circonda di gas.'],

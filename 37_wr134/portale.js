@@ -1,6 +1,7 @@
 /* Portale 37 · WR 134 → Età del rame (≈ 4.000 a.C.): Uruk, la prima città */
 window.PORTALE={
 n:'37',nome:'WR 134',costellazione:'Costellazione del Cigno',distanza:'≈ 6.000 anni luce',scatto:'29 giugno 2026',scattoAnno:2026,
+clip:{file:'../asset/37/scena.mp4',audio:'../asset/37/ambiente.m4a',x:[.35,.6]},
 asset:'../asset/37/',fuoco:[.64,.45],zoom:2,
 sottotitolo:'Dalla bolla soffiata da una stella enorme alla Mesopotamia, dove un villaggio diventa la prima città.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la bolla di WR 134: una stella così calda e violenta che il suo vento spinge via il gas tutto intorno.'],

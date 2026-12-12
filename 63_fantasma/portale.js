@@ -1,6 +1,7 @@
 /* Portale 63 · Sh2-136 Fantasma di Cefeo → 18 ottobre 875: Carlo il Calvo scende in Italia per la corona */
 window.PORTALE={
 n:'63',nome:'Sh2-136 Fantasma di Cefeo',costellazione:'Costellazione di Cefeo',distanza:'≈ 1.150 anni luce',scatto:'18 ottobre 2025',scattoAnno:2025,
+clip:{file:'../asset/63/scena.mp4',audio:'../asset/63/ambiente.m4a',x:[.4,.7]},
 asset:'../asset/63/',fuoco:[.485,.504],zoom:2,
 sottotitolo:'Dal Fantasma di Cefeo a un passo delle Alpi, in autunno, mentre un re scende verso Roma.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta il Fantasma: una nube di polvere scura e grigia che sembra una figura con le braccia alzate. L’abbiamo fotografata a ridosso di Halloween.'],

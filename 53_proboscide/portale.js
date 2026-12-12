@@ -1,6 +1,7 @@
 /* Portale 53 · VdB 142 Proboscide d'Elefante → 390 a.C.: i Galli di Brenno a Roma, le oche del Campidoglio */
 window.PORTALE={
 n:'53',nome:'VdB 142 Proboscide d’Elefante',costellazione:'Costellazione di Cefeo',distanza:'≈ 2.415 anni luce (stima incerta)',scatto:'3 dicembre 2026',scattoAnno:2026,
+clip:{file:'../asset/53/scena.mp4',audio:'../asset/53/ambiente.m4a',x:[.25,.65]},
 asset:'../asset/53/',fuoco:[.48,.444],zoom:2,
 sottotitolo:'Dalla Proboscide d’Elefante a Roma assediata: una notte sul Campidoglio, e delle oche che non dormono.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Proboscide d’Elefante: una lunga colonna di gas e polvere, scolpita dalla luce di stelle giovani.'],

@@ -2,6 +2,7 @@
    Doppio portale: il lampo dell'esplosione arriva sulla Terra il 4 luglio 1054 e in Cina annotano la «stella ospite». */
 window.PORTALE={
 n:'35',nome:'M1 Nebulosa del Granchio',costellazione:'Costellazione del Toro',distanza:'≈ 6.500 anni luce',scatto:'25 maggio 2024',scattoAnno:2024,
+clip:{file:'../asset/35/scena.mp4',audio:'../asset/35/ambiente.m4a',x:[.45,.5],poi:[{file:'../asset/35/scena2.mp4',audio:'../asset/35/ambiente2.m4a',x:[.4,.72],epoca:'4 luglio 1054 · Kaifeng, Cina',da:13}]},
 asset:'../asset/35/',fuoco:[.495,.507],zoom:2.2,
 sottotitolo:'Dalla Nebulosa del Granchio alle file di pietre di Carnac. E poi un salto: la notte in cui in Cina si accese una stella nuova.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta il Granchio: è ciò che rimane di una stella esplosa. I suoi filamenti corrono a più di mille chilometri al secondo.'],
