@@ -1,6 +1,7 @@
 /* Portale 08 · NGC 3628 → fine dell'Eocene (≈ 35 milioni di anni fa): l'Antartide verde e i pinguini giganti */
 window.PORTALE={
 n:'08',nome:'NGC 3628',costellazione:'Costellazione del Leone',distanza:'≈ 35 milioni di anni luce',scatto:'29 marzo 2026',scattoAnno:2026,
+clip:{file:'../asset/08/scena.mp4',audio:'../asset/08/ambiente.m4a',x:.38},
 asset:'../asset/08/',fuoco:[.5,.496],zoom:2.4,
 sottotitolo:'Dalla foto all’Antartide prima del ghiaccio: foreste di faggi australi e pinguini alti come una persona.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la luce di NGC 3628: è in viaggio da 35 milioni di anni.'],

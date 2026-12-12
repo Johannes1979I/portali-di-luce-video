@@ -1,6 +1,7 @@
 /* Portale 10 · M104 Sombrero → Oligocene (≈ 31 milioni di anni fa): il Paraceratherium in Asia centrale */
 window.PORTALE={
 n:'10',nome:'M104 Sombrero',costellazione:'Costellazione della Vergine',distanza:'≈ 31 milioni di anni luce',scatto:'2025',scattoAnno:2025,
+clip:{file:'../asset/10/scena.mp4',audio:'../asset/10/ambiente.m4a',x:.42},
 asset:'../asset/10/',fuoco:[.495,.496],zoom:3,
 sottotitolo:'Dalla Galassia Sombrero all’Asia centrale, dove bruca il mammifero di terra più grande mai esistito.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Galassia Sombrero, con il suo anello di polvere: la sua luce viaggia da 31 milioni di anni.'],

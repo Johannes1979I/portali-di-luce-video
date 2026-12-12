@@ -1,6 +1,7 @@
 /* Portale 11 · M51 Vortice → Oligocene (≈ 28 milioni di anni fa): la Provenza si spacca, Sardegna e Corsica stanno per partire */
 window.PORTALE={
 n:'11',nome:'M51 Vortice',costellazione:'Costellazione dei Cani da Caccia',distanza:'≈ 28 milioni di anni luce',scatto:'27 febbraio 2025',scattoAnno:2025,
+clip:{file:'../asset/11/scena.mp4',audio:'../asset/11/ambiente.m4a',x:.4},
 asset:'../asset/11/',fuoco:[.5,.496],zoom:2.6,
 sottotitolo:'Dalla Galassia Vortice alla Provenza, dove la terra si spacca e Sardegna e Corsica si preparano a partire.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Galassia Vortice, con la piccola galassia che le sta passando accanto.'],

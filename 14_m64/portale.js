@@ -1,6 +1,7 @@
 /* Portale 14 · M64 Occhio Nero → Miocene (≈ 17 milioni di anni fa): l'Ottimo climatico, coccodrilli e palme in Europa */
 window.PORTALE={
 n:'14',nome:'M64 Occhio Nero',costellazione:'Costellazione della Chioma di Berenice',distanza:'≈ 17 milioni di anni luce',scatto:'2024',scattoAnno:2024,
+clip:{file:'../asset/14/scena.mp4',audio:'../asset/14/ambiente.m4a',x:.62},
 asset:'../asset/14/',fuoco:[.47,.493],zoom:3,
 sottotitolo:'Dalla Galassia Occhio Nero a un’Europa tropicale: palme e coccodrilli in Germania, nel periodo più caldo del Miocene.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Galassia Occhio Nero, con la sua striscia di polvere scura.'],

@@ -1,6 +1,7 @@
 /* Portale 13 · M101 e la supernova SN 2023ixf → Miocene (≈ 21 milioni di anni fa): la stella esplode, gli Appennini emergono */
 window.PORTALE={
 n:'13',nome:'M101 e supernova SN 2023ixf',costellazione:'Costellazione dell’Orsa Maggiore',distanza:'≈ 21 milioni di anni luce',scatto:'2023',scattoAnno:2023,
+clip:{file:'../asset/13/scena.mp4',audio:'../asset/13/ambiente.m4a',x:.5},
 asset:'../asset/13/',fuoco:[.51,.5],zoom:2.4,
 sottotitolo:'Nella foto c’è una stella che esplode. È successo 21 milioni di anni fa: la notizia è arrivata il 19 maggio 2023.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Galassia Girandola. In uno dei suoi bracci c’è la supernova del 2023.'],
