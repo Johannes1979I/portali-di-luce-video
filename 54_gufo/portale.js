@@ -12,7 +12,7 @@ incontro:{durata:26,momento:9,capitolo:'La prima pace',epoca:'circa 7 a.C. · Be
   didascalie:[[.8,7.8,'I Magi erano uomini che studiavano il cielo. Hanno fatto un lungo viaggio, seguendo una luce.'],[13.6,18.6,'Per la prima volta, il Rumore tace del tutto. Non c’è niente da fare, niente da capire. Solo restare.']],
   battute:[[9.4,12.8,'ragazzo','È strano… il rumore non c’è più.']],
   citazione:{t0:19.2,t1:25.4,testo:'Al vedere la stella, provarono una gioia grandissima.',fonte:'Vangelo di Matteo, 2, 10 (traduzione libera)'}},
-frase:['«Perché ti sei inginocchiata?»','Lux sorride e non risponde. Ma quel gesto… lui lo conosce.'],pagina:'397',capitolo:'Portale 54',
+frase:['«Perché ti sei inginocchiata?»','Lux sorride e non risponde. Ma quel gesto… lui lo conosce.'],pagina:'398',capitolo:'Portale 54',
 personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,215,160,.95)',rimLow:'rgba(255,220,170,.9)'},
 suono:{vento:.04,rombo:0,rumoreScena:null},
 scienza:['La Nebulosa Gufo (M97) è una nebulosa planetaria nell’Orsa Maggiore: il gas espulso da una stella simile al Sole alla fine della sua vita. Le due zone scure sembrano gli occhi di un gufo.','Nel 7 a.C. Giove e Saturno si avvicinarono tre volte nella costellazione dei Pesci (maggio, settembre-ottobre, dicembre). Keplero, nel 1604, propose che fosse questa la «stella» dei Magi.','Per la stella di Betlemme sono state proposte altre spiegazioni (una cometa, una nova); nessuna è certa.'],

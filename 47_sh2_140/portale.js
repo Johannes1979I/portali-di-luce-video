@@ -8,7 +8,7 @@ anniFa:3000,arrivo:'Età del ferro: la luce di Sh2-140 parte',etichettaArrivo:'L
 dove:{tipo:'mappa',box:[9.4,40.9,14.2,44.6],punto:[11.76,42.25],etichetta:'qui: Tarquinia (Lazio)',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Tirreno',10.4,42.1,'#bfe3ff'],['Roma',12.55,41.75,'#3b2a1a'],['Etruria',11.3,43.2,'#3b2a1a']]},
 capScena:'I villaggi di capanne',epoca:'circa 900 a.C. · Etruria',
 didascalie:['In Italia centrale, sulle alture di tufo dell’Etruria, nascono grandi villaggi di capanne. Chiamiamo questa cultura «villanoviana».','Si lavorano il ferro e il bronzo. Le ceneri dei morti si mettono in urne a forma di capanna: piccole copie delle loro case.','Da questi villaggi, in pochi secoli, nasceranno le città degli Etruschi: Tarquinia, Veio, Cerveteri.'],
-frase:['«Urne a forma di casa…»','«Per non lasciare nessuno senza una casa. Sono i nonni degli Etruschi.»'],pagina:'375',capitolo:'Portale 47',
+frase:['«Urne a forma di casa…»','«Per non lasciare nessuno senza una casa. Sono i nonni degli Etruschi.»'],pagina:'376',capitolo:'Portale 47',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,200,150,.95)',rimLow:'rgba(255,215,170,.9)'},
 suono:{vento:.06,rombo:0,rumoreScena:['bandpass',3000,2800,3.5,.014,3,3]},
 scienza:['La cultura villanoviana (circa 900–720 a.C.) prende il nome da Villanova di Castenaso, vicino a Bologna, dove fu scoperta nel 1853. È la prima fase della civiltà etrusca.','I villaggi sorgevano su pianori di tufo facili da difendere, gli stessi dove poi nasceranno le città etrusche.','Le «urne a capanna» riproducono le case del tempo: pareti di rami e argilla, tetto di paglia con le travi incrociate sul colmo.'],

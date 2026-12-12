@@ -14,7 +14,7 @@ incontro:{durata:36,momento:16,capitolo:'La luce viaggia',epoca:'Parigi · 9 nov
   battute:[[17.6,21.4,'lux','Non ci crederà mai. Ma alla luce non serve che le si creda.'],[21.7,25.6,'ragazzo','Dieci minuti. La luce non arriva subito: viaggia.'],[25.9,29.4,'ragazzo','Quindi è vero. È tutto vero.']],
   note:[[13.6,523.25,.09,3.4],[13.6,783.99,.06,3.4],[13.75,1046.5,.04,3]],
   citazione:{t0:29.8,t1:35.4,testo:'Démonstration touchant le mouvement de la lumière (Dimostrazione sul movimento della luce)',fonte:'Ole Rømer, titolo del suo articolo, Journal des sçavans, 7 dicembre 1676'}},
-frase:['La capii lì, sulla terrazza, la differenza tra sentirsi dire una cosa e saperla.','«Te l’avevo detto. Adesso lo sai anche tu.»'],pagina:'658',capitolo:'Portale 73',
+frase:['La capii lì, sulla terrazza, la differenza tra sentirsi dire una cosa e saperla.','«Te l’avevo detto. Adesso lo sai anche tu.»'],pagina:'660',capitolo:'Portale 73',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(255,220,170,.9)',rimLow:'rgba(255,205,150,.85)'},
 suono:{vento:.02,rombo:0,rumoreScena:['bandpass',2400,2200,5,.01,3,3]},
 scienza:['Giove è il pianeta più grande. A fine febbraio 2026 era a circa 685 milioni di km: la sua luce arriva in circa 38 minuti.','Rømer stimò che la luce impiega circa 22 minuti ad attraversare l’orbita della Terra (oggi sappiamo che sono circa 16 e mezzo). Era la prima prova che la luce ha una velocità.','Oggi sappiamo che la luce viaggia a quasi 300.000 km al secondo: in un secondo farebbe più di sette volte il giro della Terra.'],

@@ -12,7 +12,7 @@ didascalie:['Gennaio 2023: la cometa ZTF passa vicino alla Terra, verde come uno
 incontro:{durata:30,momento:16,capitolo:'La tempesta',epoca:'circa 50.000 anni fa · adesso',
   didascalie:[[.8,6,'Il Rumore sale dal mare, alto quanto il cielo. Si mangia le stelle, il fuoco, i volti.'],[6.4,11.2,'La bambina è rimasta con il braccio alzato, ad indicare un punto dove non c’è più niente.'],[11.5,15.8,'Rigel si mette accanto a lei ed alza il braccio anche lui.']],
   battute:[[16.2,19.4,'ragazzo','Adesso.'],[20.6,23.6,'ragazzo','Che cosa ho fatto?'],[24,28.6,'lux','Hai guardato dove guardava lei.']]},
-frase:['«L’hanno vista anche loro.»','«Ed adesso l’avete vista voi. È lo stesso cielo.»'],pagina:'716',capitolo:'Portale 79',
+frase:['«L’hanno vista anche loro.»','«Ed adesso l’avete vista voi. È lo stesso cielo.»'],pagina:'718',capitolo:'Portale 79',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(150,255,190,.85)',rimLow:'rgba(255,200,140,.85)'},
 suono:{vento:.08,rombo:.02,rumoreScena:['bandpass',500,400,1,.02,3,3]},
 scienza:['La cometa C/2022 E3 fu scoperta il 2 marzo 2022 dalla Zwicky Transient Facility, in California. Il 1° febbraio 2023 passò a circa 42 milioni di km dalla Terra.','Il 25 gennaio 2023 era a circa 45 milioni di km: la luce impiega circa 2 minuti e mezzo.','In astrofotografia il rumore si vince sommando tante pose: con 100 pose il rumore diventa 10 volte più debole rispetto al segnale. È lo «stacking».'],

@@ -13,7 +13,7 @@ incontro:{durata:28,momento:10,capitolo:'Leggere la luce',epoca:'Roma · 1877 ·
   didascalie:[[1.8,8.6,'A Roma, sul tetto della chiesa di Sant’Ignazio, il gesuita Angelo Secchi fa passare la luce delle stelle in un prisma. La luce si apre come un arcobaleno, con tante righe scure.']],
   battute:[[11.2,14.8,'personaggio','Ogni riga è una lettera. La luce ci dice di che cosa sono fatte le stelle.'],[15.1,18.6,'ragazzo','Allora anche la luce si legge. È un libro.'],[18.9,22.4,'personaggio','Sì. Ma piano: una riga alla volta.']],
   citazione:{t0:22.8,t1:27.4,testo:'Le stelle. Saggio di astronomia siderale',fonte:'Angelo Secchi, il libro che pubblica nel 1877'}},
-frase:['Abbassai la testa senza deciderlo, finché le campane non si spensero.','«Morirà quest’inverno. Lo sa.»'],pagina:'670',capitolo:'Portale 76',
+frase:['Abbassai la testa senza deciderlo, finché le campane non si spensero.','«Morirà quest’inverno. Lo sa.»'],pagina:'672',capitolo:'Portale 76',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(255,190,150,.85)',rimLow:'rgba(255,205,160,.85)'},
 suono:{vento:.02,rombo:0,rumoreScena:['bandpass',1800,1600,4,.01,3,3]},
 scienza:['Marte gira intorno al Sole in quasi due anni. Ogni 26 mesi passa vicino alla Terra; ogni 15–17 anni c’è una «grande opposizione», come quella del 1877.','Giovanni Schiaparelli (1835–1910) diresse l’Osservatorio di Brera. I nomi che diede ai luoghi di Marte, presi dal Mediterraneo antico, sono usati ancora oggi.','Padre Angelo Secchi (1818–1878) fu tra i primi a dividere le stelle in classi secondo il loro spettro: è uno dei padri dell’astrofisica.'],

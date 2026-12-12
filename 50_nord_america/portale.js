@@ -8,7 +8,7 @@ anniFa:2590,arrivo:'Lumbini: la luce della Nord America parte',etichettaArrivo:'
 dove:{tipo:'mappa',box:[79.6,24,90.2,30.6],punto:[83.28,27.47],etichetta:'qui: Lumbini (Nepal)',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Himalaya',85.6,29.2,'#3b2a1a'],['Gange',84,25.3,'#bfe3ff'],['India',81.4,26,'#3b2a1a']]},
 capScena:'Il giardino di Lumbini',epoca:'circa 565 a.C. · Lumbini',
 didascalie:['Ai piedi dell’Himalaya, nel giardino di Lumbini, secondo la tradizione nasce un bambino: Siddhartha Gautama.','La tradizione racconta che sua madre, la regina Maya, era in viaggio e si fermò a riposare sotto un albero in fiore.','Da grande lascerà il palazzo per cercare la fine del dolore. Lo chiameranno Buddha: «il risvegliato».'],
-frase:['«Un principe che lascia il palazzo?»','«Per cercare una risposta. Un po’ come te, che hai lasciato il telefono per questo libro.»'],pagina:'385',capitolo:'Portale 50',
+frase:['«Un principe che lascia il palazzo?»','«Per cercare una risposta. Un po’ come te, che hai lasciato il telefono per questo libro.»'],pagina:'386',capitolo:'Portale 50',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,215,170,.95)',rimLow:'rgba(255,225,180,.9)'},
 suono:{vento:.04,rombo:0,rumoreScena:['bandpass',3600,3200,4,.014,3,3]},
 scienza:['Lumbini, oggi in Nepal, è considerato il luogo di nascita di Siddhartha Gautama, il Buddha. È patrimonio dell’UNESCO.','Nel 249 a.C. l’imperatore Ashoka vi fece innalzare una colonna con un’iscrizione che ricorda la nascita del Buddha: è ancora lì.','Gli insegnamenti del Buddha si sono diffusi in tutta l’Asia; oggi il buddhismo è una delle grandi religioni del mondo.'],

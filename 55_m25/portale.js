@@ -8,7 +8,7 @@ anniFa:2000,arrivo:'Galilea: la luce di M25 parte',etichettaArrivo:'La luce di M
 dove:{tipo:'mappa',box:[34.4,31.6,36.6,33.6],punto:[35.55,32.8],etichetta:'qui: il lago di Galilea',titolo:'Dove siamo',nota:'Sono i confini di oggi.',nomi:[['Mediterraneo',34.8,32.6,'#bfe3ff'],['Giordano',35.58,32.3,'#bfe3ff'],['Galilea',35.3,33.05,'#3b2a1a']]},
 capScena:'Il lago di Galilea',epoca:'circa 26 d.C. · Galilea',
 didascalie:['L’impero romano è nelle mani di Tiberio, che governa da Capri. In Galilea il re Erode Antipa ha costruito una città nuova in suo onore: Tiberiade.','Sul lago i pescatori lavorano di notte e tirano su le reti all’alba. Le barche sono di legno, lunghe circa otto metri.','In questi anni, secondo i Vangeli, Gesù comincia a predicare proprio qui, tra i pescatori del lago.'],
-frase:['«Pescatori qualsiasi?»','«Così sembrava. Alcuni di loro hanno cambiato la storia.»'],pagina:'443',capitolo:'Portale 55',
+frase:['«Pescatori qualsiasi?»','«Così sembrava. Alcuni di loro hanno cambiato la storia.»'],pagina:'444',capitolo:'Portale 55',
 personaggi:{x:.15,u:.45,forma:.76,rimTop:'rgba(255,210,160,.95)',rimLow:'rgba(255,220,180,.9)'},
 suono:{vento:.05,rombo:0,rumoreScena:['bandpass',700,500,.8,.02,3,3]},
 scienza:['M25 è un ammasso aperto nel Sagittario, a circa 2.000 anni luce: qualche centinaio di stelle nate dalla stessa nube circa 90 milioni di anni fa.','Nel 1986, durante una siccità, nel fango del lago di Galilea è riemersa una barca di legno del I secolo, lunga 8,2 metri: oggi è in un museo a Ginosar.','Tiberiade fu fondata intorno al 20 d.C. ed esiste ancora: è una città di Israele.'],

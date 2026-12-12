@@ -13,7 +13,7 @@ incontro:{durata:34,momento:14,capitolo:'Il ritorno',epoca:'25 febbraio 2026 · 
   didascalie:[[1.4,6.6,'Una sera di febbraio. Papà ha messo a fuoco la Luna ed ha preparato due tazze.'],[7,12.6,'Al primo piano c’è una finestra accesa di azzurro. Papà aspetta che suo figlio scenda.']],
   battute:[[15.2,18.4,'ragazzo','Quanto ha aspettato?'],[18.7,22.6,'lux','Finché la Luna non è andata dietro i tetti.'],[23,27,'lux','Vai, grande ragazzo. Il resto tocca a te.']],
   citazione:{t0:27.6,t1:33.4,testo:'Questo portale lo scrivi tu.',fonte:'L’ultima pagina del libro, lasciata bianca'}},
-frase:['«Quanto è durato il viaggio?»','«Un respiro. E tutta la storia del mondo.»'],pagina:'726',capitolo:'Portale 80',
+frase:['«Quanto è durato il viaggio?»','«Un respiro. E tutta la storia del mondo.»'],pagina:'728',capitolo:'Portale 80',
 personaggi:{x:.15,u:.45,forma:.9,rimTop:'rgba(200,215,255,.9)',rimLow:'rgba(255,215,170,.85)'},
 suono:{vento:0,rombo:0,rumoreScena:['bandpass',400,300,1,.008,3,3]},
 scienza:['La Luna è in media a 384.400 km: la luce impiega circa 1,3 secondi ad arrivare; la sera dello scatto era più vicina, a 364.000 km, e ne bastavano 1,2. Gli astronauti dell’Apollo, parlando con la Terra, sentivano le risposte con quasi 3 secondi di ritardo.','Dalla Luna la Terra resta quasi ferma nel cielo e mostra le fasi, come la Luna vista da noi.','Sulla Luna ci sono specchi lasciati dalle missioni Apollo: puntandoci un laser e misurando quanto torna indietro la luce, si misura la distanza con una precisione di pochi millimetri.'],
