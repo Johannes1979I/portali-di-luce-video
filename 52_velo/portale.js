@@ -1,6 +1,6 @@
 /* Portale 52 · NGC 6992 Velo → 367 a.C.: Platone arriva a Siracusa per educare Dionisio II */
 window.PORTALE={
-n:'52',nome:'NGC 6992 Velo',costellazione:'Costellazione del Cigno',distanza:'≈ 2.390 anni luce (stima incerta)',scatto:'9 luglio 2024',scattoAnno:2024,
+n:'52',nome:'NGC 6992 Velo',costellazione:'Costellazione del Cigno',distanza:'≈ 2.390 anni luce (stima incerta)',scatto:'7 luglio 2024',scattoAnno:2024,
 clip:{file:'../asset/52/scena.mp4',audio:'../asset/52/ambiente.m4a',x:.5},
 asset:'../asset/52/',fuoco:[.475,.485],zoom:2,
 sottotitolo:'Dalla nebulosa Velo a Siracusa, dove un filosofo prova a insegnare la geometria a un re.',

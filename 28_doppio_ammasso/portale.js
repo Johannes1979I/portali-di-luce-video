@@ -1,6 +1,6 @@
 /* Portale 28 · Doppio Ammasso del Perseo → Neolitico (≈ 5.500 a.C.): i primi contadini in Italia, La Marmotta e le sue canoe */
 window.PORTALE={
-n:'28',nome:'Doppio Ammasso del Perseo',costellazione:'Costellazione di Perseo',distanza:'≈ 7.500 anni luce',scatto:'23 novembre 2025',scattoAnno:2025,
+n:'28',nome:'Doppio Ammasso del Perseo',costellazione:'Costellazione di Perseo',distanza:'≈ 7.500 anni luce',scatto:'21 novembre 2025',scattoAnno:2025,
 clip:{file:'../asset/28/scena.mp4',audio:'../asset/28/ambiente.m4a',x:.45},
 asset:'../asset/28/',fuoco:[.5,.496],zoom:1.6,spegni:false,
 sottotitolo:'Dal Doppio Ammasso a un lago vicino a Roma, dove arrivano in canoa i primi contadini.',

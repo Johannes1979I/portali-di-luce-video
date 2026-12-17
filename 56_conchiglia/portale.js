@@ -1,7 +1,7 @@
 /* Portale 56 · Sh2-119 Conchiglia → ottobre 79 d.C.: l'eruzione del Vesuvio vista da Miseno.
    Poi l'atto del Rumore: il ragazzo scorre le pagine troppo in fretta e resta intrappolato tra i fotogrammi. Lux sparisce. */
 window.PORTALE={
-n:'56',nome:'Sh2-119 Conchiglia',costellazione:'Costellazione del Cigno',distanza:'≈ 1.946 anni luce (stima incerta)',scatto:'16 ottobre 2025',scattoAnno:2025,
+n:'56',nome:'Sh2-119 Conchiglia',costellazione:'Costellazione del Cigno',distanza:'≈ 1.946 anni luce (stima incerta)',scatto:'14 ottobre 2025',scattoAnno:2025,
 clip:{file:'../asset/56/scena.mp4',audio:'../asset/56/ambiente.m4a',x:[.3,.7]},
 asset:'../asset/56/',fuoco:[.5,.489],zoom:2,
 sottotitolo:'Dalla nebulosa Conchiglia al golfo di Napoli, il giorno in cui il Vesuvio si risveglia.',

@@ -1,6 +1,6 @@
 /* Portale 38 · Sh2-101 Tulipano (e Cygnus X-1) → Età del rame (≈ 4.000 a.C.): i grandi villaggi ad anello della cultura di Cucuteni-Trypillia */
 window.PORTALE={
-n:'38',nome:'Sh2-101 Nebulosa Tulipano',costellazione:'Costellazione del Cigno',distanza:'≈ 6.000 anni luce',scatto:'26 luglio 2026',scattoAnno:2026,
+n:'38',nome:'Sh2-101 Nebulosa Tulipano',costellazione:'Costellazione del Cigno',distanza:'≈ 6.000 anni luce',scatto:'24 luglio 2026',scattoAnno:2026,
 clip:{file:'../asset/38/scena.mp4',audio:'../asset/38/ambiente.m4a',x:[.3,.6]},
 asset:'../asset/38/',fuoco:[.515,.492],zoom:2,spegni:false,
 sottotitolo:'Dalla nebulosa Tulipano alle pianure dell’Ucraina, dove sorgono villaggi grandi come città. E lì accanto, nel cielo, si nasconde un buco nero.',

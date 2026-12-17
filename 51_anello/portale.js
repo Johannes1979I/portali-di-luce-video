@@ -1,7 +1,7 @@
 /* Portale 51 · M57 Nebulosa Anello → circa 545 a.C.: i Focei verso Velia; poi Pitagora a Crotone.
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): il monocordo e la musica delle sfere, con note vere. */
 window.PORTALE={
-n:'51',nome:'M57 Nebulosa Anello',costellazione:'Costellazione della Lira',distanza:'≈ 2.560 anni luce (stima incerta)',scatto:'8 agosto 2026',scattoAnno:2026,
+n:'51',nome:'M57 Nebulosa Anello',costellazione:'Costellazione della Lira',distanza:'≈ 2.560 anni luce (stima incerta)',scatto:'6 agosto 2026',scattoAnno:2026,
 clip:{file:'../asset/51/scena.mp4',audio:'../asset/51/ambiente.m4a',x:[.45,.5]},
 asset:'../asset/51/',fuoco:[.495,.496],zoom:2.4,
 sottotitolo:'Dalla nebulosa Anello, nella Lira, alla costa del Cilento, dove arrivano navi greche. E poco più a sud, Pitagora fa suonare il cielo.',

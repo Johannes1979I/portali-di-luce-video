@@ -1,6 +1,6 @@
 /* Portale 55 · Jones-Emberson 1, la Nebulosa Cuffie → circa 25 d.C.: il lago di Galilea al tempo di Tiberio */
 window.PORTALE={
-n:'55',nome:'Nebulosa Cuffie (Jones-Emberson 1)',costellazione:'Costellazione della Lince',distanza:'≈ 2.000 anni luce (stima incerta)',scatto:'febbraio 2025',scattoAnno:2025,
+n:'55',nome:'Nebulosa Cuffie (Jones-Emberson 1)',costellazione:'Costellazione della Lince',distanza:'≈ 2.000 anni luce (stima incerta)',scatto:'3 febbraio 2025',scattoAnno:2025,
 clip:{file:'../asset/55/scena.mp4',audio:'../asset/55/ambiente.m4a',x:[.3,.72]},
 asset:'../asset/55/',fuoco:[.5,.5],zoom:2.4,
 sottotitolo:'Dalla Nebulosa Cuffie al lago di Galilea, all’alba, mentre i pescatori tirano su le reti.',

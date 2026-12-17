@@ -1,7 +1,7 @@
 /* Portale 70 · Nettuno → la luce è partita 4 ore fa; la sua storia comincia il 28 dicembre 1612, quando Galileo lo vede e lo prende per una stella.
    Video «spettacolare» (Galileo, STILE.md § 8 bis), con l'incontro breve. */
 window.PORTALE={
-n:'70',nome:'Nettuno',costellazione:'Costellazione dell’Aquario',distanza:'≈ 4 ore luce',scatto:'settembre 2022',scattoAnno:2022,
+n:'70',nome:'Nettuno',costellazione:'Costellazione dell’Aquario',distanza:'≈ 4 ore luce',scatto:'11 settembre 2022',scattoAnno:2022,
 clip:{file:'../asset/70/scena.mp4',audio:'../asset/70/ambiente.m4a',x:[.3,.6]},
 asset:'../asset/70/',fuoco:[.5,.496],zoom:3,spegni:false,
 sottotitolo:'Il pianeta più lontano: la sua luce ha viaggiato solo quattro ore. Ma Galileo l’aveva già visto, senza saperlo.',

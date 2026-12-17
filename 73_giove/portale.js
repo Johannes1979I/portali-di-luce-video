@@ -1,7 +1,7 @@
 /* Portale 73 · Giove → la luce è partita 38 minuti fa; la storia: Parigi, novembre 1676, Ole Rømer scopre che la luce ha una velocità.
    Video «spettacolare» (personaggio guida: Rømer, STILE.md § 8 bis): Io esce dall'ombra di Giove in ritardo. È il «trucco» del libro. */
 window.PORTALE={
-n:'73',nome:'Giove',costellazione:'Costellazione dei Gemelli',distanza:'≈ 38 minuti luce',scatto:'26 febbraio 2026',scattoAnno:2026,
+n:'73',nome:'Giove',costellazione:'Costellazione dei Gemelli',distanza:'≈ 38 minuti luce',scatto:'24 febbraio 2026',scattoAnno:2026,
 clip:{file:'../asset/73/scena.mp4',audio:'../asset/73/ambiente.m4a',x:[.3,.65]},
 asset:'../asset/73/',fuoco:[.53,.49],zoom:2.4,spegni:false,
 sottotitolo:'Giove e una delle sue lune. Guardandole, nel 1676, si è scoperto che la luce viaggia: è il segreto di tutti i portali.',

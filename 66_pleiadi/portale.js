@@ -1,7 +1,7 @@
 /* Portale 66 · M45 Pleiadi → Pisa, 12 novembre 1581: l'incontro con Galileo diciassettenne.
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): c'è l'atto in più, l'incontro. */
 window.PORTALE={
-n:'66',nome:'M45 Pleiadi',costellazione:'Costellazione del Toro',distanza:'≈ 444 anni luce',scatto:'12 novembre 2025',scattoAnno:2025,
+n:'66',nome:'M45 Pleiadi',costellazione:'Costellazione del Toro',distanza:'≈ 444 anni luce',scatto:'10 novembre 2025',scattoAnno:2025,
 clip:{file:'../asset/66/scena.mp4',audio:'../asset/66/ambiente.m4a',x:[.45,.65]},
 asset:'../asset/66/',fuoco:[.5,.493],zoom:1.9,spegni:false,
 sottotitolo:'La luce delle Pleiadi parte da Pisa nel novembre 1581. Sui gradini del Duomo c’è un ragazzo di 17 anni: Galileo.',

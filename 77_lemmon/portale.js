@@ -1,7 +1,7 @@
 /* Portale 77 · Cometa C/2025 A6 Lemmon → la luce è partita 5 minuti fa; il suo passaggio precedente, più di mille anni fa,
    cade nell'Alto Medioevo: sopra i cavalieri bulgari del Molise (portale 61). Il ragazzo la riconosce. */
 window.PORTALE={
-n:'77',nome:'Cometa C/2025 A6 (Lemmon)',costellazione:'Costellazione del Serpente',distanza:'≈ 5 minuti luce',scatto:'28 ottobre 2025',scattoAnno:2025,
+n:'77',nome:'Cometa C/2025 A6 (Lemmon)',costellazione:'Costellazione del Serpente',distanza:'≈ 5 minuti luce',scatto:'26 ottobre 2025',scattoAnno:2025,
 clip:{file:'../asset/77/scena.mp4',audio:'../asset/77/ambiente.m4a',x:[.3,.72]},
 asset:'../asset/77/',fuoco:[.455,.353],zoom:1.9,spegni:false,
 sottotitolo:'Una cometa che torna dopo più di mille anni: l’ultima volta passò sopra il Medioevo che abbiamo già visto.',

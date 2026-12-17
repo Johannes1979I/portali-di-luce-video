@@ -1,6 +1,6 @@
 /* Portale 50 · NGC 7000 Nord America → circa 565 a.C.: secondo la tradizione nasce Siddhartha Gautama, a Lumbini */
 window.PORTALE={
-n:'50',nome:'NGC 7000 Nord America',costellazione:'Costellazione del Cigno',distanza:'≈ 2.590 anni luce',scatto:'5 maggio 2025',scattoAnno:2025,
+n:'50',nome:'NGC 7000 Nord America',costellazione:'Costellazione del Cigno',distanza:'≈ 2.590 anni luce',scatto:'3 maggio 2025',scattoAnno:2025,
 clip:{file:'../asset/50/scena.mp4',audio:'../asset/50/ambiente.m4a',x:[.3,.6]},
 asset:'../asset/50/',fuoco:[.54,.621],zoom:1.9,
 sottotitolo:'Dalla nebulosa Nord America a un giardino ai piedi dell’Himalaya, dove secondo la tradizione nasce un principe.',

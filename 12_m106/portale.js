@@ -1,6 +1,6 @@
 /* Portale 12 · M106 → fine dell'Oligocene (≈ 24 milioni di anni fa): il mare entra nella spaccatura, i vulcani della Sardegna */
 window.PORTALE={
-n:'12',nome:'M106',costellazione:'Costellazione dei Cani da Caccia',distanza:'≈ 24 milioni di anni luce',scatto:'data da verificare',scattoAnno:2025,
+n:'12',nome:'M106',costellazione:'Costellazione dei Cani da Caccia',distanza:'≈ 24 milioni di anni luce',scatto:'8 aprile 2024',scattoAnno:2024,
 clip:{file:'../asset/12/scena.mp4',audio:'../asset/12/ambiente.m4a',x:.5},
 asset:'../asset/12/',fuoco:[.49,.496],zoom:2.8,
 sottotitolo:'Dalla foto alla Sardegna dei vulcani: il mare entra nella spaccatura e l’isola si prepara a partire.',

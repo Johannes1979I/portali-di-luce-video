@@ -1,7 +1,7 @@
 /* Portale 49 · IC 5146 Nebulosa Bozzolo → 28 maggio 585 a.C.: l'eclissi di Talete.
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): l'eclissi totale in diretta; Talete vede il ragazzo. */
 window.PORTALE={
-n:'49',nome:'IC 5146 Nebulosa Bozzolo',costellazione:'Costellazione del Cigno',distanza:'≈ 2.600 anni luce (stima incerta)',scatto:'31 maggio 2024',scattoAnno:2024,
+n:'49',nome:'IC 5146 Nebulosa Bozzolo',costellazione:'Costellazione del Cigno',distanza:'≈ 2.600 anni luce (stima incerta)',scatto:'29 maggio 2024',scattoAnno:2024,
 clip:{file:'../asset/49/scena3.mp4',audio:'../asset/49/ambiente3.m4a',x:[.45,.75]},
 asset:'../asset/49/',fuoco:[.555,.481],zoom:2,
 sottotitolo:'Dalla nebulosa Bozzolo a Mileto, il giorno in cui il Sole si spense. Talete lo aveva previsto.',

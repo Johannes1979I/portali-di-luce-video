@@ -1,6 +1,6 @@
 /* Portale 60 · M27 Nebulosa Manubrio → circa 666: l'imperatore Costante II a Siracusa, capitale dell'Impero */
 window.PORTALE={
-n:'60',nome:'M27 Nebulosa Manubrio',costellazione:'Costellazione della Volpetta',distanza:'≈ 1.360 anni luce',scatto:'27 luglio 2026',scattoAnno:2026,
+n:'60',nome:'M27 Nebulosa Manubrio',costellazione:'Costellazione della Volpetta',distanza:'≈ 1.360 anni luce',scatto:'25 luglio 2026',scattoAnno:2026,
 clip:{file:'../asset/60/scena.mp4',audio:'../asset/60/ambiente.m4a',x:[.4,.55]},
 asset:'../asset/60/',fuoco:[.505,.454],zoom:2.2,
 sottotitolo:'Dalla nebulosa Manubrio a Siracusa, dove per cinque anni abita l’imperatore di Costantinopoli.',

@@ -1,6 +1,6 @@
 /* Portale 34 · M16 Nebulosa Aquila → Neolitico (≈ 5.000 a.C.): Passo di Corvo (Foggia). Il pastore che vede il ragazzo: scena muta */
 window.PORTALE={
-n:'34',nome:'M16 Nebulosa Aquila',costellazione:'Costellazione del Serpente',distanza:'≈ 7.000 anni luce',scatto:'7 giugno 2024',scattoAnno:2024,
+n:'34',nome:'M16 Nebulosa Aquila',costellazione:'Costellazione del Serpente',distanza:'≈ 7.000 anni luce',scatto:'5 giugno 2024',scattoAnno:2024,
 clip:{file:'../asset/34/scena.mp4',audio:'../asset/34/ambiente.m4a',x:[.3,.7]},
 asset:'../asset/34/',fuoco:[.5,.5],zoom:2.2,
 sottotitolo:'Dalla Nebulosa Aquila al Tavoliere delle Puglie, dove un pastore alza gli occhi al cielo. E vede qualcuno.',

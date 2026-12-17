@@ -2,7 +2,7 @@
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis). Qui il personaggio NON vede il ragazzo:
    la freccia arriva, il tempo si ferma un attimo prima del peggio, poi cinquemila anni di neve e il ritrovamento del 1991. */
 window.PORTALE={
-n:'42',nome:'NGC 2237 Nebulosa Rosetta',costellazione:'Costellazione dell’Unicorno',distanza:'≈ 5.200 anni luce',scatto:'12 gennaio 2026',scattoAnno:2026,
+n:'42',nome:'NGC 2237 Nebulosa Rosetta',costellazione:'Costellazione dell’Unicorno',distanza:'≈ 5.200 anni luce',scatto:'10 gennaio 2026',scattoAnno:2026,
 clip:{file:'../asset/42/scena.mp4',audio:'../asset/42/ambiente.m4a',x:[.3,.7]},
 asset:'../asset/42/',fuoco:[.535,.474],zoom:2,
 sottotitolo:'Dalla Nebulosa Rosetta a un valico delle Alpi, a più di tremila metri. Un uomo sale verso il ghiacciaio. Lo conosceremo come Ötzi.',

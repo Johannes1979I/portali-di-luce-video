@@ -1,6 +1,6 @@
 /* Portale 78 · Cometa C/2023 A3 Tsuchinshan-ATLAS → la luce è partita 4 minuti fa; la storia è adesso: ottobre 2024, tutta l'Italia alza gli occhi */
 window.PORTALE={
-n:'78',nome:'Cometa C/2023 A3 (Tsuchinshan-ATLAS)',costellazione:'Costellazione del Serpente',distanza:'≈ 4 minuti luce',scatto:'ottobre 2024',scattoAnno:2024,
+n:'78',nome:'Cometa C/2023 A3 (Tsuchinshan-ATLAS)',costellazione:'Costellazione della Vergine',distanza:'≈ 4 minuti luce',scatto:'14 ottobre 2024',scattoAnno:2024,
 clip:{file:'../asset/78/scena.mp4',audio:'../asset/78/ambiente.m4a',x:.5},
 asset:'../asset/78/',fuoco:[.515,.389],zoom:1.9,spegni:false,
 sottotitolo:'La cometa dell’ottobre 2024: per qualche sera, in tutta Italia, la gente alza gli occhi al cielo.',

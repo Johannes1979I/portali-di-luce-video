@@ -1,6 +1,6 @@
 /* Portale 58 · Sh2-274 Nebulosa Medusa → 20 marzo 526: Ravenna, gli ultimi mesi di Teodorico */
 window.PORTALE={
-n:'58',nome:'Sh2-274 Nebulosa Medusa',costellazione:'Costellazione dei Gemelli',distanza:'≈ 1.500 anni luce',scatto:'20 marzo 2026',scattoAnno:2026,
+n:'58',nome:'Sh2-274 Nebulosa Medusa',costellazione:'Costellazione dei Gemelli',distanza:'≈ 1.500 anni luce',scatto:'18 marzo 2026',scattoAnno:2026,
 clip:{file:'../asset/58/scena.mp4',audio:'../asset/58/ambiente.m4a',x:[.35,.65]},
 asset:'../asset/58/',fuoco:[.51,.504],zoom:2,
 sottotitolo:'Dalla nebulosa Medusa a Ravenna, la capitale dei Goti, in un giorno di primavera.',

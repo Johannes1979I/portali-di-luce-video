@@ -1,6 +1,6 @@
 /* Portale 01 · Quintetto di Stephan → Permiano inferiore (≈ 290 milioni di anni fa) */
 window.PORTALE={
-n:'01',nome:'Quintetto di Stephan',costellazione:'Costellazione di Pegaso',distanza:'≈ 290 milioni di anni luce',scatto:'settembre 2024',scattoAnno:2024,
+n:'01',nome:'Quintetto di Stephan',costellazione:'Costellazione di Pegaso',distanza:'≈ 290 milioni di anni luce',scatto:'28-30 settembre 2024',scattoAnno:2024,
 clip:{file:'../asset/01/scena.mp4',audio:'../asset/01/ambiente.m4a',x:.47},
 asset:'../asset/01/',fuoco:[.512,.52],zoom:3.5,
 sottotitolo:'Dalla foto alla Terra di 290 milioni di anni fa: la Pangea, i vulcani di Bolzano, i Dimetrodon.',

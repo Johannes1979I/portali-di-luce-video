@@ -1,6 +1,6 @@
 /* Portale 24 · NGC 2359 Elmo di Thor → Epigravettiano (≈ 12.000 a.C.): la sepoltura del cacciatore di Riparo Villabruna (Belluno) */
 window.PORTALE={
-n:'24',nome:'NGC 2359 Elmo di Thor',costellazione:'Costellazione del Cane Maggiore',distanza:'≈ 14.000 anni luce (stima incerta)',scatto:'23 maggio 2024',scattoAnno:2024,
+n:'24',nome:'NGC 2359 Elmo di Thor',costellazione:'Costellazione del Cane Maggiore',distanza:'≈ 14.000 anni luce (stima incerta)',scatto:'21 maggio 2024',scattoAnno:2024,
 clip:{file:'../asset/24/scena.mp4',audio:'../asset/24/ambiente.m4a',x:[.64,.72]},
 asset:'../asset/24/',fuoco:[.523,.53],zoom:2.2,
 sottotitolo:'Dall’Elmo di Thor a un riparo sotto la roccia, nelle Dolomiti, dove si saluta un cacciatore.',

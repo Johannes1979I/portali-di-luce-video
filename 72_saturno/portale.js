@@ -1,12 +1,12 @@
-/* Portale 72 · Saturno → la luce è partita 74 minuti fa; la storia: Padova, luglio 1610, Galileo vede Saturno «triplo».
+/* Portale 72 · Saturno → la luce è partita 75 minuti fa; la storia: Padova, luglio 1610, Galileo vede Saturno «triplo».
    Video «spettacolare» (Galileo, STILE.md § 8 bis): le «orecchie» di Saturno che diventano l'anello, poi la divisione di Cassini. */
 window.PORTALE={
-n:'72',nome:'Saturno',costellazione:'Costellazione del Capricorno',distanza:'≈ 74 minuti luce',scatto:'settembre 2022',scattoAnno:2022,
+n:'72',nome:'Saturno',costellazione:'Costellazione del Capricorno',distanza:'≈ 75 minuti luce',scatto:'19 settembre 2022',scattoAnno:2022,
 clip:{file:'../asset/72/scena.mp4',audio:'../asset/72/ambiente.m4a',x:[.4,.55]},
 asset:'../asset/72/',fuoco:[.54,.547],zoom:3.2,spegni:false,
 sottotitolo:'Il pianeta con l’anello. Il primo a vederlo, Galileo, non capì che cosa fosse.',
 stelle:['Saturno con il suo anello, fotografato con il telescopio: un disco giallo e un anello sottile intorno.','Quattrocento anni fa, con un cannocchiale piccolo, l’anello sembrava un’altra cosa.'],
-anniFa:74/525960,luce:{n:74,unita:'minuti',testo:'74 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'luglio 1610',arrivo:'Galileo vede Saturno «triplo»',etichettaArrivo:'La luce di Saturno parte',
+anniFa:75/525960,luce:{n:75,unita:'minuti',testo:'75 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'luglio 1610',arrivo:'Galileo vede Saturno «triplo»',etichettaArrivo:'La luce di Saturno parte',
 dove:{tipo:'mappa',box:[10.6,44.7,13.2,46.0],punto:[11.873,45.4],etichetta:'qui: Padova, la casa di Galileo',titolo:'Dove siamo',nota:'Padova fa parte della Repubblica di Venezia.',nomi:[['Venezia',12.34,45.44,'#3b2a1a'],['Adriatico',12.75,45.05,'#bfe3ff'],['Colli Euganei',11.68,45.3,'#3b2a1a']]},
 capScena:'Le orecchie di Saturno',epoca:'luglio 1610 · Padova',
 didascalie:['Luglio 1610, Padova. Galileo punta il cannocchiale su Saturno e vede una cosa strana: tre stelle attaccate, una grande e due piccole ai lati.','Per non farsi rubare la scoperta la scrive in un anagramma, una frase con le lettere mescolate. Poi la svela: «Ho osservato il pianeta più alto triplo».','Nel 1659 Huygens capisce che è un anello. Nel 1675 l’italiano Cassini, a Parigi, vede che l’anello ha una riga scura: la «divisione di Cassini».'],
@@ -18,7 +18,7 @@ frase:['Un codice segreto. Un trucco da giocatore.','«Lui intanto ha visto. Ed 
 personaggi:{x:.15,u:.45,forma:.82,rimTop:'rgba(255,215,160,.9)',rimLow:'rgba(255,200,140,.85)'},
 suono:{vento:.02,rombo:0,rumoreScena:['bandpass',2600,2400,5,.012,3,3]},
 scienza:['Saturno è a circa 1,3 miliardi di km: la sua luce arriva in poco più di un’ora. I suoi anelli sono larghi 270.000 km ma spessi spesso meno di un chilometro.','L’anagramma di Galileo era SMAISMRMILMEPOETALEUMIBUNENUGTTAUIRAS: «Altissimum planetam tergeminum observavi», ho osservato il pianeta più alto triplo.','Nel 1612 le «orecchie» sparirono: la Terra vedeva gli anelli di taglio. Christiaan Huygens spiegò l’anello nel 1659; Giovanni Domenico Cassini, ligure, trovò la divisione nel 1675.'],
-verifiche:['Nel settembre 2022 Saturno era a circa 8,9 unità astronomiche: la luce impiega circa 74 minuti (il piano diceva ≈ 1,2 ore).','La lettera a Belisario Vinta è del 30 luglio 1610: da controllare la grafia esatta sull’Edizione Nazionale.','Il dialogo è inventato (è il racconto del libro).'],
+verifiche:['Il 19 settembre 2022 Saturno era a circa 9 unità astronomiche: la luce impiega circa 75 minuti (il piano diceva ≈ 1,2 ore).','La lettera a Belisario Vinta è del 30 luglio 1610: da controllare la grafia esatta sull’Edizione Nazionale.','Il dialogo è inventato (è il racconto del libro).'],
 daDecidere:[]
 };
 window.SCENA=(()=>{

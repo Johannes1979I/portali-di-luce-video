@@ -1,7 +1,7 @@
 /* Portale 67 · Albireo → dicembre 1592: Galileo arriva a Padova.
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): Galileo, 28 anni, rivede il ragazzo undici anni dopo Pisa. */
 window.PORTALE={
-n:'67',nome:'Albireo',costellazione:'Costellazione del Cigno',distanza:'≈ 430 anni luce (stima incerta)',scatto:'2 maggio 2022',scattoAnno:2022,
+n:'67',nome:'Albireo',costellazione:'Costellazione del Cigno',distanza:'≈ 430 anni luce (stima incerta)',scatto:'30 aprile 2022',scattoAnno:2022,
 clip:{file:'../asset/67/scena.mp4',audio:'../asset/67/ambiente.m4a',x:[.4,.65]},
 asset:'../asset/67/',fuoco:[.495,.504],zoom:2.4,
 sottotitolo:'Dalla stella doppia Albireo a Padova, dove un professore di 28 anni comincia a insegnare matematica.',

@@ -1,6 +1,6 @@
 /* Portale 75 · Cometa 12P/Pons-Brooks → la luce è partita 13 minuti fa; la cometa torna ogni 71 anni: sotto di lei il mondo cambia, lei no */
 window.PORTALE={
-n:'75',nome:'Cometa 12P/Pons-Brooks',costellazione:'Costellazione di Andromeda',distanza:'≈ 13 minuti luce',scatto:'12 marzo 2024',scattoAnno:2024,
+n:'75',nome:'Cometa 12P/Pons-Brooks',costellazione:'Costellazione di Andromeda',distanza:'≈ 13 minuti luce',scatto:'10 marzo 2024',scattoAnno:2024,
 clip:{file:'../asset/75/scena.mp4',audio:'../asset/75/ambiente.m4a',x:[.35,.6]},
 asset:'../asset/75/',fuoco:[.69,.574],zoom:2.2,spegni:false,
 sottotitolo:'Una cometa che torna ogni 71 anni: ogni volta trova sotto di sé un mondo diverso.',

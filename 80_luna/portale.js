@@ -1,16 +1,16 @@
-/* Portale 80 · Luna → la luce è partita 1,2 secondi fa. Dalla Luna alla Terra, fino al giardino di casa la sera del 25 febbraio 2026:
+/* Portale 80 · Luna → la luce è partita 1,2 secondi fa. Dalla Luna alla Terra, fino al giardino di casa la sera del 23 febbraio 2026:
    papà ha preparato due tazze ed aspetta sotto la finestra azzurra del figlio (capitolo XIX). */
 window.PORTALE={
-n:'80',nome:'Luna',costellazione:'La nostra Luna',distanza:'≈ 1,2 secondi luce',scatto:'25 febbraio 2026',scattoAnno:2026,
+n:'80',nome:'Luna',costellazione:'La nostra Luna',distanza:'≈ 1,2 secondi luce',scatto:'23 febbraio 2026',scattoAnno:2026,
 clip:{file:'../asset/80/scena.mp4',audio:'../asset/80/ambiente.m4a',x:.55},
 asset:'../asset/80/',fuoco:[.48,.40],zoom:2.6,spegni:false,
 sottotitolo:'L’ultimo portale: la luce più vicina di tutto il libro. Da qui si torna a casa.',
 stelle:['La Luna crescente: i colori sono veri ma esaltati e raccontano le rocce. Il blu è il titanio del Mare della Tranquillità, dove nel 1969 scesero i primi uomini.','Lungo il confine tra luce e ombra i crateri si vedono meglio: le loro ombre sono lunghissime.'],
-anniFa:1.2/31557600,luce:{n:1.2,unita:'secondi',testo:'1,2 secondi',nota:'prima dello scatto',ponte:'E la storia, adesso, sei tu'},dataArrivo:'25 febbraio 2026',arrivo:'Si torna a casa',etichettaArrivo:'La luce della Luna parte',
+anniFa:1.2/31557600,luce:{n:1.2,unita:'secondi',testo:'1,2 secondi',nota:'prima dello scatto',ponte:'E la storia, adesso, sei tu'},dataArrivo:'23 febbraio 2026',arrivo:'Si torna a casa',etichettaArrivo:'La luce della Luna parte',
 dove:{tipo:'globo',lon0:12,lat0:30,punto:[12.5,42.5],etichetta:'qui: casa',titolo:'Dove siamo',nota:'Un giardino, un telescopio ed una finestra accesa.'},
 capScena:'La Terra vista dalla Luna',epoca:'adesso · dalla Luna',
 didascalie:['La luce della Luna arriva in 1,2 secondi: è la luce più vicina di tutto il libro.','Da quassù la Terra è un globo azzurro. La luce che parte da lì ci mette lo stesso tempo ad arrivare: 1,2 secondi.','Laggiù c’è un giardino, con un telescopio. Il viaggio è durato poco più di un respiro.'],
-incontro:{clip:[{file:'../asset/80/scena2.mp4',audio:'../asset/80/ambiente2.m4a',x:.5},{file:'../asset/80/scena3.mp4',audio:'../asset/80/ambiente3.m4a',x:[.4,.6],da:22.3}],durata:34,momento:14,capitolo:'Il ritorno',epoca:'25 febbraio 2026 · il giardino di casa',
+incontro:{clip:[{file:'../asset/80/scena2.mp4',audio:'../asset/80/ambiente2.m4a',x:.5},{file:'../asset/80/scena3.mp4',audio:'../asset/80/ambiente3.m4a',x:[.4,.6],da:22.3}],durata:34,momento:14,capitolo:'Il ritorno',epoca:'23 febbraio 2026 · il giardino di casa',
   didascalie:[[1.4,6.6,'Una sera di febbraio. Papà ha messo a fuoco la Luna ed ha preparato due tazze.'],[7,12.6,'Al primo piano c’è una finestra accesa di azzurro. Papà aspetta che suo figlio scenda.']],
   battute:[[15.2,18.4,'ragazzo','Quanto ha aspettato?'],[18.7,22.6,'lux','Finché la Luna non è andata dietro i tetti.'],[23,27,'lux','Vai, grande ragazzo. Il resto tocca a te.']],
   citazione:{t0:27.6,t1:33.4,testo:'Questo portale lo scrivi tu.',fonte:'L’ultima pagina del libro, lasciata bianca'}},
@@ -18,7 +18,7 @@ frase:['«Quanto è durato il viaggio?»','«Un respiro. E tutta la storia del m
 personaggi:{x:.15,u:.45,forma:.9,rimTop:'rgba(200,215,255,.9)',rimLow:'rgba(255,215,170,.85)'},
 suono:{vento:0,rombo:0,rumoreScena:['bandpass',400,300,1,.008,3,3]},
 scienza:['La Luna è in media a 384.400 km: la luce impiega circa 1,3 secondi ad arrivare; la sera dello scatto era più vicina, a 364.000 km, e ne bastavano 1,2. Gli astronauti dell’Apollo, parlando con la Terra, sentivano le risposte con quasi 3 secondi di ritardo.','Dalla Luna la Terra resta quasi ferma nel cielo e mostra le fasi, come la Luna vista da noi.','Sulla Luna ci sono specchi lasciati dalle missioni Apollo: puntandoci un laser e misurando quanto torna indietro la luce, si misura la distanza con una precisione di pochi millimetri.'],
-verifiche:['La sera del 25 febbraio 2026 la Luna era crescente, illuminata per circa due terzi (come nella foto), a circa 364.000 km: 1,2 secondi luce (calcolato con astropy). In media è a 384.400 km, 1,3 secondi.','Il giardino, la casa e il papà sono il racconto del libro: il luogo non è precisato.','Quella notte la Luna è tramontata verso le 3:40 (calcolato con ephem).'],
+verifiche:['La sera del 23 febbraio 2026 la Luna era crescente, illuminata per circa il 42%, a circa 365.000 km: 1,2 secondi luce (calcolato con ephem). Nella foto sembra illuminata per circa due terzi, come il 25 febbraio: data da confermare con l’autore. In media è a 384.400 km, 1,3 secondi.','Il giardino, la casa e il papà sono il racconto del libro: il luogo non è precisato.','Quella notte la Luna è tramontata verso le 3:40 (calcolato con ephem).'],
 daDecidere:[]
 };
 window.SCENA=(()=>{

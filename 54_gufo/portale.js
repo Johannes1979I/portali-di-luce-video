@@ -1,6 +1,6 @@
 /* Portale 54 · M97 Nebulosa Gufo → circa 7 a.C.: Betlemme. Centro spirituale del libro: trattato con delicatezza, senza ritratti. */
 window.PORTALE={
-n:'54',nome:'M97 Nebulosa Gufo',costellazione:'Costellazione dell’Orsa Maggiore',distanza:'≈ 2.030 anni luce',scatto:'2023',scattoAnno:2023,
+n:'54',nome:'M97 Nebulosa Gufo',costellazione:'Costellazione dell’Orsa Maggiore',distanza:'≈ 2.030 anni luce',scatto:'20 marzo 2023',scattoAnno:2023,
 clip:{file:'../asset/54/scena.mp4',audio:'../asset/54/ambiente.m4a',x:[.3,.45]},
 asset:'../asset/54/',fuoco:[.475,.496],zoom:2.4,
 sottotitolo:'Dalla nebulosa Gufo a una notte sulle colline di Betlemme, dove alcuni uomini hanno seguito una luce.',

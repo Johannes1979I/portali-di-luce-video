@@ -1,7 +1,7 @@
 /* Portale 57 · IC 405 Stella Fiammeggiante → 524: Boezio in carcere a Pavia scrive la Consolazione della Filosofia.
    Video «spettacolare» dei personaggi guida (STILE.md § 8 bis): la cella, il cielo che si apre, la Filosofia; Lux torna. */
 window.PORTALE={
-n:'57',nome:'IC 405 Stella Fiammeggiante',costellazione:'Costellazione dell’Auriga',distanza:'≈ 1.500 anni luce',scatto:'25 maggio 2024',scattoAnno:2024,
+n:'57',nome:'IC 405 Stella Fiammeggiante',costellazione:'Costellazione dell’Auriga',distanza:'≈ 1.500 anni luce',scatto:'23 maggio 2024',scattoAnno:2024,
 clip:{file:'../asset/57/scena.mp4',audio:'../asset/57/ambiente.m4a',x:[.4,.72]},
 asset:'../asset/57/',fuoco:[.57,.419],zoom:2,
 sottotitolo:'Dalla Stella Fiammeggiante a una prigione di Pavia, dove un uomo che ha perso tutto scrive guardando le stelle.',
