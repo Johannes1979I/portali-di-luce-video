@@ -7,6 +7,8 @@ const P=window.PORTALE,S=window.SCENA||{},IN=P.incontro||null,E=IN?IN.durata||30
    t è il tempo interno del montaggio, T quello che si vede: disp(t)=T, inte(T)=t. */
 const SA=15.2,SB=30.2,SALTO=P.clip?SB-SA:0,disp=t=>!SALTO||t<=SA?t:Math.max(SA,t-SALTO),inte=T=>!SALTO||T<SA?T:T+SALTO,DT=DUR-SALTO;
 const app=document.getElementById('app');
+/* nella mostra (viaggio di Lux) il video è dentro un riquadro: parte da solo, riempie lo spazio e alla fine lo dice alla mostra */
+const MOSTRA=new URLSearchParams(location.search).has('mostra')&&window.parent!==window;if(MOSTRA)document.documentElement.classList.add('in-mostra');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CHAPS=[[0,'La foto'],[8.3,'Stelle spente'],...(SALTO?[]:[[15,'Indietro'],[27.2,P.dove&&P.dove.capitolo||'Dove']]),[31,P.capScena||'La scena'],...(IN?[[51,IN.capitolo||'L’incontro']]:[]),[51.4+E,'La frase']];
 app.innerHTML=`<div class="top"><h1>Portale ${esc(P.n)} · ${esc(P.nome)}</h1><nav><a href="../index.html">Tutti i portali</a>${P.prec?`<a href="../${esc(P.prec)}/index.html">← ${esc(P.prec.slice(0,2))}</a>`:''}${P.succ?`<a href="../${esc(P.succ)}/index.html">${esc(P.succ.slice(0,2))} →</a>`:''}</nav></div>
@@ -236,7 +238,7 @@ chap.innerHTML=CHAPS.map(c=>`<button type="button" data-t="${disp(c[0])}"><b>${m
 function ui(){seek.value=T;seek.style.setProperty('--p',(T/DT*100)+'%');tm.textContent=mmss(T)+' / '+mmss(DT);play.textContent=playing?'❚❚':'▶';play.setAttribute('aria-label',playing?'Pausa':'Riproduci');let j=0;CHAPS.forEach((c,i)=>{if(T>=disp(c[0])+(c[0]>SA&&SALTO?-.1:0))j=i});[...chap.children].forEach((b,i)=>b.classList.toggle('on',i===j))}
 function go(){initAudio();AC.resume&&AC.resume();if(vid&&!vid.primed){vid.primed=1;vid.play().then(()=>{vid.primed=2;if(inte(T)<CT)vid.pause()}).catch(()=>{vid.primed=2})}for(const c of CX){const v=c.v;if(!v.primed){v.primed=1;v.play().then(()=>{v.primed=2;if(inte(T)<c.da)v.pause()}).catch(()=>{v.primed=2})}}if(M&&!MB&&MBp&&!go.w){go.w=1;start.hidden=true;MBp.finally(()=>go());return}playing=true;start.hidden=true;sveglia();p0=performance.now();t0=T>=DT?0:T;T=t0;startAudio(inte(t0));requestAnimationFrame(loop)}
 function pause(){playing=false;sveglia();stopAudio();if(vid)vid.pause();CX.forEach(c=>c.v.pause());ui()}
-function loop(now){if(!playing)return;T=t0+(now-p0)/1000;if(T>=DT){T=DT;render(T);pause();if(rec&&rec.state==='recording')setTimeout(()=>rec.stop(),300);return}render(T);ui();requestAnimationFrame(loop)}
+function loop(now){if(!playing)return;T=t0+(now-p0)/1000;if(T>=DT){T=DT;render(T);pause();if(MOSTRA)parent.postMessage({portale:'fine',n:P.n},'*');if(rec&&rec.state==='recording')setTimeout(()=>rec.stop(),300);return}render(T);ui();requestAnimationFrame(loop)}
 function jump(t){T=cl(t,0,DT);render(T);ui();if(playing){p0=performance.now();t0=T;startAudio(inte(T))}}
 start.onclick=go;play.onclick=()=>playing?pause():go();document.getElementById('again').onclick=()=>{T=0;playing?jump(0):go()};
 seek.oninput=()=>jump(+seek.value);chap.onclick=e=>{const b=e.target.closest('button');if(b){jump(+b.dataset.t);if(!playing)go()}};
@@ -265,6 +267,6 @@ recb.onclick=()=>{if(!window.MediaRecorder||!cv.captureStream){recp.textContent=
     else{const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=name;a.textContent=lbl;recp.append(a)}};
   T=0;rec.start(500);recp.textContent='Registrazione in corso: lascia la pagina in primo piano per '+Math.round(DT)+' secondi…';if(playing)jump(0);else go()};
 const poster=()=>{size();T=4.2;render(T);T=0;ui()};
-Promise.all(['600 40px Fraunces','italic 400 40px Fraunces','600 40px Manrope','400 40px Manrope'].map(f=>document.fonts.load(f))).catch(()=>{}).finally(()=>{if(img0.complete&&img0.naturalWidth)poster();img0.onload=poster;img1.onload=()=>{if(!playing)poster()}});
+Promise.all(['600 40px Fraunces','italic 400 40px Fraunces','600 40px Manrope','400 40px Manrope'].map(f=>document.fonts.load(f))).catch(()=>{}).finally(()=>{if(img0.complete&&img0.naturalWidth)poster();img0.onload=poster;img1.onload=()=>{if(!playing)poster()};if(MOSTRA){document.getElementById('frame').classList.add('aperto');setTimeout(go,400)}});
 window.__render=t=>{T=t;render(t);ui()};
 })();

@@ -58,3 +58,8 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .facts ul{margin:0;padding-left:18px}
 .warn{color:#ffb38a}
 @media(max-width:760px){.chap{grid-template-columns:repeat(3,minmax(0,1fr))}.facts{grid-template-columns:1fr}}
+
+/* nella mostra: solo il video */
+html.in-mostra,html.in-mostra body{margin:0;height:100%;overflow:hidden;background:#000}
+html.in-mostra .band{padding:0;max-width:none}
+html.in-mostra .top,html.in-mostra .sub,html.in-mostra .bar,html.in-mostra .chap,html.in-mostra .rec,html.in-mostra .facts,html.in-mostra .fs,html.in-mostra .start{display:none!important}
