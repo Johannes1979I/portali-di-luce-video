@@ -1,11 +1,11 @@
-/* Portale 75 · Cometa 12P/Pons-Brooks → la luce è partita 13 minuti fa; la cometa torna ogni 71 anni: sotto di lei il mondo cambia, lei no */
+/* Portale 75 · Cometa 12P/Pons-Brooks → la luce è partita 14 minuti fa; la cometa torna ogni 71 anni: sotto di lei il mondo cambia, lei no */
 window.PORTALE={
-n:'75',nome:'Cometa 12P/Pons-Brooks',costellazione:'Costellazione di Andromeda',distanza:'≈ 13 minuti luce',scatto:'10 marzo 2024',scattoAnno:2024,
+n:'75',nome:'Cometa 12P/Pons-Brooks',costellazione:'Costellazione di Andromeda',distanza:'≈ 14 minuti luce',scatto:'10 marzo 2024',scattoAnno:2024,
 clip:{file:'../asset/75/scena.mp4',audio:'../asset/75/ambiente.m4a',x:[.35,.6]},
 asset:'../asset/75/',fuoco:[.69,.574],zoom:2.2,spegni:false,
 sottotitolo:'Una cometa che torna ogni 71 anni: ogni volta trova sotto di sé un mondo diverso.',
 stelle:['La cometa 12P è la testa verde a destra, con la coda che si allunga verso sinistra.','Il verde viene da un gas, il carbonio biatomico, che brilla quando la luce del Sole lo colpisce.'],
-anniFa:13/525960,luce:{n:13,unita:'minuti',testo:'13 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'12 luglio 1812',arrivo:'Pons scopre la cometa a Marsiglia',etichettaArrivo:'La scena del romanzo',
+anniFa:14/525960,luce:{n:14,unita:'minuti',testo:'14 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'12 luglio 1812',arrivo:'Pons scopre la cometa a Marsiglia',etichettaArrivo:'La scena del romanzo',
 dove:{tipo:'globo',lon0:-20,lat0:30,punto:[5.37,43.3],etichetta:'Marsiglia, 1812',titolo:'Dove fu scoperta',nota:'Poi fu ritrovata negli Stati Uniti nel 1883.'},
 capScena:'La messaggera',epoca:'1457 · 1812 · 1883 · 1954 · 2024',
 didascalie:['La cometa 12P torna vicino al Sole ogni 71 anni. Nel marzo 2024 l’abbiamo fotografata così.','L’ultima volta era passata nel 1954, prima ancora nel 1883; Jean-Louis Pons la scoprì a Marsiglia nel 1812. Forse la videro anche nel 1385 e nel 1457.','È una messaggera: torna sempre uguale, e ogni volta trova sotto di sé un mondo diverso.'],
@@ -13,7 +13,7 @@ frase:['Le cose grandi non chiedono il permesso a nessuno per farsi trovare.','�
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(150,240,200,.85)',rimLow:'rgba(255,210,160,.8)'},
 suono:{vento:.03,rombo:0,rumoreScena:['bandpass',900,800,1,.015,3,3]},
 scienza:['La 12P/Pons-Brooks è larga circa 30 km. Nel 2023 ebbe delle esplosioni di gas che le diedero per qualche giorno la forma di due «corna».','Fu scoperta da Jean-Louis Pons il 12 luglio 1812 all’osservatorio di Marsiglia e ritrovata da William Brooks il 2 settembre 1883 a Phelps, negli Stati Uniti.','È passata al perielio, il punto più vicino al Sole, il 21 aprile 2024; il prossimo passaggio sarà nel 2095.'],
-verifiche:['Il 12 marzo 2024 la cometa era a circa 1,6 unità astronomiche dalla Terra: circa 13 minuti luce.','I passaggi del 1385 e del 1457 sono ipotesi degli studiosi, basate su cronache cinesi ed europee: nel video sono detti «forse».','Le scene degli anni (1457, 1812, 1883, 1954, 2024) sono ricostruzioni libere di come poteva essere il cielo sopra luoghi diversi.'],
+verifiche:['Il 10 marzo 2024 la cometa era a circa 1,65 unità astronomiche dalla Terra: circa 14 minuti luce.','I passaggi del 1385 e del 1457 sono ipotesi degli studiosi, basate su cronache cinesi ed europee: nel video sono detti «forse».','Le scene degli anni (1457, 1812, 1883, 1954, 2024) sono ricostruzioni libere di come poteva essere il cielo sopra luoghi diversi.'],
 daDecidere:[]
 };
 window.SCENA=(()=>{

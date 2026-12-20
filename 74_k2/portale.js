@@ -12,7 +12,7 @@ didascalie:['La cometa K2 viene dalla Nube di Oort: un guscio di miliardi di blo
 frase:['«Perché proprio noi ragazzi?»','«Un albero è difficile da abbattere. Un seme basta non farlo germogliare.»'],pagina:'559',capitolo:'Portale 74',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(150,210,255,.85)',rimLow:'rgba(255,210,160,.8)'},
 suono:{vento:0,rombo:.02,rumoreScena:['bandpass',300,200,1,.015,3,3]},
-scienza:['La Nube di Oort è così lontana che la luce del Sole ci mette più di un anno per arrivarci. Nessuno l’ha mai vista: la conosciamo dalle comete che ne arrivano.','La cometa C/2017 K2 fu scoperta il 21 maggio 2017 dal telescopio Pan-STARRS, alle Hawaii, a circa 16 unità astronomiche dal Sole.','Il 14 luglio 2022 passò a circa 1,8 unità astronomiche dalla Terra (270 milioni di km): la luce impiega circa 15 minuti.'],
+scienza:['La Nube di Oort è così lontana che la luce del Sole, per arrivare al suo bordo, ci mette più di un anno. Nessuno l’ha mai vista: la conosciamo dalle comete che ne arrivano.','La cometa C/2017 K2 fu scoperta il 21 maggio 2017 dal telescopio Pan-STARRS, alle Hawaii, a circa 16 unità astronomiche dal Sole.','Il 14 luglio 2022 passò a circa 1,8 unità astronomiche dalla Terra (270 milioni di km): la luce impiega circa 15 minuti.'],
 verifiche:['Distanza al 14 luglio 2022: circa 1,8 unità astronomiche, 15 minuti luce. Lo scatto è di luglio 2022.','«Milioni di anni» è un ordine di grandezza: le comete che arrivano dalla Nube di Oort impiegano milioni di anni a cadere verso il Sole. Per K2 non c’è una data precisa.'],
 daDecidere:[]
 };
