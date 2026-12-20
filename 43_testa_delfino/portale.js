@@ -3,7 +3,7 @@ window.PORTALE={
 n:'43',nome:'Sh2-308 Testa di Delfino',costellazione:'Costellazione del Cane Maggiore',distanza:'≈ 5.200 anni luce',scatto:'20 febbraio 2026',scattoAnno:2026,
 clip:{file:'../asset/43/scena.mp4',audio:'../asset/43/ambiente.m4a',x:[.45,.7]},
 asset:'../asset/43/',fuoco:[.5,.5],zoom:2.2,
-sottotitolo:'Dalla bolla della Testa di Delfino alle rive del Nilo, dove un re mette insieme due corone.',
+sottotitolo:'Dalla bolla della Testa di Delfino alle rive del Nilo, dove un re porta prima una corona, poi l’altra.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la Testa di Delfino: una bolla di gas soffiata dal vento di una stella caldissima.'],
 anniFa:5200,arrivo:'Egitto: la luce della Testa di Delfino parte',etichettaArrivo:'La luce della Testa di Delfino parte',
 dove:{tipo:'mappa',box:[27.6,22.2,35.4,32.6],punto:[32.78,25.1],etichetta:'qui: Nekhen (Ieracompoli), Alto Egitto',titolo:'Dove siamo',nota:'Sono le coste di oggi.',nomi:[['Nilo',30.6,27.6,'#bfe3ff'],['Mar Rosso',34.4,26.4,'#bfe3ff'],['Mediterraneo',29.6,32.1,'#bfe3ff']]},

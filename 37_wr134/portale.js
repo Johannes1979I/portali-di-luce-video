@@ -3,17 +3,17 @@ window.PORTALE={
 n:'37',nome:'WR 134',costellazione:'Costellazione del Cigno',distanza:'≈ 6.000 anni luce',scatto:'27 giugno 2026',scattoAnno:2026,
 clip:{file:'../asset/37/scena.mp4',audio:'../asset/37/ambiente.m4a',x:[.35,.6]},
 asset:'../asset/37/',fuoco:[.64,.45],zoom:2,
-sottotitolo:'Dalla bolla soffiata da una stella enorme alla Mesopotamia, dove un villaggio diventa la prima città.',
+sottotitolo:'Dalla bolla soffiata da una stella enorme alla Mesopotamia, dove un villaggio diventa una delle prime città.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta la bolla di WR 134: una stella così calda e violenta che il suo vento spinge via il gas tutto intorno.'],
 anniFa:6000,arrivo:'Uruk: la luce di WR 134 parte',etichettaArrivo:'La luce di WR 134 parte',
 dove:{tipo:'mappa',box:[40,28.4,50.6,35.4],punto:[45.64,31.32],etichetta:'qui: Uruk (Iraq)',titolo:'Dove siamo',nota:'Sono le coste di oggi: allora il mare arrivava più vicino a Uruk.',nomi:[['Eufrate',42.6,32.3,'#bfe3ff'],['Tigri',45.2,33.4,'#bfe3ff'],['Golfo Persico',49,29.3,'#bfe3ff']]},
-capScena:'La prima città',epoca:'circa 4.000 a.C. · Uruk',
+capScena:'Una delle prime città',epoca:'circa 4.000 a.C. · Uruk',
 didascalie:['In Mesopotamia, tra il Tigri e l’Eufrate, il villaggio di Uruk cresce fino a diventare qualcosa di nuovo: una città.','Migliaia di persone vivono insieme: contadini, vasai, tessitori, sacerdoti. I canali portano l’acqua ai campi, le barche di canne portano le merci.','Su una grande terrazza di mattoni si alza un tempio bianco. Fra qualche secolo, qui, per contare il grano e le pecore, nascerà la scrittura.'],
-frase:['«È… scrittura?»','«Non ancora. Ma è la prima volta che un ricordo esce dalla testa di qualcuno e resta.»'],pagina:'264',capitolo:'Portale 37',
+frase:['«È… scrittura?»','«Non ancora. Ma è un ricordo che esce dalla testa di qualcuno e resta.»'],pagina:'264',capitolo:'Portale 37',
 personaggi:{x:.16,u:.46,forma:.7,rimTop:'rgba(255,200,140,.95)',rimLow:'rgba(255,215,160,.9)'},
 suono:{scena:[55,82.4,110,138.6,164.8],vento:.06,rombo:0,rumoreScena:['bandpass',2600,2400,3,.02,3,3]},
-scienza:['Uruk, nel sud dell’attuale Iraq, è considerata la prima città della storia: tra il 4.000 e il 3.100 a.C. diventa un centro di decine di migliaia di abitanti, con mura lunghe quasi dieci chilometri.','Il «Tempio Bianco», intonacato di bianco su un’alta terrazza di mattoni crudi, risale a circa il 3.500 a.C.','A Uruk sono state trovate alcune delle più antiche tavolette scritte, di circa il 3.300–3.100 a.C.: sono conti di grano, birra e animali.'],
-verifiche:['WR 134 è a circa 6.000 anni luce: la luce parte intorno al 3.975 a.C., all’inizio del «periodo di Uruk».','Il Tempio Bianco è di qualche secolo dopo (circa 3.500 a.C.): la scena mette insieme la città che cresce e il suo tempio.','Il numero di abitanti è una stima degli archeologi; nel 4.000 a.C. la città era più piccola che alla fine del periodo.'],
+scienza:['Uruk, nel sud dell’attuale Iraq, è considerata una delle prime città della storia, forse la prima: tra il 4.000 e il 3.100 a.C. diventa un centro di decine di migliaia di abitanti, con mura lunghe quasi dieci chilometri.','Il «Tempio Bianco», intonacato di bianco su un’alta terrazza di mattoni crudi, risale a circa il 3.500 a.C.','A Uruk sono state trovate alcune delle più antiche tavolette scritte, di circa il 3.300–3.100 a.C.: sono conti di grano, birra e animali.'],
+verifiche:['WR 134 è a circa 6.000 anni luce: la luce parte intorno al 3.975 a.C., all’inizio del «periodo di Uruk».','Il Tempio Bianco è di qualche secolo dopo (circa 3.500 a.C.): la scena mette insieme la città che cresce e il suo tempio. Anche le palle d’argilla con i segni sono di qualche secolo più tarde.','Il numero di abitanti è una stima degli archeologi; nel 4.000 a.C. la città era più piccola che alla fine del periodo.'],
 daDecidere:['La battuta finale è una proposta: va presa dal testo del libro.','Il numero di pagina va fissato con l’impaginato.']
 };
 window.SCENA=(()=>{

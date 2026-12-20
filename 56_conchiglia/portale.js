@@ -6,9 +6,9 @@ clip:{file:'../asset/56/scena.mp4',audio:'../asset/56/ambiente.m4a',x:[.3,.7]},
 asset:'../asset/56/',fuoco:[.5,.489],zoom:2,
 sottotitolo:'Dalla nebulosa Conchiglia al golfo di Napoli, il giorno in cui il Vesuvio si risveglia.',
 stelle:['Spegniamo le stelle: sono vicine, la loro luce è partita da poco.','Resta Sh2-119: una grande nube di gas rosso nel Cigno, accesa da una sola stella caldissima.'],
-anniFa:1946,dataArrivo:'ottobre 79 d.C.',arrivo:'L’eruzione del Vesuvio',etichettaArrivo:'La luce della Conchiglia parte',
+anniFa:1946,dataArrivo:'79 d.C.',arrivo:'L’eruzione del Vesuvio',etichettaArrivo:'La luce della Conchiglia parte',
 dove:{tipo:'mappa',box:[13.4,40.2,15.2,41.3],punto:[14.08,40.79],etichetta:'qui: Capo Miseno',titolo:'Dove siamo',nota:'Sono le coste di oggi. Di fronte, il Vesuvio; ai suoi piedi Pompei ed Ercolano.',nomi:[['Vesuvio',14.43,40.82,'#3b2a1a'],['Pompei',14.49,40.75,'#3b2a1a'],['golfo di Napoli',14.2,40.66,'#bfe3ff']]},
-capScena:'Il Vesuvio',epoca:'ottobre 79 d.C. · Capo Miseno',
+capScena:'Il Vesuvio',epoca:'79 d.C. · Capo Miseno',
 didascalie:['Capo Miseno, sul golfo di Napoli. All’una del pomeriggio una nube enorme si alza dal Vesuvio. Nessuno sa che è un vulcano.','Plinio il Vecchio, comandante della flotta e grande naturalista, salpa con le navi per salvare chi vive sulla costa. Non tornerà.','Suo nipote, Plinio il Giovane, ha diciassette anni. Resta a Miseno e, anni dopo, racconterà tutto in due lettere.'],
 incontro:{clip:[{file:'../asset/56/scena2.mp4',audio:'../asset/56/ambiente2.m4a',x:.5},{file:'../asset/56/scena3.mp4',audio:'../asset/56/ambiente3.m4a',x:.5,da:14}],durata:30,momento:9,capitolo:'Tra i fotogrammi',epoca:'ottobre 79 d.C. · e poi?',rintocchi:[],
   didascalie:[[.6,5.4,'Le pagine girano da sole, sempre più in fretta: il ghiaccio, il pozzo, Betlemme. Tutto grigio, nessuno ha più la faccia.']],
@@ -17,8 +17,8 @@ incontro:{clip:[{file:'../asset/56/scena2.mp4',audio:'../asset/56/ambiente2.m4a'
 frase:['«Dov’eri?! Cinque giorni!»','«Anche la cenere copre. Ma conserva.»'],pagina:'399',capitolo:'Portale 56',
 personaggi:{x:.15,u:.45,forma:.72,rimTop:'rgba(255,190,140,.95)',rimLow:'rgba(255,205,160,.9)'},
 suono:{vento:.06,rombo:.35,rumoreScena:['lowpass',140,90,.8,.08,3,3]},
-scienza:['Sh2-119 è una grande nube di idrogeno nel Cigno, accesa da una sola stella azzurra, 68 Cygni, molto più calda e massiccia del Sole.','L’eruzione del 79 d.C. seppellì Pompei, Ercolano, Stabia e Oplontis. Per secoli è stata datata al 24 agosto; un’iscrizione a carboncino trovata a Pompei nel 2018 fa pensare piuttosto al 24 ottobre.','Le due lettere di Plinio il Giovane allo storico Tacito sono la prima descrizione scientifica di un’eruzione: ancora oggi le eruzioni con la colonna «a pino» si chiamano «pliniane».'],
-verifiche:['Regola delle distanze incerte: le stime pubblicate per Sh2-119 vanno da circa 1.400 a 2.000 anni luce. Con 1.946 anni luce la luce parte nell’ottobre del 79 d.C., il mese dell’eruzione: nel video è indicato come «stima incerta».','La data di ottobre è quella oggi più accettata, ma non è certa (vedi la scheda scienza).','L’atto «Tra i fotogrammi» è il racconto del libro (Capodanno, il Rumore), non un fatto storico.'],
+scienza:['Sh2-119 è una grande nube di idrogeno nel Cigno, accesa da una sola stella azzurra, 68 Cygni, molto più calda e massiccia del Sole.','L’eruzione del 79 d.C. seppellì Pompei, Ercolano, Stabia e Oplontis. I manoscritti più antichi di Plinio dicono 24 agosto; alcuni indizi, tra cui un’iscrizione a carboncino trovata a Pompei nel 2018, fanno pensare all’autunno. La discussione è ancora aperta.','Le due lettere di Plinio il Giovane allo storico Tacito sono la prima descrizione scientifica di un’eruzione: ancora oggi le eruzioni con la colonna «a pino» si chiamano «pliniane».'],
+verifiche:['Regola delle distanze incerte: le stime pubblicate per Sh2-119 vanno da circa 1.400 a 2.000 anni luce. Con 1.946 anni luce la luce parte nel 79 d.C., l’anno dell’eruzione: nel video è indicato come «stima incerta».','Il mese dell’eruzione è discusso, agosto o autunno (vedi la scheda scienza): il video dice solo l’anno.','L’atto «Tra i fotogrammi» è il racconto del libro (Capodanno, il Rumore), non un fatto storico.'],
 daDecidere:[]
 };
 window.SCENA=(()=>{
