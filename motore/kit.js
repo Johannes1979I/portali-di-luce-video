@@ -1,4 +1,4 @@
-/* Kit di disegno condiviso dai video di "Portali di luce".
+/* Kit di disegno condiviso dai video di "Portali di Luce".
    KIT(g,W,H) restituisce funzioni che disegnano in coordinate del canvas.
    Regola di stile: sagome a strati, una luce dell'epoca + la luce di Lux, filo di luce sui bordi. */
 window.KIT=function(g,W,H){

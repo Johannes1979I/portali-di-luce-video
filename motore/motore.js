@@ -1,4 +1,4 @@
-/* Motore comune dei video di "Portali di luce" (vedi ../STILE.md).
+/* Motore comune dei video di "Portali di Luce" (vedi ../STILE.md).
    Ogni portale definisce window.PORTALE (testi e numeri) e window.SCENA ({disegna, primoPiano?}).
    Fasi: foto che respira 0–8 · stelle spente 8–15 · contatore 15–27 · dove 27–31 · scena 31–51 · frase 51–57 · invito 57–59,5 */
 (function(){
@@ -123,7 +123,7 @@ function ending(t){const d=sm(51.3,53,t)*.62+sm(56.2,57.6,t)*.38;if(d>0){g.fillS
   const q1=win(t,51.8,56.6,.8,.7),q2=win(t,53.4,56.6,.8,.7),fs=Math.min(H*.058,W*.042);
   const line=(s,y,col,al)=>{g.font=`italic 400 ${fs}px ${SERIF}`;k.wrap(s,W*.9).forEach((l,i,arr)=>k.text(l,W/2,y+(i-(arr.length-1)/2)*fs*1.15,`italic 400 ${fs}px ${SERIF}`,col,al,'center'))};
   line(P.frase[0],H*.43,'#f4f1ea',q1);line(P.frase[1],H*.58,'#ffd27a',q2);
-  const e=win(t,57.1,DUR+1,.9,.1);k.text('Continua il viaggio a pagina '+(P.pagina||'…'),W/2,H*.5,`600 ${Math.min(H*.052,W*.04)}px ${SERIF}`,'#f4f1ea',e,'center');k.text('Portali di luce · '+P.capitolo,W/2,H*.57,`400 ${H*.028}px ${SANS}`,'#8fd3ff',e,'center')}
+  const e=win(t,57.1,DUR+1,.9,.1);k.text('Continua il viaggio a pagina '+(P.pagina||'…'),W/2,H*.5,`600 ${Math.min(H*.052,W*.04)}px ${SERIF}`,'#f4f1ea',e,'center');k.text('Portali di Luce · '+P.capitolo,W/2,H*.57,`400 ${H*.028}px ${SANS}`,'#8fd3ff',e,'center')}
 function flash(t){const f=sm(30.3,31,t)*(1-sm(31,32.2,t));if(f>0){g.save();g.globalCompositeOperation='lighter';const gr=g.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.max(W,H)*.7);gr.addColorStop(0,`rgba(255,240,205,${f})`);gr.addColorStop(1,`rgba(255,200,120,${f*.6})`);g.fillStyle=gr;g.fillRect(0,0,W,H);g.restore()}}
 /* ---------- 5 bis: l'incontro (solo nei portali con P.incontro, vedi STILE.md) ---------- */
 const VOCI={personaggio:'#ffe7b8',ragazzo:'#cfe6ff',lux:'#ffd27a'};
