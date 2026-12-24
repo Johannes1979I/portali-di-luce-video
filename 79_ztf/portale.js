@@ -1,5 +1,5 @@
 /* Portale 79 · Cometa C/2022 E3 ZTF → la luce è partita 3,5 minuti fa; l'ultimo passaggio, circa 50.000 anni fa, lo videro i Neanderthal.
-   La bambina indica la cometa. Poi la tempesta del Rumore; Rigel si mette accanto a lei, alza il braccio e dice «Adesso.» (capitolo XIX). */
+   La bambina indica la cometa. Poi la tempesta del Rumore ed il suo colpo di coda: i volti inghiottiti che gridano dal grigio, la tentazione del pane; «Basta che qualcuno cominci», Rigel si mette accanto a lei, alza il braccio e dice «Adesso.» (capitolo XIX, scena del 24 dicembre 2026). */
 window.PORTALE={
 n:'79',nome:'Cometa C/2022 E3 (ZTF)',costellazione:'Costellazione del Drago',distanza:'≈ 3,5 minuti luce',scatto:'23 gennaio 2023',scattoAnno:2023,
 clip:{file:'../asset/79/scena.mp4',audio:'../asset/79/ambiente.m4a',x:[.3,.5]},
@@ -11,7 +11,7 @@ dove:{tipo:'mappa',box:[11.6,40.8,14.2,42.2],punto:[13.08,41.23],etichetta:'qui:
 capScena:'La cometa dei Neanderthal',epoca:'circa 50.000 anni fa · Italia',
 didascalie:['Gennaio 2023: la cometa ZTF passa vicino alla Terra, verde come uno smeraldo.','L’ultima volta che era passata, circa 50.000 anni fa, in Italia vivevano i Neanderthal.','Davanti al fuoco, una bambina di quattro anni alza gli occhi ed indica il cielo.'],
 incontro:{clip:[{file:'../asset/79/scena2.mp4',audio:'../asset/79/ambiente2.m4a',x:[.4,.5]},{file:'../asset/79/scena3.mp4',audio:'../asset/79/ambiente3.m4a',x:[.6,.5],da:15.6}],durata:30,momento:16,capitolo:'La tempesta',epoca:'circa 50.000 anni fa · adesso',
-  didascalie:[[.8,6,'Il Rumore sale dal mare, alto quanto il cielo. Si mangia le stelle, il fuoco, i volti.'],[6.4,11.2,'La bambina è rimasta con il braccio alzato, ad indicare un punto dove non c’è più niente.'],[11.5,15.8,'Rigel si mette accanto a lei e chiama i dimenticati, uno per uno. Poi alza il braccio anche lui.']],
+  didascalie:[[.8,5.2,'Il Rumore sale dal mare, alto quanto il cielo. Si mangia le stelle, il fuoco, i volti.'],[5.4,10.4,'Dal grigio affiorano le facce di chi ha inghiottito, anche ragazzi di oggi. Gridano, ed il grido spegne ogni luce.'],[10.6,15.8,'Rigel non può ricordarli tutti. «Basta che qualcuno cominci»: riparte dalla bambina ed alza il braccio con lei.']],
   battute:[[16.2,19.4,'ragazzo','Adesso.'],[20.6,23.6,'ragazzo','Che cosa ho fatto?'],[24,28.6,'lux','Hai guardato dove guardava lei.']]},
 frase:['«L’hanno vista anche loro.»','«Ed adesso l’avete vista voi. È lo stesso cielo.»'],pagina:'604',capitolo:'Portale 79',
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(150,255,190,.85)',rimLow:'rgba(255,200,140,.85)'},
