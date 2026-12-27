@@ -2,7 +2,7 @@
 window.PORTALE={
 n:'17',nome:'IC 342',costellazione:'Costellazione della Giraffa',distanza:'≈ 10,7 milioni di anni luce',scatto:'5 gennaio 2024',scattoAnno:2024,
 clip:{file:'../asset/17/scena.mp4',audio:'../asset/17/ambiente.m4a',x:.5},
-asset:'../asset/17/',fuoco:[.51,.441],zoom:2.4,
+asset:'../asset/17/',fuoco:[.504,.504],zoom:2.4,
 sottotitolo:'Dalla «galassia nascosta» alle praterie della Catalogna, dove galoppano cavalli con tre dita.',
 stelle:['Qui le stelle sono tantissime: guardiamo attraverso il disco della nostra galassia. Spegniamole.','Resta IC 342, la «galassia nascosta» dietro la polvere della Via Lattea.'],
 anniFa:10.7e6,arrivo:'Miocene: la luce di IC 342 parte',etichettaArrivo:'La luce di IC 342 parte',
