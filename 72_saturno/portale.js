@@ -3,7 +3,7 @@
 window.PORTALE={
 n:'72',nome:'Saturno',costellazione:'Costellazione del Capricorno',distanza:'≈ 75 minuti luce',scatto:'19 settembre 2022',scattoAnno:2022,
 clip:{file:'../asset/72/scena.mp4',audio:'../asset/72/ambiente.m4a',x:[.4,.55]},
-asset:'../asset/72/',fuoco:[.54,.547],zoom:3.2,spegni:false,
+asset:'../asset/72/',fuoco:[.505,.5],zoom:1.3,spegni:false,
 sottotitolo:'Il pianeta con l’anello. Il primo a vederlo, Galileo, non capì che cosa fosse.',
 stelle:['Saturno con il suo anello, fotografato con il telescopio: un disco giallo e un anello sottile intorno.','Quattrocento anni fa, con un cannocchiale piccolo, l’anello sembrava un’altra cosa.'],
 anniFa:75/525960,luce:{n:75,unita:'minuti',testo:'75 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'luglio 1610',arrivo:'Galileo vede Saturno «triplo»',etichettaArrivo:'La scena del romanzo',
@@ -43,7 +43,7 @@ function saturno(k,x,y,r,f,cas){const{g}=k;
     g.fillStyle='#f0dcb0';g.beginPath();g.arc(0,0,r*.55,0,k.TAU);g.fill();g.fillStyle='rgba(180,140,90,.35)';g.fillRect(-r*.55,-r*.08,r*1.1,r*.06);g.fillRect(-r*.5,r*.14,r*1,r*.05);
     g.beginPath();g.ellipse(0,0,r*1.25,r*.36,0,0,Math.PI);g.stroke();if(cas>0){g.strokeStyle=`rgba(10,8,20,${cas})`;g.lineWidth=r*.03;g.beginPath();g.ellipse(0,0,r*1.27,r*.37,0,0,k.TAU);g.stroke()}g.restore();k.glow(x,y,r*2,'255,230,190',.2);g.restore()}}
 function lente(k,t,it,x,y,r,f,ph){const{g}=k;g.save();g.fillStyle='rgba(2,4,14,.95)';g.beginPath();g.arc(x,y,r,0,k.TAU);g.fill();g.save();g.clip();
-  saturno(k,x,y,r*.38,f,0);if(ph>0&&FOTO.complete&&FOTO.naturalWidth){const iw=FOTO.naturalWidth,ih=FOTO.naturalHeight,sw=iw*.14;g.globalAlpha=ph;g.drawImage(FOTO,P.fuoco[0]*iw-sw/2,P.fuoco[1]*ih-sw/2,sw,sw,x-r,y-r,r*2,r*2)}g.restore();
+  saturno(k,x,y,r*.38,f,0);if(ph>0&&FOTO.complete&&FOTO.naturalWidth){const iw=FOTO.naturalWidth,ih=FOTO.naturalHeight,sw=iw*.43;g.globalAlpha=ph;g.drawImage(FOTO,P.fuoco[0]*iw-sw/2,P.fuoco[1]*ih-sw/2,sw,sw,x-r,y-r,r*2,r*2)}g.restore();
   g.strokeStyle='rgba(255,210,122,.85)';g.lineWidth=2.5;g.beginPath();g.arc(x,y,r,0,k.TAU);g.stroke();g.strokeStyle='rgba(255,210,122,.25)';g.lineWidth=8;g.stroke();g.restore()}
 const ANA='SMAISMRMILMEPOETALEUMIBUNENUGTTAUIRAS',SOL='ALTISSIMUM PLANETAM TERGEMINUM OBSERVAVI';
 function anagramma(k,x,y,st,a){const{g,H}=k;if(a<=0)return;const m=k.ease(k.sm(10.6,12.6,st));const fs=H*.021;g.save();g.globalAlpha*=a;g.fillStyle='rgba(232,220,192,.92)';g.fillRect(x-H*.42,y-H*.04,H*.84,H*.08);g.restore();
