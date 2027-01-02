@@ -1,7 +1,7 @@
 /* Portale 76 · Marte → la luce è partita 5 minuti fa; la storia: Milano, settembre 1877, Schiaparelli e i «canali».
    Con il cameo di padre Angelo Secchi (STILE.md § 8 bis, Parte VIII): lo spettro della luce delle stelle che si apre come un arcobaleno. */
 window.PORTALE={
-n:'76',nome:'Marte',costellazione:'Costellazione del Toro',distanza:'≈ 5 minuti luce',scatto:'dicembre 2022',osservatorio:'ripresa di Angelo Cempanari',scattoAnno:2022,
+n:'76',nome:'Marte',costellazione:'Costellazione del Toro',distanza:'≈ 5 minuti luce',scatto:'dicembre 2022',osservatorio:'foto di Angelo Cempanari, elaborazione Gianpaolo Zarletti',scattoAnno:2022,
 clip:{file:'../asset/76/scena.mp4',audio:'../asset/76/ambiente.m4a',x:[.45,.65]},
 asset:'../asset/76/',fuoco:[.5,.511],zoom:1.7,spegni:false,
 sottotitolo:'Il pianeta rosso. Un astronomo italiano lo disegnò con i suoi «canali», e il mondo cominciò a sognare i marziani.',

@@ -1,9 +1,9 @@
 /* Portale 73 · Giove → la luce è partita 38 minuti fa; la storia: Parigi, novembre 1676, Ole Rømer scopre che la luce ha una velocità.
    Video «spettacolare» (personaggio guida: Rømer, STILE.md § 8 bis): Io esce dall'ombra di Giove in ritardo. È il «trucco» del libro. */
 window.PORTALE={
-n:'73',nome:'Giove',costellazione:'Costellazione dei Gemelli',distanza:'≈ 38 minuti luce',scatto:'24 febbraio 2026',scattoAnno:2026,
+n:'73',nome:'Giove',costellazione:'Costellazione dei Gemelli',distanza:'≈ 38 minuti luce',scatto:'24 febbraio 2026',osservatorio:'foto di Angelo Cempanari, elaborazione Gianpaolo Zarletti',scattoAnno:2026,
 clip:{file:'../asset/73/scena.mp4',audio:'../asset/73/ambiente.m4a',x:[.3,.65]},
-asset:'../asset/73/',fuoco:[.53,.49],zoom:2.4,spegni:false,
+asset:'../asset/73/',fuoco:[.497,.5],zoom:1.95,spegni:false,
 sottotitolo:'Giove e una delle sue lune. Guardandole, nel 1676, si è scoperto che la luce viaggia: è il segreto di tutti i portali.',
 stelle:['Giove con le sue bande di nuvole e, in basso a sinistra, un puntino: una delle sue lune.','Le lune di Giove passano nell’ombra del pianeta e spariscono, come in un’eclissi. Sono un orologio nel cielo.'],
 anniFa:38/525960,luce:{n:38,unita:'minuti',testo:'38 minuti',nota:'prima dello scatto',ponte:'Ma la sua storia comincia prima'},dataArrivo:'9 novembre 1676',arrivo:'Rømer: la luce ha una velocità',etichettaArrivo:'La scena del romanzo',
@@ -84,7 +84,7 @@ incontro(k,t,it,cam){const{g,W,H}=k;const M=16,slow=it<M?t:it<M+5?t-(it-M)*.8:t-
   const e=it<13.6?0:k.cl((it-13.6)/6),flash=k.sm(13.5,13.9,it)*(1-k.sm(14,16,it));
   /* Giove grande nel cerchio del telescopio, con l'ombra e Io */
   const GX=W*.64+cam(.1),GY=H*.3,R=H*.17;g.save();g.fillStyle='rgba(2,3,10,.96)';g.beginPath();g.arc(GX,GY,R,0,k.TAU);g.fill();g.clip();
-  const ph=k.sm(26,28,it);gioveOmbra(k,GX-R*.45,GY,R*.32,slow,e,flash);if(ph>0&&FOTO.complete&&FOTO.naturalWidth){const iw=FOTO.naturalWidth,ih=FOTO.naturalHeight,sw=iw*.42;g.globalAlpha=ph;g.drawImage(FOTO,P.fuoco[0]*iw-sw/2,P.fuoco[1]*ih-sw/2,sw,sw,GX-R,GY-R,R*2,R*2);g.globalAlpha=1}g.restore();
+  const ph=k.sm(26,28,it);gioveOmbra(k,GX-R*.45,GY,R*.32,slow,e,flash);if(ph>0&&FOTO.complete&&FOTO.naturalWidth){const iw=FOTO.naturalWidth,ih=FOTO.naturalHeight,sw=iw*.52;g.globalAlpha=ph;g.drawImage(FOTO,P.fuoco[0]*iw-sw/2,P.fuoco[1]*ih-sw/2,sw,sw,GX-R,GY-R,R*2,R*2);g.globalAlpha=1}g.restore();
   g.strokeStyle='rgba(255,210,122,.85)';g.lineWidth=2.5;g.beginPath();g.arc(GX,GY,R,0,k.TAU);g.stroke();g.strokeStyle='rgba(255,210,122,.25)';g.lineWidth=8;g.stroke();
   /* il ritardo: dieci minuti segnati sull'arco */
   const late=k.sm(7.4,8.2,it)*(1-k.sm(16,17,it));if(late>0){k.text(it<13.6?'5:25 … non esce':'5:35 · dieci minuti di ritardo',GX,GY+R+H*.05,`600 ${H*.028}px Manrope,system-ui,sans-serif`,it<13.6?'#ffffff':'#ffd27a',late,'center')}

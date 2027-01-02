@@ -40,7 +40,7 @@ function photo(t){if(SALTO&&t>=SB)t=SA+(t-SB);if(SALTO&&t>SA+1.6)return;const a=
   const gl=sm(11.5,15.2,t)*(1-sm(16.5,17.5,t));if(gl>0){g.save();g.globalCompositeOperation='lighter';const r=H*(.08+.25*gl),gr=g.createRadialGradient(p.sx,p.sy,0,p.sx,p.sy,r);gr.addColorStop(0,`rgba(255,244,220,${.9*gl})`);gr.addColorStop(.25,`rgba(190,215,255,${.35*gl})`);gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.fillRect(0,0,W,H);g.restore()}
   const pa=win(t,.8,7.6,.8,.8);if(pa>0){const s0=Math.min(W,H*1.5)/1800,fs=H*.058*Math.min(1,s0*1.5);k.scrim(0,0,W*.62,H*.36,pa*.55);g.font=`600 ${fs}px ${SERIF}`;const nl=k.wrap(P.nome,W*.88);
     k.text('Portale '+P.n,W*.05,H*.095,`600 ${H*.026}px ${SANS}`,'#8fd3ff',pa);nl.forEach((l,i)=>k.text(l,W*.05,H*.165+i*fs*1.05,`600 ${fs}px ${SERIF}`,'#f4f1ea',pa));const y2=H*.165+(nl.length-1)*fs*1.05;
-    k.text(P.costellazione+' · '+P.distanza,W*.05,y2+H*.05,`400 ${H*.028}px ${SANS}`,'#f4f1ea',pa);k.text('Scatto '+P.scatto+(P.osservatorio?' · '+P.osservatorio:''),W*.05,y2+H*.093,`400 ${H*.026}px ${SANS}`,'#a9a6b8',pa)}
+    k.text(P.costellazione+' · '+P.distanza,W*.05,y2+H*.05,`400 ${H*.028}px ${SANS}`,'#f4f1ea',pa);g.font=`400 ${H*.026}px ${SANS}`;k.wrap('Scatto '+P.scatto+(P.osservatorio?' · '+P.osservatorio:''),W*.9).forEach((l,i)=>k.text(l,W*.05,y2+H*.093+i*H*.036,`400 ${H*.026}px ${SANS}`,'#a9a6b8',pa))}
   caption(t,8.8,12.6,P.stelle[0]);caption(t,12.9,16.2,P.stelle[1])}
 
 /* ---------- 3 ---------- */
