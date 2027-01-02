@@ -40,7 +40,7 @@ function magio(k,x,y,s,t,walk,col,dono){const{g}=k;const b=Math.abs(Math.sin(t*2
   g.lineWidth=s*.04;for(let i=0;i<4;i++){const ph=t*2.2*walk+i*Math.PI/2;g.beginPath();g.moveTo(x+(i<2?-.2:.2)*s,y-s*.55+b);g.lineTo(x+(i<2?-.2:.2)*s+Math.sin(ph)*s*.08,y);g.stroke()}
   const r=k.umano(x+s*.02,y-s*.72+b,s*.5,t,{dir:-1,seduto:1,a1:[.5,.3],a2:[1.4,.3],veste:1,capelli:.8,col,rim:'rgba(200,215,255,.7)'});
   g.fillStyle=dono;g.fillRect(r.mano2[0]-s*.02,r.mano2[1]-s*.03,s*.05,s*.04);return r}
-/* le tre figure sulla collina, nella nebbia, che guardano verso la casa con la lucerna (capitolo X; tornano nel XV). Una più alta ed una più bassa; la più bassa ha un lampo d'argento alla bocca. Nessun volto */
+/* le tre figure sulla collina, nella nebbia, che guardano verso la casa con la lucerna (capitolo X; tornano nel XV). Una più alta e una più bassa; la più bassa ha un lampo d'argento alla bocca. Nessun volto */
 function tre(k,t,st,cam){const{g,W,H}=k;const a=k.sm(8,13,st);if(a<=0)return;const bx=W*.27+cam(.1),gy=H*.556;
   [[0,.075],[.026,.088],[.052,.098]].forEach(([dx,h],i)=>{k.umano(bx+W*dx,gy,H*h,t,{dir:1,a1:[.12,.15],a2:[-.08,.2],veste:.9,capelli:.5,col:`rgba(26,27,42,${.6*a})`,rim:`rgba(200,205,225,${.12*a})`})});
   g.save();g.globalCompositeOperation='lighter';const lampo=Math.max(0,Math.sin(t*.9))**24;k.glow(bx+H*.003,gy-H*.066,H*.005,'235,240,255',.9*a*lampo);

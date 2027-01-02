@@ -14,7 +14,7 @@ frase:['Qualcuno la guardava. Ci stavamo tutti.','«È il suo cuore. Si consuma 
 personaggi:{x:.15,u:.45,forma:.85,rimTop:'rgba(150,240,200,.85)',rimLow:'rgba(255,210,160,.85)'},
 suono:{vento:.08,rombo:0,rumoreScena:['bandpass',600,500,1,.02,3,3]},
 scienza:['La cometa C/2025 A6 fu scoperta il 3 gennaio 2025 dal Mount Lemmon Survey, in Arizona. Passò alla minima distanza dalla Terra il 21 ottobre 2025 e al perielio l’8 novembre.','Il suo periodo, prima di questo passaggio, era stimato in circa 1.300–1.400 anni; dopo il passaggio vicino ai pianeti si è un po’ accorciato.','Il 28 ottobre 2025 era a circa 0,6 unità astronomiche: la luce impiega circa 5 minuti.'],
-verifiche:['Regola delle stime incerte: con un periodo di circa 1.350 anni il passaggio precedente cade tra il 625 ed il 725 circa (periodo di 1.300–1.400 anni), quando i Bulgari di Alzeco erano in Molise. Nel libro e nel video è «circa 682», un anno dopo il portale 61 (marzo 681): è una stima, non una data registrata.','Non ci sono cronache che parlino di una cometa vista in Molise in quegli anni: la scena è una ricostruzione.'],
+verifiche:['Regola delle stime incerte: con un periodo di circa 1.350 anni il passaggio precedente cade tra il 625 e il 725 circa (periodo di 1.300–1.400 anni), quando i Bulgari di Alzeco erano in Molise. Nel libro e nel video è «circa 682», un anno dopo il portale 61 (marzo 681): è una stima, non una data registrata.','Non ci sono cronache che parlino di una cometa vista in Molise in quegli anni: la scena è una ricostruzione.'],
 daDecidere:[]
 };
 window.SCENA=(()=>{

@@ -63,7 +63,7 @@ function lente(k,t,it,x,y,r){const{g}=k;const a=k.sm(2.4,3.6,it)*(1-k.sm(12.6,13
   const ph=k.sm(8.4,10.4,it);if(ph>0&&FOTO.complete&&FOTO.naturalWidth){const iw=FOTO.naturalWidth,ih=FOTO.naturalHeight,sw=iw*.5;g.globalAlpha=a*ph;g.drawImage(FOTO,P.fuoco[0]*iw-sw/2,P.fuoco[1]*ih-sw/2,sw,sw,x-rr,y-rr,rr*2,rr*2);g.globalAlpha=a}
   const d=k.sm(4.6,7.2,it)*(1-ph);if(d>0){k.seed(1610);g.fillStyle=`rgba(235,240,255,${d})`;for(let i=0;i<36;i++){const an=k.rnd()*k.TAU,q=Math.sqrt(k.rnd())*.85,px=x+Math.cos(an)*q*rr,py=y+Math.sin(an)*q*rr*.8,m=k.rnd();if(i/36>k.sm(4.6,7.2,it))continue;g.beginPath();g.arc(px,py,rr*(.008+.01*m),0,k.TAU);g.fill();g.strokeStyle=`rgba(235,240,255,${d*.6})`;g.lineWidth=1;const l=rr*(.015+.012*m);g.beginPath();g.moveTo(px-l,py);g.lineTo(px+l,py);g.moveTo(px,py-l);g.lineTo(px,py+l);g.stroke()}}
   pleiadi(k,x,y,rr*.38,t,1-ph);g.restore();g.strokeStyle='rgba(255,210,122,.85)';g.lineWidth=2.5;g.beginPath();g.arc(x,y,rr,0,k.TAU);g.stroke();g.strokeStyle='rgba(255,210,122,.25)';g.lineWidth=8;g.stroke();g.restore()}
-/* la mattina: la Messa dei morti in Duomo, la lampada che oscilla ed il ragazzo che conta con il polso */
+/* la mattina: la Messa dei morti in Duomo, la lampada che oscilla e il ragazzo che conta con il polso */
 function duomoDentro(k,t,st,cam,a){if(a<=0)return;const{g,W,H}=k;g.save();g.globalAlpha=a;
   const bg=g.createLinearGradient(0,0,0,H);bg.addColorStop(0,'#07050a');bg.addColorStop(.6,'#1a120d');bg.addColorStop(1,'#0c0907');g.fillStyle=bg;g.fillRect(0,0,W,H);
   for(let i=0;i<6;i++){const cx=W*(.06+i*.18)+cam(.3),cw=W*.035;for(let j=0;j<14;j++){g.fillStyle=j%2?'rgba(90,80,72,.55)':'rgba(170,160,150,.45)';g.fillRect(cx-cw/2,H*.08+j*H*.05,cw,H*.05)}}
